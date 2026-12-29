@@ -33,5 +33,7 @@ Idée validée par le propriétaire le 29 décembre 2026. Elle remplace, pour ce
 - Élément absurde, le seul : les trois petits points sont visibles au-dessus de la tête de celui qui n'ose pas envoyer son message. Tout le reste est normal.
 - Déroulement : il le suit partout dans une journée ordinaire pour deviner ce qu'il va dire, il imagine le pire, et ça l'éloigne encore plus de lui.
 - Retournement, le seul, à la fin : il voit son reflet et découvre les mêmes trois points au-dessus de sa propre tête. L'ami attendait lui aussi son message : le sien n'était jamais parti.
+- Fin en cliffhanger (demande du propriétaire) : juste après le reflet, le héros appuie enfin sur « envoyer ». Le téléphone de l'ami vibre, il lit, il lève les yeux vers lui, et ses trois points se transforment enfin en message. Couper net à cet instant, avant qu'on puisse lire la réponse.
+- Le cliffhanger pose une seule question, claire même sans le son : « qu'est-ce qu'il a répondu ? ». Le reste de l'histoire est compris. Ne pas donner la réponse dans la vidéo, le titre ou la description, et ne pas promettre de suite.
 - Deux personnages, les deux amis. Pas de famille, pas de sacrifice secret.
-- Garder l'idée et la fin. Les dialogues, le lieu, les gags et la dernière image restent à écrire.
+- Garder l'idée, le retournement et le cliffhanger. Les dialogues, le lieu et les gags restent à écrire.
