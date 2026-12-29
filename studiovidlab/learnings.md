@@ -31,7 +31,7 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 
 ## Vidéos faites avec cette routine
 ### My Head Grows Every Time I Show Off (30 décembre 2026)
-- Fichier : `my-head-grows-when-i-show-off.mp4` (52 s).
+- Lien : https://www.youtube.com/watch?v=VksfqFRm1X8, publié le 29 décembre 2026 à 23 h 59 UTC. Fichier : `my-head-grows-when-i-show-off.mp4` (52 s).
 - Idée : au premier rendez-vous, sa tête grossit chaque fois qu'il se vante, jusqu'à ne plus voir celle qu'il veut impressionner.
 - Modèle : « Every Lie » (changement visible sur le corps, qui grandit par étapes, puis aveu et chute gentille).
 - Retournement : il prétend avoir écrit la chanson préférée d'Ava, mais c'est elle qui l'a écrite (affiche derrière lui).
