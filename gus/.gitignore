@@ -12,3 +12,4 @@ ep*.js
 *.jpg
 *.log
 package*.json
+node_modules
