@@ -38,3 +38,6 @@ Kokoro `am_adam` only, pitched up (already set in `tts.py`), expressive. One lin
 - Do not call a function `H` (it is the height), and do not reuse `w`, `st`, `r`, `tt`, `put` as variables in `fx.py`.
 - Explosion particles too close to the camera fill the screen: scale .45.
 - The first frame must already be interesting: no fade, no empty set.
+
+## The four requirements of every script
+Original (nobody has seen this idea), captivating (hook, open question, surprise every 4 to 6 s, twist), serious (4 to 6 exact facts with a reliable source, saved in `facts.md`), funny (the humour comes from Gus, never bends a fact). If one is missing, rewrite.
