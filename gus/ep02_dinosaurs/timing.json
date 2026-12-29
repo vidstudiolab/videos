@@ -1,0 +1,1401 @@
+{
+"dur": 89.28091666666667,
+"lines": [
+{
+"shot": 1,
+"text": "You know that second, when you wake up... and forget where you are?",
+"start": 0.0,
+"end": 2.908,
+"words": [
+[
+"You",
+0.0
+],
+[
+"know",
+0.153
+],
+[
+"that",
+0.338
+],
+[
+"second,",
+0.524
+],
+[
+"when",
+0.776
+],
+[
+"you",
+0.962
+],
+[
+"wake",
+1.115
+],
+[
+"up...",
+1.301
+],
+[
+"and",
+1.82
+],
+[
+"forget",
+1.999
+],
+[
+"where",
+2.294
+],
+[
+"you",
+2.551
+],
+[
+"are?",
+2.73
+]
+]
+},
+{
+"shot": 2,
+"text": "Gus is having it, right now.",
+"start": 3.208,
+"end": 4.705,
+"words": [
+[
+"Gus",
+3.208
+],
+[
+"is",
+3.433
+],
+[
+"having",
+3.609
+],
+[
+"it,",
+3.981
+],
+[
+"right",
+4.157
+],
+[
+"now.",
+4.48
+]
+]
+},
+{
+"shot": 2,
+"text": "And his pillow... is a rock.",
+"start": 5.155,
+"end": 6.573,
+"words": [
+[
+"And",
+5.155
+],
+[
+"his",
+5.383
+],
+[
+"pillow...",
+5.611
+],
+[
+"is",
+5.988
+],
+[
+"a",
+6.166
+],
+[
+"rock.",
+6.295
+]
+]
+},
+{
+"shot": 3,
+"text": "It's sixty-six million years ago! No cities. No roads. No humans, at all.",
+"start": 6.823,
+"end": 10.887,
+"words": [
+[
+"It's",
+6.823
+],
+[
+"sixty-six",
+7.022
+],
+[
+"million",
+7.437
+],
+[
+"years",
+7.808
+],
+[
+"ago!",
+8.094
+],
+[
+"No",
+8.673
+],
+[
+"cities.",
+8.868
+],
+[
+"No",
+9.281
+],
+[
+"roads.",
+9.476
+],
+[
+"No",
+9.834
+],
+[
+"humans,",
+10.03
+],
+[
+"at",
+10.442
+],
+[
+"all.",
+10.637
+]
+]
+},
+{
+"shot": 21,
+"text": "Even the days are shorter. Only twenty-three and a half hours!",
+"start": 11.087,
+"end": 14.065,
+"words": [
+[
+"Even",
+11.087
+],
+[
+"the",
+11.313
+],
+[
+"days",
+11.499
+],
+[
+"are",
+11.724
+],
+[
+"shorter.",
+11.91
+],
+[
+"Only",
+12.587
+],
+[
+"twenty-three",
+12.807
+],
+[
+"and",
+13.302
+],
+[
+"a",
+13.483
+],
+[
+"half",
+13.585
+],
+[
+"hours!",
+13.805
+]
+]
+},
+{
+"shot": 4,
+"text": "Gus needs a better view. So he climbs the nearest hill.",
+"start": 14.265,
+"end": 17.001,
+"words": [
+[
+"Gus",
+14.265
+],
+[
+"needs",
+14.445
+],
+[
+"a",
+14.704
+],
+[
+"better",
+14.806
+],
+[
+"view.",
+15.105
+],
+[
+"So",
+15.615
+],
+[
+"he",
+15.763
+],
+[
+"climbs",
+15.912
+],
+[
+"the",
+16.225
+],
+[
+"nearest",
+16.415
+],
+[
+"hill.",
+16.77
+]
+]
+},
+{
+"shot": 5,
+"text": "Then the hill... starts breathing.",
+"start": 17.301,
+"end": 18.99,
+"words": [
+[
+"Then",
+17.301
+],
+[
+"the",
+17.579
+],
+[
+"hill...",
+17.808
+],
+[
+"starts",
+18.086
+],
+[
+"breathing.",
+18.464
+]
+]
+},
+{
+"shot": 5,
+"text": "That's not a hill! That's a Triceratops!",
+"start": 19.29,
+"end": 21.287,
+"words": [
+[
+"That's",
+19.29
+],
+[
+"not",
+19.529
+],
+[
+"a",
+19.695
+],
+[
+"hill!",
+19.788
+],
+[
+"That's",
+20.13
+],
+[
+"a",
+20.48
+],
+[
+"Triceratops!",
+20.618
+]
+]
+},
+{
+"shot": 6,
+"text": "It launches him, into the sky!",
+"start": 21.407,
+"end": 22.867,
+"words": [
+[
+"It",
+21.407
+],
+[
+"launches",
+21.568
+],
+[
+"him,",
+21.998
+],
+[
+"into",
+22.204
+],
+[
+"the",
+22.455
+],
+[
+"sky!",
+22.661
+]
+]
+},
+{
+"shot": 22,
+"text": "And something catches him.",
+"start": 23.047,
+"end": 24.432,
+"words": [
+[
+"And",
+23.047
+],
+[
+"something",
+23.272
+],
+[
+"catches",
+23.789
+],
+[
+"him.",
+24.208
+]
+]
+},
+{
+"shot": 22,
+"text": "Quetzalcoatlus! A flying reptile, as wide as a small plane!",
+"start": 24.632,
+"end": 28.213,
+"words": [
+[
+"Quetzalcoatlus!",
+24.632
+],
+[
+"A",
+25.862
+],
+[
+"flying",
+25.991
+],
+[
+"reptile,",
+26.368
+],
+[
+"as",
+26.795
+],
+[
+"wide",
+26.973
+],
+[
+"as",
+27.251
+],
+[
+"a",
+27.429
+],
+[
+"small",
+27.558
+],
+[
+"plane!",
+27.886
+]
+]
+},
+{
+"shot": 23,
+"text": "It drops him.",
+"start": 28.333,
+"end": 29.169,
+"words": [
+[
+"It",
+28.333
+],
+[
+"drops",
+28.536
+],
+[
+"him.",
+28.909
+]
+]
+},
+{
+"shot": 23,
+"text": "But he lands on something soft! ...",
+"start": 29.569,
+"end": 31.128,
+"words": [
+[
+"But",
+29.569
+],
+[
+"he",
+29.777
+],
+[
+"lands",
+29.939
+],
+[
+"on",
+30.236
+],
+[
+"something",
+30.399
+],
+[
+"soft!",
+30.876
+]
+]
+},
+{
+"shot": 23,
+"text": "It's not mud.",
+"start": 31.378,
+"end": 32.498,
+"words": [
+[
+"It's",
+31.378
+],
+[
+"not",
+31.752
+],
+[
+"mud.",
+32.125
+]
+]
+},
+{
+"shot": 25,
+"text": "Scientists found a T. rex poop, seventeen inches long.",
+"start": 32.948,
+"end": 35.821,
+"words": [
+[
+"Scientists",
+32.948
+],
+[
+"found",
+33.456
+],
+[
+"a",
+33.744
+],
+[
+"T.",
+33.858
+],
+[
+"rex",
+33.972
+],
+[
+"poop,",
+34.173
+],
+[
+"seventeen",
+34.738
+],
+[
+"inches",
+35.221
+],
+[
+"long.",
+35.566
+]
+]
+},
+{
+"shot": 25,
+"text": "Gus found a fresh one.",
+"start": 35.971,
+"end": 37.279,
+"words": [
+[
+"Gus",
+35.971
+],
+[
+"found",
+36.212
+],
+[
+"a",
+36.557
+],
+[
+"fresh",
+36.693
+],
+[
+"one.",
+37.039
+]
+]
+},
+{
+"shot": 7,
+"text": "And fresh means, she's close.",
+"start": 37.679,
+"end": 39.247,
+"words": [
+[
+"And",
+37.679
+],
+[
+"fresh",
+37.92
+],
+[
+"means,",
+38.265
+],
+[
+"she's",
+38.609
+],
+[
+"close.",
+38.902
+]
+]
+},
+{
+"shot": 7,
+"text": "The ground shakes. Once.",
+"start": 39.547,
+"end": 41.058,
+"words": [
+[
+"The",
+39.547
+],
+[
+"ground",
+39.756
+],
+[
+"shakes.",
+40.101
+],
+[
+"Once.",
+40.567
+]
+]
+},
+{
+"shot": 7,
+"text": "Twice.",
+"start": 41.408,
+"end": 42.104,
+"words": [
+[
+"Twice.",
+41.408
+]
+]
+},
+{
+"shot": 8,
+"text": "T. rex!! Eight tons! And a bite that shatters bone!",
+"start": 42.554,
+"end": 45.492,
+"words": [
+[
+"T.",
+42.554
+],
+[
+"rex!!",
+42.708
+],
+[
+"Eight",
+42.981
+],
+[
+"tons!",
+43.372
+],
+[
+"And",
+44.024
+],
+[
+"a",
+44.225
+],
+[
+"bite",
+44.338
+],
+[
+"that",
+44.583
+],
+[
+"shatters",
+44.828
+],
+[
+"bone!",
+45.247
+]
+]
+},
+{
+"shot": 9,
+"text": "\"I'm fine,\" says Gus.",
+"start": 46.092,
+"end": 47.335,
+"words": [
+[
+"\"I'm",
+46.092
+],
+[
+"fine,\"",
+46.323
+],
+[
+"says",
+46.681
+],
+[
+"Gus.",
+47.04
+]
+]
+},
+{
+"shot": 10,
+"text": "You've heard that if you don't move, it can't see you. So, Gus, freezes.",
+"start": 47.635,
+"end": 50.944,
+"words": [
+[
+"You've",
+47.635
+],
+[
+"heard",
+47.941
+],
+[
+"that",
+48.247
+],
+[
+"if",
+48.506
+],
+[
+"you",
+48.673
+],
+[
+"don't",
+48.886
+],
+[
+"move,",
+49.146
+],
+[
+"it",
+49.755
+],
+[
+"can't",
+49.877
+],
+[
+"see",
+50.066
+],
+[
+"you.",
+50.221
+],
+[
+"So,",
+50.377
+],
+[
+"Gus,",
+50.498
+],
+[
+"freezes.",
+50.654
+]
+]
+},
+{
+"shot": 11,
+"text": "That's a myth! It probably saw better than a hawk.",
+"start": 51.395,
+"end": 53.694,
+"words": [
+[
+"That's",
+51.395
+],
+[
+"a",
+51.613
+],
+[
+"myth!",
+51.699
+],
+[
+"It",
+52.114
+],
+[
+"probably",
+52.26
+],
+[
+"saw",
+52.646
+],
+[
+"better",
+52.831
+],
+[
+"than",
+53.138
+],
+[
+"a",
+53.363
+],
+[
+"hawk.",
+53.468
+]
+]
+},
+{
+"shot": 11,
+"text": "And its nose? Even worse news. Gus is covered in poop.",
+"start": 53.813,
+"end": 56.791,
+"words": [
+[
+"And",
+53.813
+],
+[
+"its",
+54.031
+],
+[
+"nose?",
+54.248
+],
+[
+"Even",
+54.513
+],
+[
+"worse",
+54.777
+],
+[
+"news.",
+55.089
+],
+[
+"Gus",
+55.663
+],
+[
+"is",
+55.863
+],
+[
+"covered",
+56.019
+],
+[
+"in",
+56.392
+],
+[
+"poop.",
+56.548
+]
+]
+},
+{
+"shot": 12,
+"text": "So he runs! A T. rex did about twelve miles an hour! Gus... is slower.",
+"start": 57.041,
+"end": 60.58,
+"words": [
+[
+"So",
+57.041
+],
+[
+"he",
+57.184
+],
+[
+"runs!",
+57.328
+],
+[
+"A",
+57.551
+],
+[
+"T.",
+57.655
+],
+[
+"rex",
+57.758
+],
+[
+"did",
+57.942
+],
+[
+"about",
+58.125
+],
+[
+"twelve",
+58.388
+],
+[
+"miles",
+58.691
+],
+[
+"an",
+58.954
+],
+[
+"hour!",
+59.098
+],
+[
+"Gus...",
+59.501
+],
+[
+"is",
+59.971
+],
+[
+"slower.",
+60.167
+]
+]
+},
+{
+"shot": 24,
+"text": "He hides behind an Ankylosaurus! Its tail could break bones like a sledgehammer!",
+"start": 60.73,
+"end": 64.971,
+"words": [
+[
+"He",
+60.73
+],
+[
+"hides",
+60.914
+],
+[
+"behind",
+61.252
+],
+[
+"an",
+61.64
+],
+[
+"Ankylosaurus!",
+61.824
+],
+[
+"Its",
+62.86
+],
+[
+"tail",
+63.047
+],
+[
+"could",
+63.276
+],
+[
+"break",
+63.545
+],
+[
+"bones",
+63.814
+],
+[
+"like",
+64.082
+],
+[
+"a",
+64.311
+],
+[
+"sledgehammer!",
+64.417
+]
+]
+},
+{
+"shot": 24,
+"text": "It swings at the T. rex!",
+"start": 65.071,
+"end": 66.323,
+"words": [
+[
+"It",
+65.071
+],
+[
+"swings",
+65.24
+],
+[
+"at",
+65.598
+],
+[
+"the",
+65.767
+],
+[
+"T.",
+65.984
+],
+[
+"rex!",
+66.106
+]
+]
+},
+{
+"shot": 24,
+"text": "And hits Gus.",
+"start": 66.443,
+"end": 67.398,
+"words": [
+[
+"And",
+66.443
+],
+[
+"hits",
+66.74
+],
+[
+"Gus.",
+67.101
+]
+]
+},
+{
+"shot": 13,
+"text": "Then, a cliff! Dead end.",
+"start": 67.748,
+"end": 68.997,
+"words": [
+[
+"Then,",
+67.748
+],
+[
+"a",
+67.945
+],
+[
+"cliff!",
+68.037
+],
+[
+"Dead",
+68.438
+],
+[
+"end.",
+68.745
+]
+]
+},
+{
+"shot": 14,
+"text": "She leans in... She opens her mouth...",
+"start": 69.247,
+"end": 71.415,
+"words": [
+[
+"She",
+69.247
+],
+[
+"leans",
+69.514
+],
+[
+"in...",
+69.898
+],
+[
+"She",
+70.297
+],
+[
+"opens",
+70.527
+],
+[
+"her",
+70.856
+],
+[
+"mouth...",
+71.086
+]
+]
+},
+{
+"shot": 15,
+"text": "And the rock goes... crack.",
+"start": 71.715,
+"end": 73.59,
+"words": [
+[
+"And",
+71.715
+],
+[
+"the",
+71.986
+],
+[
+"rock",
+72.256
+],
+[
+"goes...",
+72.586
+],
+[
+"crack.",
+73.065
+]
+]
+},
+{
+"shot": 16,
+"text": "It was never a rock! It was her egg!",
+"start": 74.24,
+"end": 75.879,
+"words": [
+[
+"It",
+74.24
+],
+[
+"was",
+74.386
+],
+[
+"never",
+74.572
+],
+[
+"a",
+74.84
+],
+[
+"rock!",
+74.946
+],
+[
+"It",
+75.173
+],
+[
+"was",
+75.319
+],
+[
+"her",
+75.506
+],
+[
+"egg!",
+75.692
+]
+]
+},
+{
+"shot": 16,
+"text": "She wasn't hunting Gus. She just wanted her baby back.",
+"start": 76.079,
+"end": 79.143,
+"words": [
+[
+"She",
+76.079
+],
+[
+"wasn't",
+76.32
+],
+[
+"hunting",
+76.666
+],
+[
+"Gus.",
+77.118
+],
+[
+"She",
+77.699
+],
+[
+"just",
+77.897
+],
+[
+"wanted",
+78.137
+],
+[
+"her",
+78.464
+],
+[
+"baby",
+78.661
+],
+[
+"back.",
+78.902
+]
+]
+},
+{
+"shot": 17,
+"text": "But the baby, looks at Gus.",
+"start": 79.393,
+"end": 80.864,
+"words": [
+[
+"But",
+79.393
+],
+[
+"the",
+79.621
+],
+[
+"baby,",
+79.85
+],
+[
+"looks",
+80.128
+],
+[
+"at",
+80.456
+],
+[
+"Gus.",
+80.635
+]
+]
+},
+{
+"shot": 18,
+"text": "So now he has two problems! One, he's a mom.",
+"start": 81.914,
+"end": 84.428,
+"words": [
+[
+"So",
+81.914
+],
+[
+"now",
+82.073
+],
+[
+"he",
+82.276
+],
+[
+"has",
+82.435
+],
+[
+"two",
+82.638
+],
+[
+"problems!",
+82.841
+],
+[
+"One,",
+83.514
+],
+[
+"he's",
+83.77
+],
+[
+"a",
+84.027
+],
+[
+"mom.",
+84.171
+]
+]
+},
+{
+"shot": 19,
+"text": "Two... what's that light in the sky?",
+"start": 84.728,
+"end": 86.479,
+"words": [
+[
+"Two...",
+84.728
+],
+[
+"what's",
+84.95
+],
+[
+"that",
+85.269
+],
+[
+"light",
+85.54
+],
+[
+"in",
+85.859
+],
+[
+"the",
+86.034
+],
+[
+"sky?",
+86.256
+]
+]
+},
+{
+"shot": 20,
+"text": "I'm fine.",
+"start": 87.429,
+"end": 88.281,
+"words": [
+[
+"I'm",
+87.429
+],
+[
+"fine.",
+87.762
+]
+]
+}
+]
+}

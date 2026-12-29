@@ -4,7 +4,7 @@ exec(open(V+'/lines.py').read())
 import json,re,numpy as np,soundfile as sf,parselmouth
 from parselmouth.praat import call
 from kokoro_onnx import Kokoro
-k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin');PIT=1.155
+k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin');PIT=float(sys.argv[2]) if len(sys.argv)>2 else 1.075  # 1.155 until 2026-12-29: the owner asked for a slightly slower, deeper voice
 out=[];t=0.0;meta=[];sr=24000
 def trim(a):
     i=np.where(np.abs(a)>.012)[0];return a[max(0,i[0]-300):i[-1]+900]

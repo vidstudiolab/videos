@@ -1,0 +1,1033 @@
+{
+"dur": 68.85100000000001,
+"lines": [
+{
+"shot": 1,
+"text": "You know when you walk in... and everybody stops talking?",
+"start": 0.0,
+"end": 2.829,
+"words": [
+[
+"You",
+0.0
+],
+[
+"know",
+0.171
+],
+[
+"when",
+0.379
+],
+[
+"you",
+0.587
+],
+[
+"walk",
+0.758
+],
+[
+"in...",
+0.966
+],
+[
+"and",
+1.4
+],
+[
+"everybody",
+1.616
+],
+[
+"stops",
+2.114
+],
+[
+"talking?",
+2.424
+]
+]
+},
+{
+"shot": 2,
+"text": "And they just... stare?",
+"start": 3.128,
+"end": 4.567,
+"words": [
+[
+"And",
+3.128
+],
+[
+"they",
+3.338
+],
+[
+"just...",
+3.593
+],
+[
+"stare?",
+3.988
+]
+]
+},
+{
+"shot": 3,
+"text": "Now imagine that... two million years ago!",
+"start": 5.317,
+"end": 7.557,
+"words": [
+[
+"Now",
+5.317
+],
+[
+"imagine",
+5.552
+],
+[
+"that...",
+5.991
+],
+[
+"two",
+6.517
+],
+[
+"million",
+6.713
+],
+[
+"years",
+7.08
+],
+[
+"ago!",
+7.361
+]
+]
+},
+{
+"shot": 4,
+"text": "Meet the first humans! Homo habilis. Four feet tall, with a brain half the size of ours.",
+"start": 7.807,
+"end": 12.532,
+"words": [
+[
+"Meet",
+7.807
+],
+[
+"the",
+8.025
+],
+[
+"first",
+8.204
+],
+[
+"humans!",
+8.461
+],
+[
+"Homo",
+9.067
+],
+[
+"habilis.",
+9.374
+],
+[
+"Four",
+10.097
+],
+[
+"feet",
+10.338
+],
+[
+"tall,",
+10.579
+],
+[
+"with",
+10.82
+],
+[
+"a",
+11.061
+],
+[
+"brain",
+11.173
+],
+[
+"half",
+11.457
+],
+[
+"the",
+11.698
+],
+[
+"size",
+11.896
+],
+[
+"of",
+12.137
+],
+[
+"ours.",
+12.292
+]
+]
+},
+{
+"shot": 5,
+"text": "Gus just wants to fit in. So he makes a stone tool!",
+"start": 12.782,
+"end": 15.479,
+"words": [
+[
+"Gus",
+12.782
+],
+[
+"just",
+12.982
+],
+[
+"wants",
+13.225
+],
+[
+"to",
+13.511
+],
+[
+"fit",
+13.667
+],
+[
+"in.",
+13.866
+],
+[
+"So",
+14.312
+],
+[
+"he",
+14.459
+],
+[
+"makes",
+14.606
+],
+[
+"a",
+14.875
+],
+[
+"stone",
+14.981
+],
+[
+"tool!",
+15.25
+]
+]
+},
+{
+"shot": 5,
+"text": "He makes... a sore thumb.",
+"start": 15.779,
+"end": 17.149,
+"words": [
+[
+"He",
+15.779
+],
+[
+"makes...",
+15.976
+],
+[
+"a",
+16.338
+],
+[
+"sore",
+16.48
+],
+[
+"thumb.",
+16.787
+]
+]
+},
+{
+"shot": 6,
+"text": "Habilis? One hit. Razor sharp!",
+"start": 17.449,
+"end": 19.225,
+"words": [
+[
+"Habilis?",
+17.449
+],
+[
+"One",
+17.879
+],
+[
+"hit.",
+18.109
+],
+[
+"Razor",
+18.479
+],
+[
+"sharp!",
+18.852
+]
+]
+},
+{
+"shot": 6,
+"text": "Humans used tools like this, for more than a million years!",
+"start": 19.425,
+"end": 22.306,
+"words": [
+[
+"Humans",
+19.425
+],
+[
+"used",
+19.756
+],
+[
+"tools",
+20.0
+],
+[
+"like",
+20.288
+],
+[
+"this,",
+20.532
+],
+[
+"for",
+21.045
+],
+[
+"more",
+21.218
+],
+[
+"than",
+21.428
+],
+[
+"a",
+21.638
+],
+[
+"million",
+21.736
+],
+[
+"years!",
+22.058
+]
+]
+},
+{
+"shot": 7,
+"text": "Then comes dinner. Leftovers! From a sabertooth cat.",
+"start": 22.556,
+"end": 25.359,
+"words": [
+[
+"Then",
+22.556
+],
+[
+"comes",
+22.771
+],
+[
+"dinner.",
+23.024
+],
+[
+"Leftovers!",
+23.596
+],
+[
+"From",
+24.13
+],
+[
+"a",
+24.412
+],
+[
+"sabertooth",
+24.543
+],
+[
+"cat.",
+25.127
+]
+]
+},
+{
+"shot": 7,
+"text": "They smashed the bones, and ate the marrow inside!",
+"start": 25.609,
+"end": 27.939,
+"words": [
+[
+"They",
+25.609
+],
+[
+"smashed",
+25.811
+],
+[
+"the",
+26.123
+],
+[
+"bones,",
+26.29
+],
+[
+"and",
+26.719
+],
+[
+"ate",
+26.912
+],
+[
+"the",
+27.106
+],
+[
+"marrow",
+27.299
+],
+[
+"inside!",
+27.619
+]
+]
+},
+{
+"shot": 8,
+"text": "But the cat... wants its leftovers back.",
+"start": 28.239,
+"end": 30.488,
+"words": [
+[
+"But",
+28.239
+],
+[
+"the",
+28.462
+],
+[
+"cat...",
+28.685
+],
+[
+"wants",
+29.169
+],
+[
+"its",
+29.487
+],
+[
+"leftovers",
+29.708
+],
+[
+"back.",
+30.218
+]
+]
+},
+{
+"shot": 9,
+"text": "Everybody climbs a tree! Habilis had long, strong arms, perfect for climbing.",
+"start": 30.988,
+"end": 35.072,
+"words": [
+[
+"Everybody",
+30.988
+],
+[
+"climbs",
+31.426
+],
+[
+"a",
+31.74
+],
+[
+"tree!",
+31.847
+],
+[
+"Habilis",
+32.478
+],
+[
+"had",
+32.885
+],
+[
+"long,",
+33.103
+],
+[
+"strong",
+33.368
+],
+[
+"arms,",
+33.728
+],
+[
+"perfect",
+33.993
+],
+[
+"for",
+34.4
+],
+[
+"climbing.",
+34.617
+]
+]
+},
+{
+"shot": 9,
+"text": "Gus has noodles.",
+"start": 35.272,
+"end": 36.443,
+"words": [
+[
+"Gus",
+35.272
+],
+[
+"has",
+35.574
+],
+[
+"noodles.",
+35.877
+]
+]
+},
+{
+"shot": 10,
+"text": "\"I'm fine,\" says Gus.",
+"start": 36.793,
+"end": 38.036,
+"words": [
+[
+"\"I'm",
+36.793
+],
+[
+"fine,\"",
+37.023
+],
+[
+"says",
+37.382
+],
+[
+"Gus.",
+37.741
+]
+]
+},
+{
+"shot": 11,
+"text": "And he opens... the umbrella!",
+"start": 38.286,
+"end": 39.799,
+"words": [
+[
+"And",
+38.286
+],
+[
+"he",
+38.526
+],
+[
+"opens...",
+38.714
+],
+[
+"the",
+39.058
+],
+[
+"umbrella!",
+39.298
+]
+]
+},
+{
+"shot": 12,
+"text": "The cat has never seen an umbrella. Nobody has! For another two million years.",
+"start": 40.299,
+"end": 44.359,
+"words": [
+[
+"The",
+40.299
+],
+[
+"cat",
+40.462
+],
+[
+"has",
+40.625
+],
+[
+"never",
+40.788
+],
+[
+"seen",
+41.022
+],
+[
+"an",
+41.22
+],
+[
+"umbrella.",
+41.348
+],
+[
+"Nobody",
+42.089
+],
+[
+"has!",
+42.587
+],
+[
+"For",
+43.049
+],
+[
+"another",
+43.231
+],
+[
+"two",
+43.573
+],
+[
+"million",
+43.755
+],
+[
+"years.",
+44.097
+]
+]
+},
+{
+"shot": 13,
+"text": "Gus is a hero!",
+"start": 44.609,
+"end": 45.547,
+"words": [
+[
+"Gus",
+44.609
+],
+[
+"is",
+44.872
+],
+[
+"a",
+45.078
+],
+[
+"hero!",
+45.227
+]
+]
+},
+{
+"shot": 14,
+"text": "Then, night falls. It's freezing. And everyone looks at Gus.",
+"start": 45.797,
+"end": 48.848,
+"words": [
+[
+"Then,",
+45.797
+],
+[
+"night",
+46.367
+],
+[
+"falls.",
+46.615
+],
+[
+"It's",
+46.863
+],
+[
+"freezing.",
+47.036
+],
+[
+"And",
+47.687
+],
+[
+"everyone",
+47.871
+],
+[
+"looks",
+48.255
+],
+[
+"at",
+48.519
+],
+[
+"Gus.",
+48.664
+]
+]
+},
+{
+"shot": 14,
+"text": "He can't make fire either.",
+"start": 49.098,
+"end": 50.389,
+"words": [
+[
+"He",
+49.098
+],
+[
+"can't",
+49.264
+],
+[
+"make",
+49.522
+],
+[
+"fire",
+49.78
+],
+[
+"either.",
+50.039
+]
+]
+},
+{
+"shot": 14,
+"text": "The oldest proof of humans making fire, is only four hundred thousand years old!",
+"start": 50.639,
+"end": 54.756,
+"words": [
+[
+"The",
+50.639
+],
+[
+"oldest",
+50.846
+],
+[
+"proof",
+51.187
+],
+[
+"of",
+51.484
+],
+[
+"humans",
+51.645
+],
+[
+"making",
+51.987
+],
+[
+"fire,",
+52.328
+],
+[
+"is",
+52.919
+],
+[
+"only",
+53.069
+],
+[
+"four",
+53.302
+],
+[
+"hundred",
+53.534
+],
+[
+"thousand",
+53.892
+],
+[
+"years",
+54.291
+],
+[
+"old!",
+54.565
+]
+]
+},
+{
+"shot": 15,
+"text": "So they all sleep, under one umbrella.",
+"start": 55.006,
+"end": 56.974,
+"words": [
+[
+"So",
+55.006
+],
+[
+"they",
+55.147
+],
+[
+"all",
+55.367
+],
+[
+"sleep,",
+55.547
+],
+[
+"under",
+55.996
+],
+[
+"one",
+56.307
+],
+[
+"umbrella.",
+56.523
+]
+]
+},
+{
+"shot": 16,
+"text": "In the morning, his new friends are gone. And so is his umbrella.",
+"start": 57.424,
+"end": 60.573,
+"words": [
+[
+"In",
+57.424
+],
+[
+"the",
+57.554
+],
+[
+"morning,",
+57.719
+],
+[
+"his",
+58.028
+],
+[
+"new",
+58.193
+],
+[
+"friends",
+58.359
+],
+[
+"are",
+58.668
+],
+[
+"gone.",
+58.833
+],
+[
+"And",
+59.394
+],
+[
+"so",
+59.603
+],
+[
+"is",
+59.766
+],
+[
+"his",
+59.929
+],
+[
+"umbrella.",
+60.138
+]
+]
+},
+{
+"shot": 17,
+"text": "Today, in a museum, you can see their stone tools. Their bones.",
+"start": 60.923,
+"end": 64.215,
+"words": [
+[
+"Today,",
+60.923
+],
+[
+"in",
+61.192
+],
+[
+"a",
+61.339
+],
+[
+"museum,",
+61.445
+],
+[
+"you",
+61.754
+],
+[
+"can",
+61.942
+],
+[
+"see",
+62.129
+],
+[
+"their",
+62.317
+],
+[
+"stone",
+62.586
+],
+[
+"tools.",
+62.854
+],
+[
+"Their",
+63.473
+],
+[
+"bones.",
+63.844
+]
+]
+},
+{
+"shot": 17,
+"text": "And one thing, nobody can explain.",
+"start": 64.465,
+"end": 66.506,
+"words": [
+[
+"And",
+64.465
+],
+[
+"one",
+64.721
+],
+[
+"thing,",
+64.978
+],
+[
+"nobody",
+65.346
+],
+[
+"can",
+65.77
+],
+[
+"explain.",
+66.026
+]
+]
+},
+{
+"shot": 18,
+"text": "\"Hey! That's mine!\"",
+"start": 66.906,
+"end": 67.851,
+"words": [
+[
+"\"Hey!",
+66.906
+],
+[
+"That's",
+67.165
+],
+[
+"mine!\"",
+67.536
+]
+]
+}
+]
+}

@@ -13,12 +13,12 @@ Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, ye
 - Do not repeat the structure, the gags or the ending of the previous three episodes. No copy of an existing video, film or character. Real historical people: only light, respectful, true facts. No gore, no real tragedy played for laughs.
 
 ## Voice
-Kokoro `am_adam` only, pitched up (already set in `tts.py`), expressive. One line in `lines.py`:
+Kokoro `am_adam` only, expressive. The owner asked on 2026-12-29 for a slightly slower, deeper voice: `tts.py` now uses 1.075 (it was 1.155). Median pitch about 137 Hz. Keep this value for every Gus episode, do not go back to the faster one. One line in `lines.py`:
 `(shot, text, pause, speed, shift, range, end_bend, gain, {word: semitones})`. Excited: speed 1.05, shift 2.5, range 1.8. Ominous: speed .82, shift -2.5, range 1.3. Question: end_bend 2.5. Difficult names: add a phonetic replacement in `say()` in `tts.py`.
 
 ## Files of an episode: `epNN_name/`
 - `lines.py`: script. `world.py`: changes to the base 3D world. `shots.js`: scenes. `fx.py`: sounds and music.
-- Study `ep03_first_humans` first (land, crowd, night, museum), then `ep01_before_life` (sea, wave, volcano, 2D inserts). `ep02_dinosaurs/scenes_reference.js` has more scenes (chase, flight, close-ups); its base is `base/main.js`.
+- Study `ep03_first_humans` first (land, crowd, night, museum), then `ep01_before_life` (sea, wave, volcano, 2D inserts). `ep02_dinosaurs/` has `lines.py` and `scenes_reference.js` with more scenes (chase, flight, close-ups); its base is `base/main.js`.
 - Draw new characters and props in `char.js` (thick `#17171F` outline, flat colours, big round eyes for the others). Expressions of Gus: blase, fine, idea, dead, shock, panic, sad, sleep, soft, wink.
 - Use `prop()`, `hab()`-like sprites, `tag()` for big texts (12 characters at most on a line), `OV` for 2D overlays, `wt(shot,'word')` to sync with a word.
 - `mood.js`: light and sky presets; add one for the period if needed.
