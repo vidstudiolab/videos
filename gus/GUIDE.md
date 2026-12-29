@@ -1,6 +1,6 @@
 # Gus: how to make an episode
 
-Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, yellow hoodie, noodle limbs) in real 3D sets. English Shorts, 60 to 85 s, 1080x1920, 30 fps. `episodes.json` holds the list, in chronological order.
+Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, yellow hoodie, noodle limbs) in real 3D sets. English Shorts, 55 to 70 s, 1080x1920, 30 fps. `episodes.json` holds the list, in chronological order.
 
 ## Story rules
 - Hook (first sentence, 2 to 3 s): an everyday moment every viewer has lived ("You know when you walk in... and everybody stops talking?"). Never "This is Gus". Never "Remember that X".
@@ -11,6 +11,14 @@ Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, ye
 - Something new every 4 to 6 seconds, 15 to 20 scenes. Humour from contrast: calm Gus, crazy world. "I'm fine" once at most, at the worst moment.
 - A payoff at the end: a twist that changes the meaning of something seen earlier, then a last funny line.
 - Do not repeat the structure, the gags or the ending of the previous three episodes. No copy of an existing video, film or character. Real historical people: only light, respectful, true facts. No gore, no real tragedy played for laughs.
+
+## Rules to keep viewers (asked by the owner on 2026-12-29)
+From the analysis of episode 1: 40% swiped away at the start, but those who stayed watched 43 s out of 65.
+1. First frame: the danger or the crazy situation is already visible, Gus is big, the period is recognisable without reading or listening. No crowd, no overlapping bubbles, no abstract background. Gus stays big for the first 6 seconds and the set is never empty or still.
+2. Gus wants one simple thing from the first seconds; every fact gets in the way of it or helps it. Never a list of facts.
+3. Clear change of place, light or main colour every 8 to 10 seconds.
+4. After the payoff, a last scene of 2 to 3 seconds shows the next period of `episodes.json` (strong picture, date, short line). It never cuts the payoff and never asks to subscribe.
+5. 55 to 70 seconds, that last scene included. Cut the script, do not speed up the voice.
 
 ## Voice
 Kokoro `am_adam` only, expressive. The owner asked on 2026-12-29 for a slightly slower, deeper voice: `tts.py` now uses 1.075 (it was 1.155). Median pitch about 137 Hz. Keep this value for every Gus episode, do not go back to the faster one. One line in `lines.py`:
