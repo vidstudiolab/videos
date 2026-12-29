@@ -13,4 +13,13 @@ Demande du propriétaire, le 29 décembre 2026 : « la dernière est trop compli
 - Pas d'intrigue secondaire, de boucle temporelle ni d'indice à décoder.
 - Test avant d'animer : résumer l'histoire en une seule phrase. S'il en faut deux, simplifier et recommencer.
 
+## Proche du spectateur, pas farfelu
+
+Deuxième demande du propriétaire : les deux dernières vidéos (`i-steal-letters-to-make-it-rain.mp4` et `everyone-gets-one-undo-button.mp4`) ne parlent pas assez à une personne ordinaire et leur scénario est un peu trop farfelu.
+
+- Partir d'un moment que presque tout le monde a déjà vécu : envoyer un message et attendre la réponse, être choisi en dernier, oublier un prénom, arriver nouveau quelque part, ne pas oser dire pardon. Ces exemples montrent le type de situation, ne pas les reprendre tels quels à chaque fois.
+- Le héros est une personne ordinaire, avec un problème ordinaire et une émotion simple (honte, jalousie, peur d'être seul, envie de plaire). Ce qu'il risque de perdre existe dans la vraie vie : un ami, une chance, la confiance de quelqu'un.
+- Un seul élément absurde, petit, qui rend visible cette émotion. Tout le reste du monde est normal : lieux, métiers, objets et réactions crédibles.
+- Test : enlever l'élément absurde. L'histoire doit encore tenir debout et le spectateur doit pouvoir dire « ça m'est déjà arrivé ». Sinon, changer d'idée.
+
 Tout le reste de la routine (style, voix, décors, publication, vérification) ne change pas.
