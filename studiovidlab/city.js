@@ -1,7 +1,7 @@
 import * as T from 'three';import {B,R,rr,pick,sign,seed,tex} from './lib.js';
 const TRIM=['#f2e8d5','#e9dcc4','#f6f0e4'],GL='#8fb7cf',GD='#5f8298';
 const WALLC=['#b5533c','#8a4a3a','#c9875a','#d9b382','#7f8f9f','#a86b55','#6f7f6a','#c4a27a'];
-function win(b,x,y,w,h,z,tr,o={}){
+export function win(b,x,y,w,h,z,tr,o={}){
  b.box(x,y-.08,z,w+.24,h+.16,.1,tr);const lit=o.lit??R()<.55;b.box(x,y,z+.03,w,h,.1,lit?'#a9c6d6':GD,{k:lit?'a':'b'});
  b.box(x,y,z+.06,.06,h,.09,tr);b.box(x,y+h/2-.03,z+.06,w,.06,.09,tr);b.box(x,y-.16,z+.08,w+.4,.1,.28,tr);
  if(!lit||R()<.5){const c=pick(['#f4d9a8','#e8a5a0','#c5d8e8']);b.box(x-w/2+.13,y+.03,z+.055,.2,h-.06,.09,c);b.box(x+w/2-.13,y+.03,z+.055,.2,h-.06,.09,c)}

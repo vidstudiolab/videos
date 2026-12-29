@@ -8,3 +8,4 @@ venv/
 *.jpg.d/
 timing.json
 l.txt
+go.log

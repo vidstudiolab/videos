@@ -84,6 +84,9 @@ const HAIR={
  long(h,c){mk(h,.96,.24,.92,c,0,.87,-.02,.1);mk(h,.98,.95,.26,c,0,.4,-.38,.1);for(const s of[-1,1])mk(h,.16,.8,.5,c,s*.47,.44,-.14,.07)},
  bun(h,c){mk(h,.94,.22,.9,c,0,.86,-.02,.09);mk(h,.92,.5,.24,c,0,.6,-.36,.09);mk(h,.4,.34,.4,c,0,1.1,-.2,.15)},
  afro(h,c){mk(h,1.12,.5,1.02,c,0,.92,-.08,.2);mk(h,1.1,.6,.4,c,0,.6,-.4,.18)},
+ curly(h,c){mk(h,.96,.24,.92,c,0,.86,-.02,.11);mk(h,.94,.56,.26,c,0,.56,-.36,.1);const q=[[-.36,.98,.28],[-.12,1.04,.33],[.13,.99,.34],[.36,1.0,.27],[-.4,1.05,0],[-.13,1.13,.06],[.15,1.12,.03],[.4,1.03,-.02],[-.3,1.03,-.3],[0,1.09,-.27],[.3,1.03,-.3],[-.47,.82,.05],[.47,.82,.03],[-.47,.72,-.2],[.47,.72,-.2]];q.forEach(([x,y,z],i)=>{const m=mk(h,.3,.27,.3,c,x,y,z,.12);m.rotation.set(i*.7,i*1.1,i*.4)})},
+ spike(h,c,o){mk(h,.94,.2,.9,c,0,.85,-.02,.08);mk(h,.92,.46,.22,c,0,.6,-.36,.08);for(const s of[-1,1])mk(h,.1,.22,.5,c,s*.45,.7,-.1,.04);[[-.32,.3],[-.11,.42],[.11,.42],[.32,.3]].forEach(([x,hh],i)=>{const m=mk(h,.24,hh,.78,c,x,.98,-.02,.07);m.rotation.set(-.12,0,-x*.5)});mk(h,.95,.12,.87,o.band||'#ffffff',0,.7,-.005,.04)},
+ tails(h,c,o){mk(h,.95,.24,.92,c,0,.87,-.02,.1);mk(h,.92,.5,.24,c,0,.6,-.36,.1);for(const s of[-1,1]){mk(h,.14,.14,.14,o.tie||'#ffd257',s*.5,.72,-.22,.05);mk(h,.24,.55,.26,c,s*.62,.45,-.22,.1)}},
  cap(h,c,o){mk(h,.94,.28,.9,o.hat,0,.88,-.02,.12);mk(h,.7,.07,.4,o.hat,0,.78,.55,.03);mk(h,.9,.3,.2,c,0,.58,-.36,.07)}};
 export function makeChar(o){
  const root=new T.Group(),body=G(root,0,.72),tor=G(body);
@@ -92,6 +95,11 @@ export function makeChar(o){
  if(o.hood){mk(tor,.74,.22,.36,o.hood,0,.84,-.2,.1);mk(tor,.52,.24,.05,o.hood,0,.2,.262,.03);for(const s of[-1,1])mk(tor,.035,.26,.03,'#f5efe2',s*.1,.68,.27,.012)}
  if(o.pack){mk(tor,.72,.74,.3,o.pack,0,.44,-.4,.1);for(const s of[-1,1])mk(tor,.12,.72,.05,o.pack,s*.3,.5,.262,.02)}
  if(o.apron)mk(tor,.66,.7,.05,o.apron,0,.32,.265,.02);
+ if(o.stripe)for(const y of[.34,.6])mk(tor,.935,.12,.535,o.stripe,0,y,0,.03);
+ if(o.overall){mk(tor,.935,.34,.535,o.overall,0,.14,0,.05);mk(tor,.56,.36,.05,o.overall,0,.44,.262,.02);for(const s of[-1,1]){mk(tor,.12,.34,.05,o.overall,s*.24,.72,.262,.02);mk(tor,.12,.05,.54,o.overall,s*.24,.86,0,.02);mk(tor,.09,.09,.03,'#ffd257',s*.24,.6,.29,.02)}}
+ const plate=(txt,bg,fg,w,h,y,z)=>{const s=sign(txt,w,h,bg,fg,{e:.1});s.position.set(0,y,z);tor.add(s);return s};
+ if(o.num){mk(tor,.935,.1,.535,'#ffffff',0,.1,0,.03);plate(o.num,o.shirt,'#ffffff',.62,.5,.5,.2625);const q=plate(o.num,o.shirt,'#ffffff',.62,.5,.5,-.2625);q.rotation.y=Math.PI}
+ const bib=G(tor);if(o.bib){mk(bib,1.0,.72,.64,'#9be23c',0,.42,0,.06);for(const s of[-1,1])mk(bib,.2,.1,.6,'#9be23c',s*.32,.83,0,.03);const q=sign('SUB',.8,.44,'#9be23c','#1c2430',{e:.12});q.position.set(0,.45,.324);bib.add(q)}bib.visible=false;
  if(o.scarf){mk(tor,.62,.17,.6,o.scarf,0,.86,0,.07);mk(tor,.18,.42,.06,o.scarf,.18,.6,.28,.02)}
  const legs=[-1,1].map(s=>{const l=G(body,s*.23,.02);mk(l,.43,.62,.46,o.pants,0,-.3,0,.06);mk(l,.45,.17,.58,o.shoe,0,-.635,.05,.06);return l});
  const arms=[-1,1].map(s=>{const a=G(tor,s*.6,.76);a.rotation.order='ZXY';mk(a,.3,.5,.36,o.sleeve||o.shirt,0,-.17,0,.08);const e=G(a,0,-.36);mk(e,.285,.36,.345,o.sleeve||o.shirt,0,-.13,0,.07);mk(e,.27,.22,.33,o.skin,0,-.36,0,.07);
@@ -103,8 +111,8 @@ export function makeChar(o){
  const fm=new T.MeshStandardMaterial({transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}),fp=new T.Mesh(new T.PlaneGeometry(.84,.8),fm);fp.position.set(0,.4,.4035);head.add(fp);fp.receiveShadow=true;
  const dots=dotsBubble();root.add(dots);
  const blob=new T.Mesh(new T.PlaneGeometry(1.7,1.2),blobM);blob.rotation.x=-Math.PI/2;blob.position.y=.015;root.add(blob);
- const c={root,body,tor,legs,arms,head,dots,extra:null,o};
- c.pose=(p={})=>{root.visible=true;root.position.set(p.x||0,p.y||0,p.z||0);root.rotation.set(0,p.ry||0,p.rz||0);root.scale.setScalar(p.s||1);
+ const c={root,body,tor,legs,arms,head,dots,extra:null,o,bib};
+ c.pose=(p={})=>{root.visible=true;root.position.set(p.x||0,p.y||0,p.z||0);bib.visible=!!p.bib;root.rotation.order='YXZ';root.rotation.set(p.rx||0,p.ry||0,p.rz||0);root.scale.setScalar(p.s||1);
   const w=p.walk,sw=w!=null?Math.sin(w)*.62*(p.wa??1):0,bob=w!=null?Math.abs(Math.cos(w))*.05:0;
   body.position.y=(p.sit?.55:.72)+bob+(p.hop||0);body.rotation.x=0;
   legs[0].rotation.x=p.sit?-1.5:sw;legs[1].rotation.x=p.sit?-1.5:-sw;
