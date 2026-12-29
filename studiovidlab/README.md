@@ -1,14 +1,15 @@
 # Moteur 3D de la chaîne studiovidlab
 
 À réutiliser pour chaque vidéo, au lieu de tout reconstruire. Ne concerne pas Gus.
-Contenu : le code de `i-hid-one-tiny-crack.mp4` (fissure cachée, musée). Le code de `one-more-centimeter.mp4` (école, corde) est dans l'historique git (commit 8196dee). Le code de `three-dots-could-cost-me-my-best-friend.mp4` est dans l'historique git (commit 8e7a85d).
+Contenu : le code de `my-head-grows-when-i-show-off.mp4` (tête qui gonfle, restaurant). Le code de `i-hid-one-tiny-crack.mp4` (musée) est dans l'historique git (commit 6c508e3). Le code de `one-more-centimeter.mp4` (école, corde) est dans l'historique git (commit 8196dee). Le code de `three-dots-could-cost-me-my-best-friend.mp4` est dans l'historique git (commit 8e7a85d).
 
 ## Fichiers
 - `lib.js` : personnages cubiques (`makeChar`, `pose`), visages, bulles, outils.
 - `city.js` : rue de ville (immeubles, boutiques, arbres, voitures, métro, gratte-ciel).
 - `school.js` : école mobile, cour, quartier coloré, salle de classe, bus scolaire.
 - `museum.js` : salle de musée (`makeHall`), place de la ville (`makePlaza`), fissures qui avancent (`crack(...).set(distance)`), tableaux dessinés (`painting`), vase, bureau et tampons.
-- `main.js` : lumières (`PR`, dont `hall` et `eve` pour un intérieur clair), acteurs, foule, éclats (`burst`, `puff`, `fall`), étiquettes (`lab`), plans (`shot`), sous-titres.
+- `resto.js` : restaurant (`makeRoom` : salle, cuisine ouverte, scène, affiche), porte, tables, chaises, plats, façade vue de la rue avec toit mobile (`makeFront`).
+- `main.js` : `he(taille, pose)` règle la taille de la tête du héros ; lumières (`PR`, dont `hall` et `eve` pour un intérieur clair), acteurs, foule, éclats (`burst`, `puff`, `fall`), étiquettes (`lab`), plans (`shot`), sous-titres.
 - `lines.py` : texte et intonation. `tts.py` : voix Kokoro am_adam (`PIT=1.155`). `audio.py` : bruitages et musique, calés sur les mots.
 
 ## Commandes, depuis `studiovidlab/`
@@ -18,8 +19,8 @@ Contenu : le code de `i-hid-one-tiny-crack.mp4` (fissure cachée, musée). Le co
 4. `bash go.sh sortie.mp4` en arrière-plan, puis copier la vidéo à la racine du dépôt.
 
 ## Ce qui change à chaque vidéo
-Garder le style, la voix, les sous-titres et la qualité. Réécrire `lines.py`, les plans de `main.js` et les repères de `audio.py`. Changer le lieu, les personnages, les tenues et les couleurs : ne pas resservir la rue de Max et Sam, ni l'école de Leo et Rocco, ni le musée de Nico et de sa patronne.
-Cliffhangers déjà utilisés : message sur le point de s'afficher, ruban au ras de la ligne, main qui hésite entre deux tampons (HIRED / FIRED).
+Garder le style, la voix, les sous-titres et la qualité. Réécrire `lines.py`, les plans de `main.js` et les repères de `audio.py`. Changer le lieu, les personnages, les tenues et les couleurs : ne pas resservir la rue de Max et Sam, ni l'école de Leo et Rocco, ni le musée de Nico et de sa patronne, ni le restaurant du rendez-vous avec Ava.
+Cliffhangers déjà utilisés : message sur le point de s'afficher, ruban au ras de la ligne, main qui hésite entre deux tampons (HIRED / FIRED), elle s'arrête à la porte et commence à se retourner.
 
 ## Qualité : reproches du propriétaire sur la vidéo publiée
 - Lumière : visages éclairés de face dès la première image. Le soleil doit passer au-dessus des toits, sinon toute la scène est à l'ombre et grise.
