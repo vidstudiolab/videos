@@ -43,10 +43,11 @@ Kokoro `am_adam` only, pitched up (already set in `tts.py`), expressive. One lin
 Original (nobody has seen this idea), captivating (hook, open question, surprise every 4 to 6 s, twist), serious (4 to 6 exact facts with a reliable source, saved in `facts.md`), funny (the humour comes from Gus, never bends a fact). If one is missing, rewrite.
 
 ## Publishing with Zernio: the title bug (seen on 2026-12-29)
-`posts_create` ignored `title`: YouTube used the first line of `content` (cut at 100 characters) as the title.
-- Put the exact title alone on the first line of `content`, then an empty line, then the description. Pass `title` too.
-- At the next run, check the title of the previous day's Short. If it is wrong, fix it with Zernio `call_tool` -> `posts_update_post_metadata` (post_id, platform youtube, account_id of itsguslife, title). It works only once the Short is published. Never publish again to fix a title.
-- "Published" in Zernio can come a few minutes before the Short shows on the channel page.
+`posts_create` ignored `title`: YouTube used the first line of `content` as the title. `content` must stay the description alone ("What if..."), so:
+1. `posts_create`, scheduled, with title and content.
+2. Right after, `call_tool` -> `posts_update_post` with post_id and platforms = [{"platform": "youtube", "accountId": "6b33ac6c8f2b17783331d4aa", "platformSpecificData": {"title": "THE TITLE", "visibility": "public"}}]. Check with posts_get that the post is still scheduled at the same time. (Taken from the Zernio docs, not yet tried on a real post.)
+3. Once it is published (check at 22:15), look at the real title and description. If one is wrong, fix it with `posts_update_post_metadata` (post_id, platform youtube, account_id, title, description): this one was tried and works, only on a published Short. Never publish again to fix a text.
+"Published" in Zernio can come a few minutes before the Short shows on the channel page.
 
 ## Description rule (asked by the owner)
 Every YouTube description is ONE question in English that starts with "What if" and gives the situation Gus is in, seen from the viewer's side ("What if you woke up in the middle of the dinosaurs, 66 million years ago?"). Then an empty line and #shorts #history #science #animation. Nothing else, and it does not reveal the ending.
