@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "text": "The village was down to its last drop of water.",
+   "gap": 0.3
+  },
+  {
+   "text": "So Pip started to dig.",
+   "gap": 0.45
+  },
+  {
+   "text": "Ten meters. Nothing.",
+   "gap": 0.45
+  },
+  {
+   "text": "Fifty meters. Still nothing.",
+   "gap": 0.35
+  },
+  {
+   "text": "Everyone went home.",
+   "gap": 0.4
+  },
+  {
+   "text": "At ninety nine meters, his shovel broke.",
+   "gap": 0.9
+  },
+  {
+   "text": "Pip sat down. And in the silence, he heard it.",
+   "gap": 1.1
+  },
+  {
+   "text": "He dug the last meter with his hands.",
+   "gap": 2.5
+  },
+  {
+   "text": "They called him lucky.",
+   "gap": 0.5
+  },
+  {
+   "text": "Nobody counted the first ninety nine.",
+   "gap": 1.8
+  }
+ ]
+}

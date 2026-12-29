@@ -1,0 +1,40 @@
+{
+ "channel": "Pip (youtube itsguslife)",
+ "zernio_account_id": "6b33ac6c8f2b17783331d4aa",
+ "post_times": [
+  "14:00 Europe/Paris",
+  "22:00 Europe/Paris"
+ ],
+ "episodes": [
+  {
+   "n": 1,
+   "dir": "ep01_lighthouse",
+   "file": "pip-one-stone-a-day.mp4",
+   "title": "He carried one stone a day. Everyone laughed. 🪨",
+   "description": "What would you do one tiny bit of, every single day?\n\n#pip #animation #motivation #shorts #lighthouse",
+   "status": "ready",
+   "post_id": null,
+   "scheduled_for": null,
+   "idea": "Pip builds a lighthouse one stone at a time",
+   "place": "sea cliff",
+   "number": "days, in the sun",
+   "collapse": "storm",
+   "ending": "the light stands on the first stone"
+  },
+  {
+   "n": 2,
+   "dir": "ep02_last_meter",
+   "file": "pip-the-last-meter.mp4",
+   "title": "99 meters down, his shovel broke 💧",
+   "description": "Would you have stopped at 50 meters?\n\n#pip #animation #motivation #shorts #water",
+   "status": "ready",
+   "post_id": null,
+   "scheduled_for": null,
+   "idea": "Pip digs a well for a dry village",
+   "place": "desert, underground",
+   "number": "meters, wooden sign",
+   "collapse": "shovel breaks at 99",
+   "ending": "nobody counted the first 99"
+  }
+ ]
+}

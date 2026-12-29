@@ -1,0 +1,4 @@
+*.wav
+_*
+test.jpg
+__pycache__/
