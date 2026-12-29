@@ -42,7 +42,7 @@ def tt_end(s):return [l for l in L if l['shot']==s][0]['end']
 c1=w(1,'i',1)-.06;e2=tt_end(2)+.12;c3=w(3,'one')-.1;c4=w(4,'everything')-.05;c5=w(5,'and')-.05;e5=tt_end(5)+.15;c8=w(8,'substitutes')-.06;c10=w(10,'good')-.12;c11=w(11,'and')-.05;e11=tt_end(11)+.18;GO=w(12,'i',1)-.05;BUMP=st[13]-.05;c14=w(14,'one')-.12
 cuts=[st[x] for x in st if x not in(1,)]+[c1,e2,c4,c5,c8]
 for x in cuts:put(fx,x-.15,whoosh(),.24)
-laugh(.0,c1-.05,.10,5);put(fx,c1,pop(300,.25,.55),.4);laugh(c1+.1,st[2]-.1,.05,5)
+put(fx,0,whoosh(.4),.9);put(fx,0,creak(.36,150,330),.45);put(fx,.36,pop(300,.42,3.2),.45);put(fx,.36,whoosh(.42),.7);put(fx,.8,boom(.5,75),1.6);put(fx,.8,splat(),.9);laugh(.5,c1-.05,.12,6);put(fx,c1,pop(300,.25,.55),.4);laugh(c1+.1,st[2]-.1,.05,5)
 for q in(.3,1.1):put(fx,st[2]+q,whoosh(.6),.35)
 put(fx,e2-.35,bark(),.3);put(fx,e2+.15,zap(1.0),.10);put(fx,e2+.4,drag(.9,2500,8000),.12);put(fx,e2+.75,bark(),.3);put(fx,e2+.95,bark(),.25)
 put(fx,st[3]+.2,creak(c3-st[3]-.1),.35);put(fx,c3+.1,drag(.35,800,4000),.3);ding(c3+.24,0);put(fx,c3+1.0,pop(330,.22,.55),.4)
