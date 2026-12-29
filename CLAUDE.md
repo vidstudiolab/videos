@@ -43,6 +43,18 @@ Quatrième demande du propriétaire, le 29 décembre 2026 : la qualité de `thre
 - Lumière vive, visages éclairés, fond coloré et détaillé, cadrages qui laissent voir le décor.
 - Enregistrer les améliorations du moteur dans `studiovidlab/` avec la vidéo.
 
+## Première seconde en pleine action, pour toutes les vidéos
+
+Cinquième demande du propriétaire, le 29 décembre 2026, règle permanente : la première seconde n'est jamais une image fixe, c'est une action captivante. Arranger le scénario autour de ce point clé si besoin.
+
+- À l'image 1, l'action est déjà commencée : le héros court, tombe, rattrape, se cache, lâche, tire... Pas d'approche, pas de réveil, pas de personnage debout qui parle.
+- Un grand mouvement du corps du héros et une conséquence visible (quelque chose casse, s'envole, s'échappe, arrive sur lui) avant la fin de la 1re seconde. Un simple zoom, un clignement d'yeux, un décor qui bouge ou un sous-titre animé ne comptent pas comme une action.
+- L'action appartient à l'histoire : elle montre l'enjeu ou le problème, et la suite en découle. Pas de scène choc sans rapport, pas d'extrait de la fin.
+- Écrire le scénario en partant de cette action : la choisir d'abord, puis construire le début autour. La voix commence en même temps et ne raconte pas ce qu'on voit déjà.
+- Elle reste ordinaire et crédible (règle « proche du spectateur ») et change à chaque vidéo.
+- S'applique aussi à un scénario imposé : garder l'histoire, mais ouvrir au milieu de son action la plus forte du début.
+- Contrôle avant publication : regarder 6 images de la première seconde (0 ; 0,2 ; 0,4 ; 0,6 ; 0,8 ; 1 s). Si la pose du héros ne change pas nettement, ou si on ne comprend pas ce qui se passe sans le son, refaire l'ouverture.
+
 ## Thème imposé pour la prochaine vidéo (une seule fois)
 
 Demande du propriétaire, le 29 décembre 2026 : des superpouvoirs. Si une vidéo sur ce thème est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.
