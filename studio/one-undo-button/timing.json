@@ -1,0 +1,1089 @@
+{
+"dur": 60.210208333333334,
+"lines": [
+{
+"shot": 1,
+"text": "If I lose this sled race, they crush my house.",
+"start": 0.0,
+"end": 2.052,
+"words": [
+[
+"If",
+0.0
+],
+[
+"I",
+0.145
+],
+[
+"lose",
+0.25
+],
+[
+"this",
+0.475
+],
+[
+"sled",
+0.7
+],
+[
+"race,",
+0.926
+],
+[
+"they",
+1.151
+],
+[
+"crush",
+1.376
+],
+[
+"my",
+1.642
+],
+[
+"house.",
+1.787
+]
+]
+},
+{
+"shot": 2,
+"text": "And I have never beaten Ivy.",
+"start": 2.152,
+"end": 3.376,
+"words": [
+[
+"And",
+2.152
+],
+[
+"I",
+2.331
+],
+[
+"have",
+2.431
+],
+[
+"never",
+2.648
+],
+[
+"beaten",
+2.904
+],
+[
+"Ivy.",
+3.198
+]
+]
+},
+{
+"shot": 3,
+"text": "But I had one secret weapon. My undo button.",
+"start": 3.496,
+"end": 5.762,
+"words": [
+[
+"But",
+3.496
+],
+[
+"I",
+3.671
+],
+[
+"had",
+3.77
+],
+[
+"one",
+3.945
+],
+[
+"secret",
+4.119
+],
+[
+"weapon.",
+4.408
+],
+[
+"My",
+4.936
+],
+[
+"undo",
+5.113
+],
+[
+"button.",
+5.389
+]
+]
+},
+{
+"shot": 4,
+"text": "Everyone is born with one. Press it, and today starts over.",
+"start": 5.862,
+"end": 8.388,
+"words": [
+[
+"Everyone",
+5.862
+],
+[
+"is",
+6.2
+],
+[
+"born",
+6.327
+],
+[
+"with",
+6.524
+],
+[
+"one.",
+6.721
+],
+[
+"Press",
+7.122
+],
+[
+"it,",
+7.364
+],
+[
+"and",
+7.496
+],
+[
+"today",
+7.664
+],
+[
+"starts",
+7.905
+],
+[
+"over.",
+8.184
+]
+]
+},
+{
+"shot": 5,
+"text": "The catch? Nobody remembers. Not even you.",
+"start": 8.468,
+"end": 10.341,
+"words": [
+[
+"The",
+8.468
+],
+[
+"catch?",
+8.663
+],
+[
+"Nobody",
+8.943
+],
+[
+"remembers.",
+9.265
+],
+[
+"Not",
+9.714
+],
+[
+"even",
+9.909
+],
+[
+"you.",
+10.146
+]
+]
+},
+{
+"shot": 6,
+"text": "My barber wasted his on a haircut.",
+"start": 10.441,
+"end": 11.898,
+"words": [
+[
+"My",
+10.441
+],
+[
+"barber",
+10.579
+],
+[
+"wasted",
+10.868
+],
+[
+"his",
+11.158
+],
+[
+"on",
+11.334
+],
+[
+"a",
+11.471
+],
+[
+"haircut.",
+11.57
+]
+]
+},
+{
+"shot": 7,
+"text": "His own.",
+"start": 12.018,
+"end": 12.618,
+"words": [
+[
+"His",
+12.018
+],
+[
+"own.",
+12.318
+]
+]
+},
+{
+"shot": 8,
+"text": "I saved mine for today.",
+"start": 12.778,
+"end": 13.982,
+"words": [
+[
+"I",
+12.778
+],
+[
+"saved",
+12.899
+],
+[
+"mine",
+13.204
+],
+[
+"for",
+13.463
+],
+[
+"today.",
+13.676
+]
+]
+},
+{
+"shot": 9,
+"text": "I was fast!",
+"start": 14.432,
+"end": 15.08,
+"words": [
+[
+"I",
+14.432
+],
+[
+"was",
+14.564
+],
+[
+"fast!",
+14.797
+]
+]
+},
+{
+"shot": 10,
+"text": "Ivy was faster.",
+"start": 15.38,
+"end": 16.29,
+"words": [
+[
+"Ivy",
+15.38
+],
+[
+"was",
+15.629
+],
+[
+"faster.",
+15.878
+]
+]
+},
+{
+"shot": 11,
+"text": "Last turn, and she was winning. So I slammed my button!",
+"start": 16.54,
+"end": 18.88,
+"words": [
+[
+"Last",
+16.54
+],
+[
+"turn,",
+16.708
+],
+[
+"and",
+16.876
+],
+[
+"she",
+17.015
+],
+[
+"was",
+17.153
+],
+[
+"winning.",
+17.291
+],
+[
+"So",
+17.8
+],
+[
+"I",
+17.949
+],
+[
+"slammed",
+18.057
+],
+[
+"my",
+18.415
+],
+[
+"button!",
+18.564
+]
+]
+},
+{
+"shot": 12,
+"text": "Nothing.",
+"start": 19.63,
+"end": 20.193,
+"words": [
+[
+"Nothing.",
+19.63
+]
+]
+},
+{
+"shot": 13,
+"text": "It was already used. Today.",
+"start": 20.543,
+"end": 21.926,
+"words": [
+[
+"It",
+20.543
+],
+[
+"was",
+20.673
+],
+[
+"already",
+20.839
+],
+[
+"used.",
+21.15
+],
+[
+"Today.",
+21.493
+]
+]
+},
+{
+"shot": 14,
+"text": "I had lived this day before. And I had scratched myself a message.",
+"start": 22.226,
+"end": 25.23,
+"words": [
+[
+"I",
+22.226
+],
+[
+"had",
+22.327
+],
+[
+"lived",
+22.504
+],
+[
+"this",
+22.759
+],
+[
+"day",
+22.975
+],
+[
+"before.",
+23.153
+],
+[
+"And",
+23.736
+],
+[
+"I",
+23.903
+],
+[
+"had",
+23.997
+],
+[
+"scratched",
+24.164
+],
+[
+"myself",
+24.549
+],
+[
+"a",
+24.824
+],
+[
+"message.",
+24.918
+]
+]
+},
+{
+"shot": 15,
+"text": "Not the bridge.",
+"start": 25.53,
+"end": 26.36,
+"words": [
+[
+"Not",
+25.53
+],
+[
+"the",
+25.757
+],
+[
+"bridge.",
+25.984
+]
+]
+},
+{
+"shot": 16,
+"text": "And Ivy was heading straight for it.",
+"start": 26.71,
+"end": 27.955,
+"words": [
+[
+"And",
+26.71
+],
+[
+"Ivy",
+26.852
+],
+[
+"was",
+26.995
+],
+[
+"heading",
+27.137
+],
+[
+"straight",
+27.404
+],
+[
+"for",
+27.701
+],
+[
+"it.",
+27.844
+]
+]
+},
+{
+"shot": 17,
+"text": "If I stop her, I lose my house. Maybe for nothing.",
+"start": 28.075,
+"end": 30.536,
+"words": [
+[
+"If",
+28.075
+],
+[
+"I",
+28.229
+],
+[
+"stop",
+28.341
+],
+[
+"her,",
+28.581
+],
+[
+"I",
+28.777
+],
+[
+"lose",
+28.889
+],
+[
+"my",
+29.129
+],
+[
+"house.",
+29.283
+],
+[
+"Maybe",
+29.825
+],
+[
+"for",
+30.062
+],
+[
+"nothing.",
+30.227
+]
+]
+},
+{
+"shot": 18,
+"text": "I hit her anyway!",
+"start": 30.786,
+"end": 31.597,
+"words": [
+[
+"I",
+30.786
+],
+[
+"hit",
+30.895
+],
+[
+"her",
+31.087
+],
+[
+"anyway!",
+31.279
+]
+]
+},
+{
+"shot": 19,
+"text": "And the bridge, was totally fine.",
+"start": 32.447,
+"end": 33.885,
+"words": [
+[
+"And",
+32.447
+],
+[
+"the",
+32.633
+],
+[
+"bridge,",
+32.818
+],
+[
+"was",
+33.126
+],
+[
+"totally",
+33.312
+],
+[
+"fine.",
+33.659
+]
+]
+},
+{
+"shot": 20,
+"text": "Everybody booed. I was out.",
+"start": 34.235,
+"end": 35.565,
+"words": [
+[
+"Everybody",
+34.235
+],
+[
+"booed.",
+34.721
+],
+[
+"I",
+35.024
+],
+[
+"was",
+35.143
+],
+[
+"out.",
+35.354
+]
+]
+},
+{
+"shot": 21,
+"text": "Ivy still had her button. She said, I'm undoing this.",
+"start": 35.685,
+"end": 38.052,
+"words": [
+[
+"Ivy",
+35.685
+],
+[
+"still",
+35.839
+],
+[
+"had",
+36.061
+],
+[
+"her",
+36.215
+],
+[
+"button.",
+36.369
+],
+[
+"She",
+36.885
+],
+[
+"said,",
+37.076
+],
+[
+"I'm",
+37.31
+],
+[
+"undoing",
+37.46
+],
+[
+"this.",
+37.819
+]
+]
+},
+{
+"shot": 22,
+"text": "Nobody booed after that.",
+"start": 39.802,
+"end": 41.112,
+"words": [
+[
+"Nobody",
+39.802
+],
+[
+"booed",
+40.179
+],
+[
+"after",
+40.507
+],
+[
+"that.",
+40.834
+]
+]
+},
+{
+"shot": 23,
+"text": "Then we all looked down. Every button was used. Today.",
+"start": 41.462,
+"end": 43.789,
+"words": [
+[
+"Then",
+41.462
+],
+[
+"we",
+41.632
+],
+[
+"all",
+41.742
+],
+[
+"looked",
+41.881
+],
+[
+"down.",
+42.112
+],
+[
+"Every",
+42.402
+],
+[
+"button",
+42.698
+],
+[
+"was",
+43.038
+],
+[
+"used.",
+43.244
+],
+[
+"Today.",
+43.494
+]
+]
+},
+{
+"shot": 24,
+"text": "The whole town had already lost us on that bridge. Again, and again.",
+"start": 44.089,
+"end": 47.181,
+"words": [
+[
+"The",
+44.089
+],
+[
+"whole",
+44.25
+],
+[
+"town",
+44.481
+],
+[
+"had",
+44.677
+],
+[
+"already",
+44.838
+],
+[
+"lost",
+45.139
+],
+[
+"us",
+45.335
+],
+[
+"on",
+45.461
+],
+[
+"that",
+45.587
+],
+[
+"bridge.",
+45.783
+],
+[
+"Again,",
+46.359
+],
+[
+"and",
+46.664
+],
+[
+"again.",
+46.876
+]
+]
+},
+{
+"shot": 25,
+"text": "Ivy was holding the last one. And she let go.",
+"start": 47.481,
+"end": 49.769,
+"words": [
+[
+"Ivy",
+47.481
+],
+[
+"was",
+47.657
+],
+[
+"holding",
+47.834
+],
+[
+"the",
+48.164
+],
+[
+"last",
+48.34
+],
+[
+"one.",
+48.555
+],
+[
+"And",
+49.001
+],
+[
+"she",
+49.204
+],
+[
+"let",
+49.407
+],
+[
+"go.",
+49.61
+]
+]
+},
+{
+"shot": 26,
+"text": "They still crushed my house.",
+"start": 50.219,
+"end": 51.422,
+"words": [
+[
+"They",
+50.219
+],
+[
+"still",
+50.436
+],
+[
+"crushed",
+50.692
+],
+[
+"my",
+51.026
+],
+[
+"house.",
+51.166
+]
+]
+},
+{
+"shot": 27,
+"text": "Ivy only had one chair. So I brought mine.",
+"start": 51.872,
+"end": 54.242,
+"words": [
+[
+"Ivy",
+51.872
+],
+[
+"only",
+52.084
+],
+[
+"had",
+52.343
+],
+[
+"one",
+52.555
+],
+[
+"chair.",
+52.767
+],
+[
+"So",
+53.322
+],
+[
+"I",
+53.484
+],
+[
+"brought",
+53.602
+],
+[
+"mine.",
+53.99
+]
+]
+},
+{
+"shot": 28,
+"text": "She gave me the last button, to keep it safe.",
+"start": 54.692,
+"end": 56.606,
+"words": [
+[
+"She",
+54.692
+],
+[
+"gave",
+54.868
+],
+[
+"me",
+55.083
+],
+[
+"the",
+55.22
+],
+[
+"last",
+55.397
+],
+[
+"button,",
+55.611
+],
+[
+"to",
+55.902
+],
+[
+"keep",
+56.04
+],
+[
+"it",
+56.254
+],
+[
+"safe.",
+56.392
+]
+]
+},
+{
+"shot": 29,
+"text": "I also have a cat.",
+"start": 56.856,
+"end": 57.873,
+"words": [
+[
+"I",
+56.856
+],
+[
+"also",
+56.982
+],
+[
+"have",
+57.253
+],
+[
+"a",
+57.524
+],
+[
+"cat.",
+57.65
+]
+]
+},
+{
+"shot": 30,
+"text": "If I lose this sled race...",
+"start": 58.823,
+"end": 60.06,
+"words": [
+[
+"If",
+58.823
+],
+[
+"I",
+58.978
+],
+[
+"lose",
+59.091
+],
+[
+"this",
+59.333
+],
+[
+"sled",
+59.576
+],
+[
+"race...",
+59.818
+]
+]
+}
+]
+}
