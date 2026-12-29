@@ -47,3 +47,6 @@ Original (nobody has seen this idea), captivating (hook, open question, surprise
 - Put the exact title alone on the first line of `content`, then an empty line, then the description. Pass `title` too.
 - At the next run, check the title of the previous day's Short. If it is wrong, fix it with Zernio `call_tool` -> `posts_update_post_metadata` (post_id, platform youtube, account_id of itsguslife, title). It works only once the Short is published. Never publish again to fix a title.
 - "Published" in Zernio can come a few minutes before the Short shows on the channel page.
+
+## Description rule (asked by the owner)
+Every YouTube description is ONE question in English that starts with "What if" and gives the situation Gus is in, seen from the viewer's side ("What if you woke up in the middle of the dinosaurs, 66 million years ago?"). Then an empty line and #shorts #history #science #animation. Nothing else, and it does not reveal the ending.
