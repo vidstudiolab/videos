@@ -50,4 +50,10 @@ Original (nobody has seen this idea), captivating (hook, open question, surprise
 "Published" in Zernio can come a few minutes before the Short shows on the channel page.
 
 ## Description rule (asked by the owner)
-Every YouTube description is ONE question in English that starts with "What if" and gives the situation Gus is in, seen from the viewer's side ("What if you woke up in the middle of the dinosaurs, 66 million years ago?"). Then an empty line and #shorts #history #science #animation. Nothing else, and it does not reveal the ending.
+1. ONE question in English that starts with "What if" and gives the situation Gus is in, seen from the viewer's side ("What if you woke up in the middle of the dinosaurs, 66 million years ago?"). It does not reveal the ending.
+2. An empty line.
+3. Exactly 5 hashtags, in this order (YouTube can show the first three by the title): `#whatif #timetravel #ERA #history #shorts`
+   - `#ERA` = the simplest popular word for the episode (#dinosaurs, #iceage, #egypt, #vikings, #pirates...). Open youtube.com/hashtag/WORD or search the web to check that it is used and that its videos are on the same subject. Change it at each episode.
+   - Use #science in place of #history when the episode is mostly science.
+Nothing else. No hashtag unrelated to the video (YouTube can remove the video), no #viral or #fyp.
+Once 10 Shorts are online, compare the views and adjust the 4th hashtag if the data shows a clear difference.
