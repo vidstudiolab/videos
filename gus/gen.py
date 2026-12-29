@@ -20,7 +20,8 @@ xi=fx.index("const F={")
 out=head+props+setup+fx[:xi]+fx[xi:]+"\n"+tail
 out=r(out,"DIRT=[7,9,10,12,24].includes(s.id);","DIRT=false;for(const q of EXTRA)q.g.visible=false;if(window.RESET)RESET();")
 out=re.sub(r"const HARD=new Set\(\[[^\]]*\]\)","const HARD=new Set(HARDS)",out)
-out=re.sub(r"\[3,9,15,17,20,21,22,25\]\.includes\(s\.id\)\|\|\(s\.id===16&&w\.a<wt\(16,'hunting'\)-\.4\)\?1500:1390","LOWCAP.includes(s.id)?1500:1390",out)
+out=re.sub(r"\[3,9,15,17,20,21,22,25\]\.includes\(s\.id\)\|\|\(s\.id===16&&w\.a<wt\(16,'hunting'\)-\.4\)\?1500:1390","(typeof CAPY!=='undefined'&&CAPY[s.id])||(LOWCAP.includes(s.id)?1500:1390)",out)
 assert 'HARDS)' in out and 'LOWCAP.' in out
+# CAPY={scene:y} in shots.js moves the caption of one scene
 open(V+'.js','w').write(out)
 open(V+'.html','w').write(open('index.html').read().replace('src=main.js','src=%s.js'%V))

@@ -16,7 +16,7 @@ Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, ye
 From the analysis of episode 1: 40% swiped away at the start, but those who stayed watched 43 s out of 65.
 1. First second = a captivating action, never a still picture (asked by the owner, permanent). At frame 1 the action has already started: Gus falls, runs, slips, dodges, drops something... No waking up, no walking in, no standing and talking. A big movement of his body AND a visible consequence before 1.0 s. A zoom, a blink, a moving set or an animated caption do not count. The action belongs to the story and starts the problem: choose it first, then write the script around it. The voice starts at the same time with the everyday moment and does not describe what we already see. Different action at each episode.
    Gus is big, the period is recognisable without sound. No crowd, no overlapping bubbles, no abstract background. Gus stays big for the first 6 seconds and the set is never empty or still.
-   Check: look at 6 frames of the first second (`ffmpeg -t 1.2 -i X.mp4 -vf "fps=5,scale=260:-1,tile=6x1" -frames:v 1 x.jpg`). If the pose of Gus does not clearly change, redo the opening. Episodes 1 to 3 do not follow this rule: do not copy their openings.
+   Check: look at 6 frames of the first second (`ffmpeg -t 1.2 -i X.mp4 -vf "fps=5,scale=260:-1,tile=6x1" -frames:v 1 x.jpg`). If the pose of Gus does not clearly change, redo the opening. Episode 1 does not follow this rule: do not copy its opening. Episode 2 (dropped from the sky, hits a pterosaur at 0.5 s) and episode 3 (trips, crashes at 0.42 s) were rebuilt on 2026-12-29 and are the models, not to be repeated.
 2. Gus wants one simple thing from the first seconds; every fact gets in the way of it or helps it. Never a list of facts.
 3. Clear change of place, light or main colour every 8 to 10 seconds.
 4. After the payoff, a last scene of 2 to 3 seconds shows the next period of `episodes.json` (strong picture, date, short line). It never cuts the payoff and never asks to subscribe.
@@ -28,7 +28,7 @@ Kokoro `am_adam` only, expressive. The owner asked on 2026-12-29 for a slightly 
 
 ## Files of an episode: `epNN_name/`
 - `lines.py`: script. `world.py`: changes to the base 3D world. `shots.js`: scenes. `fx.py`: sounds and music.
-- Study `ep03_first_humans` first (land, crowd, night, museum), then `ep01_before_life` (sea, wave, volcano, 2D inserts). `ep02_dinosaurs/` has `lines.py` and `scenes_reference.js` with more scenes (chase, flight, close-ups); its base is `base/main.js`.
+- Study `ep03_first_humans` first (land, crowd, night, museum), then `ep01_before_life` (sea, wave, volcano, 2D inserts). `ep02_dinosaurs/` now builds like the others (chase, flight, close-ups, night that passes in 2 s, 2D scene for the next period); `scenes_reference.js` keeps the scenes cut from its first version.
 - Draw new characters and props in `char.js` (thick `#17171F` outline, flat colours, big round eyes for the others). Expressions of Gus: blase, fine, idea, dead, shock, panic, sad, sleep, soft, wink.
 - Use `prop()`, `hab()`-like sprites, `tag()` for big texts (12 characters at most on a line), `OV` for 2D overlays, `wt(shot,'word')` to sync with a word.
 - `mood.js`: light and sky presets; add one for the period if needed.
@@ -42,6 +42,9 @@ Kokoro `am_adam` only, expressive. The owner asked on 2026-12-29 for a slightly 
 6. `python3 join.py EP EP.mp4`, then LOOK at EP/sheet.jpg.
 
 ## Mistakes already made
+- A body that spins in the air turns around its feet: move the position with sin/cos to turn around the belly, or Gus leaves the frame (see scene 1 of ep02).
+- Do not declare `OV` with const inside a scene: the overlay disappears without an error.
+- `CAPY={scene:y}` in `shots.js` moves the caption of one scene.
 - Head or legs cut by the sprite's canvas: Gus is about 410 units tall, so p*410 must stay under oy*1900. Lying down, use ox .93.
 - Caption over the face: put the scene in `LOWCAP`.
 - `wt(17,'one')` also matches "stone": choose a word that is unique, or give the index.
