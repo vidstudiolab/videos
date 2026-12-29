@@ -1,13 +1,14 @@
 # Moteur 3D de la chaîne studiovidlab
 
 À réutiliser pour chaque vidéo, au lieu de tout reconstruire. Ne concerne pas Gus.
-Contenu : le code de `one-more-centimeter.mp4` (« Un centimètre de plus »). Le code de `three-dots-could-cost-me-my-best-friend.mp4` est dans l'historique git (commit 8e7a85d).
+Contenu : le code de `i-hid-one-tiny-crack.mp4` (fissure cachée, musée). Le code de `one-more-centimeter.mp4` (école, corde) est dans l'historique git (commit 8196dee). Le code de `three-dots-could-cost-me-my-best-friend.mp4` est dans l'historique git (commit 8e7a85d).
 
 ## Fichiers
 - `lib.js` : personnages cubiques (`makeChar`, `pose`), visages, bulles, outils.
 - `city.js` : rue de ville (immeubles, boutiques, arbres, voitures, métro, gratte-ciel).
 - `school.js` : école mobile, cour, quartier coloré, salle de classe, bus scolaire.
-- `main.js` : lumières (`PR`), acteurs, foule, corde, étiquettes « +1 CM » (`lab`), plans (`shot`), sous-titres.
+- `museum.js` : salle de musée (`makeHall`), place de la ville (`makePlaza`), fissures qui avancent (`crack(...).set(distance)`), tableaux dessinés (`painting`), vase, bureau et tampons.
+- `main.js` : lumières (`PR`, dont `hall` et `eve` pour un intérieur clair), acteurs, foule, éclats (`burst`, `puff`, `fall`), étiquettes (`lab`), plans (`shot`), sous-titres.
 - `lines.py` : texte et intonation. `tts.py` : voix Kokoro am_adam (`PIT=1.155`). `audio.py` : bruitages et musique, calés sur les mots.
 
 ## Commandes, depuis `studiovidlab/`
@@ -17,7 +18,8 @@ Contenu : le code de `one-more-centimeter.mp4` (« Un centimètre de plus »). L
 4. `bash go.sh sortie.mp4` en arrière-plan, puis copier la vidéo à la racine du dépôt.
 
 ## Ce qui change à chaque vidéo
-Garder le style, la voix, les sous-titres et la qualité. Réécrire `lines.py`, les plans de `main.js` et les repères de `audio.py`. Changer le lieu, les personnages, les tenues et les couleurs : ne pas resservir la rue de Max et Sam, ni l'école de Leo et Rocco.
+Garder le style, la voix, les sous-titres et la qualité. Réécrire `lines.py`, les plans de `main.js` et les repères de `audio.py`. Changer le lieu, les personnages, les tenues et les couleurs : ne pas resservir la rue de Max et Sam, ni l'école de Leo et Rocco, ni le musée de Nico et de sa patronne.
+Cliffhangers déjà utilisés : message sur le point de s'afficher, ruban au ras de la ligne, main qui hésite entre deux tampons (HIRED / FIRED).
 
 ## Qualité : reproches du propriétaire sur la vidéo publiée
 - Lumière : visages éclairés de face dès la première image. Le soleil doit passer au-dessus des toits, sinon toute la scène est à l'ombre et grise.
