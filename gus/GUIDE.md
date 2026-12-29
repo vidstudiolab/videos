@@ -1,0 +1,40 @@
+# Gus: how to make an episode
+
+Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, yellow hoodie, noodle limbs) in real 3D sets. English Shorts, 60 to 85 s, 1080x1920, 30 fps. `episodes.json` holds the list, in chronological order.
+
+## Story rules
+- Hook (first sentence, 2 to 3 s): an everyday moment every viewer has lived ("You know when you walk in... and everybody stops talking?"). Never "This is Gus". Never "Remember that X".
+- Gus must be relatable: he wants something simple (fit in, sleep, be left alone, not be late) and it goes wrong because of him.
+- No teenager cliches (phone battery, sleeping in, failing gym...).
+- An object is allowed, but not in every episode, and it is never announced. At least one episode in two has none.
+- 4 to 6 real scientific or historical facts, each one causing something in the story. Check every fact online on a serious source. Say "probably" or "may" when it is debated. Never invent a fact; jokes must be obviously jokes.
+- Something new every 4 to 6 seconds, 15 to 20 scenes. Humour from contrast: calm Gus, crazy world. "I'm fine" once at most, at the worst moment.
+- A payoff at the end: a twist that changes the meaning of something seen earlier, then a last funny line.
+- Do not repeat the structure, the gags or the ending of the previous three episodes. No copy of an existing video, film or character. Real historical people: only light, respectful, true facts. No gore, no real tragedy played for laughs.
+
+## Voice
+Kokoro `am_adam` only, pitched up (already set in `tts.py`), expressive. One line in `lines.py`:
+`(shot, text, pause, speed, shift, range, end_bend, gain, {word: semitones})`. Excited: speed 1.05, shift 2.5, range 1.8. Ominous: speed .82, shift -2.5, range 1.3. Question: end_bend 2.5. Difficult names: add a phonetic replacement in `say()` in `tts.py`.
+
+## Files of an episode: `epNN_name/`
+- `lines.py`: script. `world.py`: changes to the base 3D world. `shots.js`: scenes. `fx.py`: sounds and music.
+- Study `ep03_first_humans` first (land, crowd, night, museum), then `ep01_before_life` (sea, wave, volcano, 2D inserts). `ep02_dinosaurs/scenes_reference.js` has more scenes (chase, flight, close-ups); its base is `base/main.js`.
+- Draw new characters and props in `char.js` (thick `#17171F` outline, flat colours, big round eyes for the others). Expressions of Gus: blase, fine, idea, dead, shock, panic, sad, sleep, soft, wink.
+- Use `prop()`, `hab()`-like sprites, `tag()` for big texts (12 characters at most on a line), `OV` for 2D overlays, `wt(shot,'word')` to sync with a word.
+- `mood.js`: light and sky presets; add one for the period if needed.
+
+## Commands (from `gus/`)
+1. `bash setup.sh`
+2. `python3 tts.py EP` then `python3 gen.py EP`
+3. `V=EP python3 prev.py x.jpg 1@.2 1@.9 2@.5 ...` (scene@progress), then LOOK at x.jpg. Do this for every scene.
+4. `python3 audio.py EP`
+5. Render in two processes: `V=EP python3 render.py 8201 1,2,3...` and `V=EP python3 render.py 8202 9,10...` (about 15 to 25 minutes in all; use the background and wait for the end)
+6. `python3 join.py EP EP.mp4`, then LOOK at EP/sheet.jpg.
+
+## Mistakes already made
+- Head or legs cut by the sprite's canvas: Gus is about 410 units tall, so p*410 must stay under oy*1900. Lying down, use ox .93.
+- Caption over the face: put the scene in `LOWCAP`.
+- `wt(17,'one')` also matches "stone": choose a word that is unique, or give the index.
+- Do not call a function `H` (it is the height), and do not reuse `w`, `st`, `r`, `tt`, `put` as variables in `fx.py`.
+- Explosion particles too close to the camera fill the screen: scale .45.
+- The first frame must already be interesting: no fade, no empty set.

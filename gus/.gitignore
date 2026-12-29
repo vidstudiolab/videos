@@ -1,0 +1,14 @@
+node_modules/
+*.onnx
+*.bin
+__pycache__/
+*.wav
+*/sc/
+*/v.mp4
+*/l.txt
+*.html
+!index.html
+ep*.js
+*.jpg
+*.log
+package*.json
