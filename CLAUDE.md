@@ -22,6 +22,16 @@ Deuxième demande du propriétaire : les deux dernières vidéos (`i-steal-lette
 - Un seul élément absurde, petit, qui rend visible cette émotion. Tout le reste du monde est normal : lieux, métiers, objets et réactions crédibles.
 - Test : enlever l'élément absurde. L'histoire doit encore tenir debout et le spectateur doit pouvoir dire « ça m'est déjà arrivé ». Sinon, changer d'idée.
 
+## Fin en cliffhanger, pour toutes les vidéos
+
+Troisième demande du propriétaire, règle permanente.
+
+- La vidéo se termine toujours par un cliffhanger : couper net juste avant la réponse, au moment où la tension est la plus forte.
+- Il pose une seule question, claire même sans le son. Tout le reste de l'histoire est compris : le retournement arrive d'abord, le cliffhanger juste après.
+- La question porte sur l'enjeu du début (va-t-il garder son ami, obtenir sa chance...), jamais sur un élément nouveau sorti de nulle part.
+- Ne pas donner la réponse dans la vidéo, le titre ou la description, et ne pas promettre de suite.
+- Changer de type de cliffhanger à chaque vidéo : ne pas reprendre celui des trois dernières.
+
 Tout le reste de la routine (style, voix, décors, publication, vérification) ne change pas.
 
 ## Sujet imposé pour la prochaine vidéo (une seule fois)
