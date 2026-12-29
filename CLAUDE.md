@@ -43,16 +43,13 @@ Quatrième demande du propriétaire, le 29 décembre 2026 : la qualité de `thre
 - Lumière vive, visages éclairés, fond coloré et détaillé, cadrages qui laissent voir le décor.
 - Enregistrer les améliorations du moteur dans `studiovidlab/` avec la vidéo.
 
-## Sujet imposé pour la prochaine vidéo (une seule fois)
+## Thème imposé pour la prochaine vidéo (une seule fois)
 
-Idée validée par le propriétaire le 29 décembre 2026. Elle remplace, pour cette vidéo seulement, le choix libre du sujet. Si une vidéo sur ce sujet est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.
+Demande du propriétaire, le 29 décembre 2026 : des superpouvoirs. Si une vidéo sur ce thème est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.
 
-- En une phrase : après une dispute, tu écris à ton ami et les trois petits points « en train d'écrire » flottent toute la journée au-dessus de sa tête, sans jamais devenir un message.
-- Enjeu, avant la 5e seconde : le héros veut une réponse, sinon il perd son meilleur ami.
-- Élément absurde, le seul : les trois petits points sont visibles au-dessus de la tête de celui qui n'ose pas envoyer son message. Tout le reste est normal.
-- Déroulement : il le suit partout dans une journée ordinaire pour deviner ce qu'il va dire, il imagine le pire, et ça l'éloigne encore plus de lui.
-- Retournement, le seul, à la fin : il voit son reflet et découvre les mêmes trois points au-dessus de sa propre tête. L'ami attendait lui aussi son message : le sien n'était jamais parti.
-- Fin en cliffhanger (demande du propriétaire) : juste après le reflet, le héros appuie enfin sur « envoyer ». Le téléphone de l'ami vibre, il lit, il lève les yeux vers lui, et ses trois points se transforment enfin en message. Couper net à cet instant, avant qu'on puisse lire la réponse.
-- Le cliffhanger pose une seule question, claire même sans le son : « qu'est-ce qu'il a répondu ? ». Le reste de l'histoire est compris. Ne pas donner la réponse dans la vidéo, le titre ou la description, et ne pas promettre de suite.
-- Deux personnages, les deux amis. Pas de famille, pas de sacrifice secret.
-- Garder l'idée, le retournement et le cliffhanger. Les dialogues, le lieu et les gags restent à écrire.
+- Le superpouvoir est le seul élément absurde. Toutes les règles ci-dessus restent valables : personne ordinaire, problème ordinaire, histoire simple, un retournement, un cliffhanger.
+- Trois scénarios ont été proposés au propriétaire, qui n'a pas encore choisi. Sans choix noté ici, prendre le scénario 1.
+
+1. **Arrêter le temps quand on panique.** Un élève doit réussir son exposé, sinon il rate son année. Dès qu'il panique, toute la classe se fige. Il en profite pour réviser et tricher, mais il fige de plus en plus souvent. Il choisit de parler sans son pouvoir, tremblant. Retournement : une élève du fond n'a jamais été figée, elle a tout vu. Cliffhanger : elle lève la main, le professeur lui donne la parole, elle ouvre la bouche. Couper. Question : va-t-elle le dénoncer ?
+2. **Devenir invisible quand personne ne retient ton prénom.** Un nouvel employé veut se faire une place au bureau. On oublie son prénom, il disparaît peu à peu. C'est drôle, puis il se retrouve seul. Il renonce à se cacher et écrit un mot à la seule collègue qui lui disait bonjour. Retournement : elle le cherchait depuis des jours, avec son badge effacé dans la main. Cliffhanger : elle regarde vers lui et commence à dire un prénom. Couper. Question : est-ce le bon ?
+3. **Une force énorme quand on stresse.** Un jeune maladroit fait un jour d'essai dans une boutique de porcelaine et veut garder la place. Plus il stresse, plus il casse. Il avoue tout au patron au lieu de cacher les morceaux. Retournement : tous les vases de la boutique sont déjà recollés. Cliffhanger : le patron tient la clé de la boutique dans une main et montre la porte de l'autre. Couper. Question : est-il pris ?
