@@ -1,0 +1,10 @@
+node_modules/
+venv/
+*.onnx
+*.bin
+*.wav
+*.mp4
+*.jpg
+*.jpg.d/
+timing.json
+l.txt

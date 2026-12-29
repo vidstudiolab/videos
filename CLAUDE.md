@@ -34,6 +34,15 @@ Troisième demande du propriétaire, règle permanente.
 
 Tout le reste de la routine (style, voix, décors, publication, vérification) ne change pas.
 
+## Moteur 3D et qualité d'image, pour toutes les vidéos
+
+Quatrième demande du propriétaire, le 29 décembre 2026 : la qualité de `three-dots-could-cost-me-my-best-friend.mp4` avait baissé, et les fichiers ne doivent pas être compressés.
+
+- Partir du moteur 3D du dossier `studiovidlab/` et lire son `README.md` avant de commencer. Ne pas le reconstruire de zéro.
+- Compresser le moins possible : rester juste sous la limite de 100 Mo par fichier de GitHub.
+- Lumière vive, visages éclairés, fond coloré et détaillé, cadrages qui laissent voir le décor.
+- Enregistrer les améliorations du moteur dans `studiovidlab/` avec la vidéo.
+
 ## Sujet imposé pour la prochaine vidéo (une seule fois)
 
 Idée validée par le propriétaire le 29 décembre 2026. Elle remplace, pour cette vidéo seulement, le choix libre du sujet. Si une vidéo sur ce sujet est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.
