@@ -23,3 +23,15 @@ Deuxième demande du propriétaire : les deux dernières vidéos (`i-steal-lette
 - Test : enlever l'élément absurde. L'histoire doit encore tenir debout et le spectateur doit pouvoir dire « ça m'est déjà arrivé ». Sinon, changer d'idée.
 
 Tout le reste de la routine (style, voix, décors, publication, vérification) ne change pas.
+
+## Sujet imposé pour la prochaine vidéo (une seule fois)
+
+Idée validée par le propriétaire le 29 décembre 2026. Elle remplace, pour cette vidéo seulement, le choix libre du sujet. Si une vidéo sur ce sujet est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.
+
+- En une phrase : après une dispute, tu écris à ton ami et les trois petits points « en train d'écrire » flottent toute la journée au-dessus de sa tête, sans jamais devenir un message.
+- Enjeu, avant la 5e seconde : le héros veut une réponse, sinon il perd son meilleur ami.
+- Élément absurde, le seul : les trois petits points sont visibles au-dessus de la tête de celui qui n'ose pas envoyer son message. Tout le reste est normal.
+- Déroulement : il le suit partout dans une journée ordinaire pour deviner ce qu'il va dire, il imagine le pire, et ça l'éloigne encore plus de lui.
+- Retournement, le seul, à la fin : il voit son reflet et découvre les mêmes trois points au-dessus de sa propre tête. L'ami attendait lui aussi son message : le sien n'était jamais parti.
+- Deux personnages, les deux amis. Pas de famille, pas de sacrifice secret.
+- Garder l'idée et la fin. Les dialogues, le lieu, les gags et la dernière image restent à écrire.
