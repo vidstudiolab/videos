@@ -41,3 +41,9 @@ Kokoro `am_adam` only, pitched up (already set in `tts.py`), expressive. One lin
 
 ## The four requirements of every script
 Original (nobody has seen this idea), captivating (hook, open question, surprise every 4 to 6 s, twist), serious (4 to 6 exact facts with a reliable source, saved in `facts.md`), funny (the humour comes from Gus, never bends a fact). If one is missing, rewrite.
+
+## Publishing with Zernio: the title bug (seen on 2026-12-29)
+`posts_create` ignored `title`: YouTube used the first line of `content` (cut at 100 characters) as the title.
+- Put the exact title alone on the first line of `content`, then an empty line, then the description. Pass `title` too.
+- At the next run, check the title of the previous day's Short. If it is wrong, fix it with Zernio `call_tool` -> `posts_update_post_metadata` (post_id, platform youtube, account_id of itsguslife, title). It works only once the Short is published. Never publish again to fix a title.
+- "Published" in Zernio can come a few minutes before the Short shows on the channel page.
