@@ -14,7 +14,9 @@ Gus is a flat 2D character (blue-grey head, purple backward cap, orange tuft, ye
 
 ## Rules to keep viewers (asked by the owner on 2026-12-29)
 From the analysis of episode 1: 40% swiped away at the start, but those who stayed watched 43 s out of 65.
-1. First frame: the danger or the crazy situation is already visible, Gus is big, the period is recognisable without reading or listening. No crowd, no overlapping bubbles, no abstract background. Gus stays big for the first 6 seconds and the set is never empty or still.
+1. First second = a captivating action, never a still picture (asked by the owner, permanent). At frame 1 the action has already started: Gus falls, runs, slips, dodges, drops something... No waking up, no walking in, no standing and talking. A big movement of his body AND a visible consequence before 1.0 s. A zoom, a blink, a moving set or an animated caption do not count. The action belongs to the story and starts the problem: choose it first, then write the script around it. The voice starts at the same time with the everyday moment and does not describe what we already see. Different action at each episode.
+   Gus is big, the period is recognisable without sound. No crowd, no overlapping bubbles, no abstract background. Gus stays big for the first 6 seconds and the set is never empty or still.
+   Check: look at 6 frames of the first second (`ffmpeg -t 1.2 -i X.mp4 -vf "fps=5,scale=260:-1,tile=6x1" -frames:v 1 x.jpg`). If the pose of Gus does not clearly change, redo the opening. Episodes 1 to 3 do not follow this rule: do not copy their openings.
 2. Gus wants one simple thing from the first seconds; every fact gets in the way of it or helps it. Never a list of facts.
 3. Clear change of place, light or main colour every 8 to 10 seconds.
 4. After the payoff, a last scene of 2 to 3 seconds shows the next period of `episodes.json` (strong picture, date, short line). It never cuts the payoff and never asks to subscribe.
@@ -45,7 +47,7 @@ Kokoro `am_adam` only, expressive. The owner asked on 2026-12-29 for a slightly 
 - `wt(17,'one')` also matches "stone": choose a word that is unique, or give the index.
 - Do not call a function `H` (it is the height), and do not reuse `w`, `st`, `r`, `tt`, `put` as variables in `fx.py`.
 - Explosion particles too close to the camera fill the screen: scale .45.
-- The first frame must already be interesting: no fade, no empty set.
+- The first second must be an action (see the rules to keep viewers): no fade, no empty set, no still pose.
 
 ## The four requirements of every script
 Original (nobody has seen this idea), captivating (hook, open question, surprise every 4 to 6 s, twist), serious (4 to 6 exact facts with a reliable source, saved in `facts.md`), funny (the humour comes from Gus, never bends a fact). If one is missing, rewrite.
