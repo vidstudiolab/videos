@@ -5,7 +5,7 @@
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
 
-### Demande du 30 décembre 2026, pour le PROCHAIN Short (une fois, à tester)
+### Demande du 30 décembre 2026 (FAITE avec « Would You Tell Him Before The Wedding? », ne pas la refaire d'office)
 La propriétaire veut que les premières secondes interagissent avec le spectateur.
 - Dès la 1re seconde, le héros regarde la caméra, en mouvement, et s'adresse au spectateur : un défi, un choix ou un « tu » lié au problème. Exemples de forme (à adapter, ne pas copier tel quel) : « Quick! Red or blue? », « Don't blink. », « Would you wave back? »
 - 4 mots maximum à l'écran. L'événement impossible est visible en même temps.
@@ -80,13 +80,33 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « I hid one tiny crack » remonte de 4 à 213 vues : elle n'est donc pas bloquée, mais elle reste loin derrière.
 - Rétention : toujours vide (« Every Lie » et « The moon quit » vérifiés). Commentaires de « Every Lie » : toujours le même, illisible.
 
+### Relevé du 30 décembre 2026 à 11 h 50 UTC (données de 8 h 56 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 41 h | 1480 | 1,4 |
+| The moon quit | 34 h | 1423 | 0,6 |
+| My grandpa is at 1% | 33 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 33 h | 1390 | 1,2 |
+| I steal people's letters | 24 h | 1259 | 0,4 |
+| Three dots | 15 h | 1187 | 1,4 |
+| I hid one tiny crack | 12 h | 1305 | 1,0 |
+| My head grows | 9 h | 1204 | 0,9 |
+| My bed won't let go of me (court) | 6 h | 1117 | 0,5 |
+| She wasn't waving at me (court) | 3 h | 901 | 1,0 |
+| My mom left me (court) | 0 h | 0 | - |
+
+- « I hid one tiny crack » a rattrapé les autres (1305 vues à 12 h) : son mauvais départ n'était qu'un retard. Inutile de vérifier une restriction.
+- À 3 h : « She wasn't waving » 901, « My bed » 840, contre 719 et 693 pour deux vidéos longues. Les deux courtes partent un peu mieux, mais elles ont moins de 24 h : à confirmer.
+- Toutes plafonnent encore entre 1200 et 1500 vues.
+- Rétention : toujours vide (« Every Lie » vérifié).
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
 - À confirmer : « I steal letters » a le plus faible. La propriétaire l'a jugée trop farfelue.
 
 ## Test de durée : courts (30 à 35 s) contre longs (45 à 55 s)
-- Tests courts faits : 3 sur 3 (« My Bed Won't Let Go Of Me », 33 s ; « She Wasn't Waving At Me », 34 s ; « My Mom Left Me In The Checkout Line », 33 s). Série terminée : la prochaine vidéo revient à 45 à 55 s.
+- Tests courts faits : 3 sur 3 (« My Bed Won't Let Go Of Me », 33 s ; « She Wasn't Waving At Me », 34 s ; « My Mom Left Me In The Checkout Line », 33 s). Série terminée. « Would You Tell Him » est revenue à 48 s.
 - Comparer ensuite les deux groupes, avec des vidéos de plus de 24 h seulement.
 
 ## Appels vidIQ payants
@@ -97,6 +117,7 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Prochain vidiq_outliers : pas avant le 2 janvier 2027. vidiq_watch_shortform_content : jamais noté ici.
 - 30 décembre 2026, 5 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 8 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
+- 30 décembre 2026, 11 h 50 UTC : solde vérifié 115, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -105,6 +126,18 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Would You Tell Him Before The Wedding? (30 décembre 2026) - test interaction
+- Lien : https://www.youtube.com/watch?v=pixicAotAZI, publié le 30 décembre 2026 à 12 h 02 UTC. Fichier : `would-you-tell-him.mp4` (48 s).
+- Idée : au mariage de son meilleur ami, il n'ose pas lui dire qu'il a de l'épinard entre les dents, et l'épinard pousse tant qu'il se tait.
+- Test interaction : dès l'image 1 le héros regarde le spectateur, le montre du doigt et demande « Would you tell him? » (4 mots), pendant que la feuille jaillit et fait sauter son verre. Rappels : « You saw it too? » (le papier toilette est visible depuis le début) et « would you tell her? ».
+- Modèle : dilemme posé au spectateur, puis arroseur arrosé (nouveau). Lieu : jardin au bord d'un lac. Relation : deux meilleurs amis.
+- Choix qui coûte : arrêter tout le mariage et crier « dude, your teeth! ».
+- Retournement : son ami lui montre le papier toilette collé à sa chaussure depuis le matin. Il traîne dans tout le jardin.
+- Cliffhanger : la mariée lève son voile et a, elle aussi, de l'épinard. Question : va-t-on le lui dire ? L'enjeu du début (dire la vérité à son ami) est réglé juste avant.
+- Phrase à partager : « Send this to the friend who would tell you. »
+- Idées écartées : un secret de fête surprise qui essaie de s'échapper de sa bouche (enjeu trop faible) ; deux mains fermées, le spectateur choisit (pas d'histoire derrière).
+- À comparer après le 31 décembre 2026 à 12 h UTC : vues, likes et commentaires face aux Shorts de 45 à 55 s. Une seule vidéo ne prouve rien.
+
 ### My Mom Left Me In The Checkout Line (30 décembre 2026) - test court 3/3
 - Lien : https://www.youtube.com/watch?v=dBbYfck63o0, publié le 30 décembre 2026 à 8 h 56 UTC. Fichier : `my-mom-left-me-in-the-checkout-line.mp4` (33 s).
 - Idée : sa mère le laisse seul à la caisse « one second », et le sol est un tapis roulant qui l'emporte vers la caissière.
