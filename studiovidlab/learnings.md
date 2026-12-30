@@ -36,13 +36,30 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - À surveiller : « I hid one tiny crack » n'a qu'une vue à 3 h, contre 719 pour « Three dots » au même âge. Retard de données ou mauvais départ : à vérifier au prochain passage.
 - Rétention : toujours vide.
 
+### Relevé du 30 décembre 2026 à 5 h 40 UTC (données de 2 h 56 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 35 h | 1473 | 1,4 |
+| The moon quit | 28 h | 1378 | 0,7 |
+| My grandpa is at 1% | 27 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 27 h | 1183 | 1,2 |
+| I steal people's letters | 18 h | 1247 | 0,4 |
+| Three dots | 9 h | 1129 | 1,5 |
+| I hid one tiny crack | 6 h | 4 | - |
+| My head grows | 3 h | 693 | 1,6 |
+| My bed won't let go of me | 0 h | 0 | - |
+
+- « I hid one tiny crack » a un vrai mauvais départ : 4 vues à 6 h, alors que « My head grows », publié après et relevé au même moment, en a 693. Ce n'est donc pas un simple retard général des données. Cause inconnue : à vérifier dans YouTube Studio (restriction, droits, visibilité) par la propriétaire.
+- « My head grows » démarre comme « Three dots » (693 contre 719 vues vers 3 h).
+- Rétention : toujours vide, même pour les Shorts de plus de 24 h.
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
 - À confirmer : « I steal letters » a le plus faible. La propriétaire l'a jugée trop farfelue.
 
 ## Test de durée : courts (30 à 35 s) contre longs (45 à 55 s)
-- Tests courts faits : 1 sur 3 (« My Bed Won't Let Go Of Me », 33 s). Encore 2, puis retour à 45 à 55 s.
+- Tests courts faits : 2 sur 3 (« My Bed Won't Let Go Of Me », 33 s ; « She Wasn't Waving At Me », 34 s). Encore 1, puis retour à 45 à 55 s.
 - Comparer ensuite les deux groupes, avec des vidéos de plus de 24 h seulement.
 
 ## Appels vidIQ payants
@@ -51,6 +68,7 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 | 30 décembre 2026 | vidiq_outliers | 5 | 115 (calculé) |
 
 - Prochain vidiq_outliers : pas avant le 2 janvier 2027. vidiq_watch_shortform_content : jamais noté ici.
+- 30 décembre 2026, 5 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -59,6 +77,17 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### She Wasn't Waving At Me (30 décembre 2026) - test court 2/3
+- Lien : https://www.youtube.com/watch?v=G1FS1WzyHf4, publié le 30 décembre 2026 à 5 h 54 UTC. Fichier : `she-wasnt-waving-at-me.mp4` (34 s).
+- Idée : il répond au salut d'une fille qui ne le saluait pas, et sa main ne s'arrête plus.
+- Modèle : malentendu (nouveau : le héros se trompe sur la situation, la chute corrige le début). Lieu : plage. Relation : deux inconnus, son premier jour, il ne connaît personne.
+- Retournement : elle demande « who? », il se retourne, il n'y a personne : elle le saluait bien, lui.
+- Cliffhanger : le ballon arrive, sa main s'arrête enfin. Question : va-t-il toucher le ballon et entrer dans l'équipe ?
+- Phrase à partager : « Send this to the friend who always waves at the wrong person. »
+- Fin : comme pour la vidéo d'avant, cliffhanger demandé par CLAUDE.md, avec la gêne du début réglée avant la coupe.
+- Idées écartées : un SMS envoyé à la mauvaise personne qu'il faut rattraper en courant (trop proche de « Three dots » et de la chute « me too ») ; un fou rire qu'on retient en classe et qui gonfle (trop proche de « My head grows »).
+- Ce qu'on teste : une gêne que tout le monde connaît, plusieurs gags courts (assis dessus, sable, crabe, maître nageur), un titre qui dit la situation et pas l'élément absurde.
+
 ### My Bed Won't Let Go Of Me (30 décembre 2026) - test court 1/3
 - Lien : https://www.youtube.com/watch?v=YQX76QDPSn0, publié le 30 décembre 2026 à 2 h 55 UTC. Fichier : `my-bed-wont-let-go-of-me.mp4` (33 s).
 - Idée : son lit refuse de le lâcher alors qu'il a le billet de train de sa sœur.
