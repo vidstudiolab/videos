@@ -5,14 +5,7 @@
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
 
-### À FAIRE : ouvrir sur un mouvement de caméra (prochaine vidéo seulement, demande du 30 décembre 2026 après « Don't Blink »)
-**État : à faire.** Après publication, marquer FAITE avec le titre et ne plus le faire d'office.
-- Dès l'image 1, la caméra est déjà en mouvement, et ce mouvement se voit nettement pendant toute la première seconde : par exemple elle fonce vers le héros, tourne autour de lui, le suit dans sa course ou plonge vers lui. Un petit zoom lent ne suffit pas.
-- La règle de `../CLAUDE.md` reste valable : le héros est lui aussi en pleine action. Le mouvement de caméra s'ajoute à l'action, il ne la remplace pas.
-- Le héros et l'événement restent lisibles : pas de flou, pas de tremblement qui cache le visage, 4 mots maximum à l'écran.
-- Compatible avec le test interaction ci-dessous (le héros peut s'adresser à la caméra pendant qu'elle bouge).
-- Contrôle : sur les 6 images de la première seconde, le cadrage doit changer nettement d'une image à l'autre.
-- Noter dans la fiche de la vidéo le mouvement choisi, pour comparer après 24 h.
+Ouverture sur un mouvement de caméra : règle permanente, dans `../CLAUDE.md`. Noter dans la fiche de chaque vidéo le mouvement choisi, pour comparer après 24 h et ne pas reprendre celui de la vidéo d'avant.
 
 ### À FAIRE : interaction avec le spectateur sur les 3 prochaines vidéos (demande du 30 décembre 2026, après « My Dad Thinks I'm Asleep »)
 **Compteur : 1 sur 3** (1 : « Don't Blink », défi). Ajouter 1 après chaque publication, avec le titre. À 3 sur 3, marquer FAITE et ne plus le faire d'office.

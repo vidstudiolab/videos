@@ -55,6 +55,16 @@ Cinquième demande du propriétaire, le 29 décembre 2026, règle permanente : l
 - S'applique aussi à un scénario imposé : garder l'histoire, mais ouvrir au milieu de son action la plus forte du début.
 - Contrôle avant publication : regarder 6 images de la première seconde (0 ; 0,2 ; 0,4 ; 0,6 ; 0,8 ; 1 s). Si la pose du héros ne change pas nettement, ou si on ne comprend pas ce qui se passe sans le son, refaire l'ouverture.
 
+## Ouverture sur un mouvement de caméra, pour toutes les vidéos
+
+Sixième demande du propriétaire, le 30 décembre 2026, règle permanente : chaque vidéo commence avec un mouvement de la caméra.
+
+- Dès l'image 1, la caméra est déjà en mouvement, et cela se voit nettement pendant toute la première seconde : elle fonce vers le héros, tourne autour de lui, le suit dans sa course, plonge vers lui... Un petit zoom lent ne suffit pas.
+- Ce mouvement s'ajoute à l'action du héros (règle « première seconde en pleine action »), il ne la remplace pas.
+- Le héros et l'événement restent lisibles : pas de flou, pas de tremblement qui cache le visage, 4 mots maximum à l'écran.
+- Changer de mouvement à chaque vidéo : ne pas reprendre celui de la vidéo d'avant.
+- Contrôle avant publication : sur les 6 images de la première seconde, le cadrage doit changer nettement d'une image à l'autre. Sinon, refaire l'ouverture.
+
 ## Thème imposé pour la prochaine vidéo (une seule fois)
 
 Demande du propriétaire, le 29 décembre 2026 : des superpouvoirs. Si une vidéo sur ce thème est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.
