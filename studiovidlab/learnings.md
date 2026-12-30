@@ -39,3 +39,6 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - Idées écartées : à chaque « oui » qu'il ne pense pas, il rapetisse ; la table s'allonge tant qu'on ne dit pas pardon (trop proche de « Three dots »).
 - Ce qu'on teste : un premier rendez-vous (sujet nouveau), une transformation comique du corps, une ouverture par une chute.
 - À comparer dans 3 jours : rétention à 3 s et à la fin, face à « Every Lie » et « I hid one tiny crack ».
+
+## Publication
+- `posts_create` ignore `title` : YouTube prend la première ligne de la description. Juste après la mise en ligne, corriger avec `posts_update_post_metadata` (post_id, platform youtube, title), puis vérifier. Ne jamais republier pour ça.
