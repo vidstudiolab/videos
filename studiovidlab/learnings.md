@@ -7,8 +7,8 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 
 Ouverture sur un mouvement de caméra : règle permanente, dans `../CLAUDE.md`. Noter dans la fiche de chaque vidéo le mouvement choisi, pour comparer après 24 h et ne pas reprendre celui de la vidéo d'avant.
 
-### À FAIRE : interaction avec le spectateur sur les 3 prochaines vidéos (demande du 30 décembre 2026, après « My Dad Thinks I'm Asleep »)
-**Compteur : 2 sur 3** (1 : « Don't Blink », défi ; 2 : « I Hate My Grandma's Meatloaf », le spectateur est complice). Ajouter 1 après chaque publication, avec le titre. À 3 sur 3, marquer FAITE et ne plus le faire d'office.
+### FAITE : interaction avec le spectateur sur 3 vidéos (demande du 30 décembre 2026, après « My Dad Thinks I'm Asleep »)
+**Compteur : 3 sur 3, série terminée** (1 : « Don't Blink », défi ; 2 : « I Hate My Grandma's Meatloaf », le spectateur est complice ; 3 : « My Teacher Is Picking Someone », le spectateur est le meilleur ami assis à côté). Ne plus le faire d'office. Reste à comparer les 4 vidéos « interaction » avec les autres, à âge égal, quand toutes ont plus de 24 h (à partir du 1er janvier 2027).
 La propriétaire veut que les premières secondes interagissent avec le spectateur. Premier essai, hors compteur : « Would You Tell Him Before The Wedding? ».
 - Changer de forme à chaque vidéo : par exemple un choix, puis un défi, puis un « tu » lié au problème. Ne pas reprendre « Would you tell him? ».
 - Durée normale : 45 à 55 s, pour comparer avec les autres vidéos longues.
@@ -169,6 +169,31 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « My mom left me » garde la première place (1597). Moins de 24 h : à confirmer.
 - Commentaires : rien de nouveau.
 
+### Relevé du 30 décembre 2026 à 23 h 40 UTC (données de 22 h 13 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 54 h | 1494 | 1,4 |
+| The moon quit | 48 h | 1451 | 0,6 |
+| My grandpa is at 1% | 47 h | 1229 | 1,1 |
+| My brother didn't pay his gravity bill | 46 h | 1392 | 1,1 |
+| I steal people's letters | 37 h | 1273 | 0,4 |
+| Three dots | 28 h | 1219 | 1,4 |
+| I hid one tiny crack | 25 h | 1479 | 1,0 |
+| My head grows | 22 h | 1203 | 0,9 |
+| My bed won't let go of me (court) | 19 h | 1180 | 0,5 |
+| She wasn't waving at me (court) | 16 h | 1159 | 0,9 |
+| My mom left me (court) | 13 h | 1610 | 1,4 |
+| Would you tell him (interaction) | 10 h | 1257 | 0,8 |
+| My dad thinks I'm asleep | 7 h | 1203 | 1,0 |
+| Don't blink (interaction) | 4 h | 1234 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 1 h | 904 | 1,8 |
+
+- « Meatloaf » : 904 vues en 1 h 10, le départ le plus rapide relevé jusqu'ici (les autres avaient 690 à 1364 vues à 3 h). Moins de 24 h : à confirmer.
+- « My mom left me » reste première (1610). Famille et enfance restent la meilleure piste.
+- Toutes les vidéos plafonnent encore entre 1150 et 1610 vues.
+- Commentaires : un encouragement sous « Meatloaf ». Aucune idée de sujet.
+- Troisième courbe de rétention, « My grandpa is at 1% » (49 s) : 154 % au début, 110 % à 10 %, 88 % à 25 %, 74 % à la moitié, 60 % à la fin. Notes face aux vidéos de même durée : 0,69 au début, 0,46 à 25 %, 0,83 à la fin. Même profil que les deux premières : le creux entre 5 et 13 s est confirmé sur trois vidéos. Encore vide pour « I hid one tiny crack » et « My mom left me ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -206,6 +231,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 30 décembre 2026, 14 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 17 h 50 UTC : solde vérifié **35**, aucun appel payant ce passage. Les 80 crédits manquants viennent d'une génération de vidéo (72, à 16 h 30) et de 4 montages (2 chacun, 16 h 37 à 16 h 44), faits hors de cette routine. Il ne se recharge que le 30 janvier 2027 et le seuil est de 20 : au plus 3 vidiq_outliers d'ici là, ou 1 vidiq_watch_shortform_content et 1 vidiq_outliers.
 - 30 décembre 2026, 20 h 40 UTC : solde vérifié **15**, sous le seuil de 20 : aucun appel payant ce passage, et aucun possible avant la recharge du 30 janvier 2027. Les 20 crédits manquants (18 h 51 à 19 h 09 : une analyse de vidéo à 10, deux lectures TikTok et YouTube à 5) ne viennent pas de cette routine. Les outils gratuits restent utilisables.
+- 30 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -214,6 +240,21 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Teacher Is Picking Someone (31 décembre 2026) - test interaction 3/3
+- Lien : publication en cours. Fichier : `my-teacher-is-picking-someone.mp4` (45 s).
+- Idée : en classe, il se cache du doigt de la prof qui cherche quelqu'un à interroger, puis il lève la main pour sauver son meilleur ami.
+- Élément absurde : le bras de la prof s'allonge et son doigt grossit quand on se cache.
+- Test interaction : le spectateur EST le meilleur ami. Dès l'image 1 le héros plonge et lui crie « Get down! ». Le doigt s'arrête sur lui, on voit ses mains, on lui donne la moitié du cupcake.
+- Mouvement de caméra de l'ouverture : elle plonge du plafond, en biais, et fonce sur le héros. (« Meatloaf » : elle tournait autour de la table.)
+- Modèle : cache-cache puis sacrifice (nouveau : trois cachettes de plus en plus bêtes). Lieu : salle de classe (nouveau décor, pas celui de « One More Centimeter »). Relation : deux meilleurs amis, la prof en menace.
+- Choix qui coûte : lever la main alors que le doigt ne le visait plus, et qu'on l'appelle déjà « Potato » pour sa dernière réponse.
+- Retournement : la prof cherchait à qui donner le dernier cupcake. Tous les autres se cachaient.
+- Cliffhanger : la vraie question arrive, le doigt s'arrête sur lui, il demande « Your turn? » et la main du spectateur commence à se lever. Question : va-t-il lui rendre la pareille ? La peur du début est réglée avant.
+- Phrase à partager : « Send this to the friend who'd raise their hand for you. »
+- Idées écartées : dire « j'adore » au coiffeur qui rate la coupe (trop proche de « Meatloaf ») ; l'ascenseur où il faut parler à un voisin dont on évite le regard (enjeu trop faible).
+- Ce qu'on teste : l'école, vécue par tout le monde ; trois gags visibles entre 5 et 17 s, sans explication de la règle, là où la rétention baisse ; une fin où le spectateur doit agir.
+- À comparer après le 1er janvier 2027 à 0 h UTC, avec les Shorts de 45 à 55 s.
+
 ### I Hate My Grandma's Meatloaf (30 décembre 2026) - test interaction 2/3
 - Lien : https://www.youtube.com/watch?v=bsEUAP_Q7Ok, publié le 30 décembre 2026 à 21 h 02 UTC. Fichier : `i-hate-my-grandmas-meatloaf.mp4` (46 s).
 - Idée : il n'ose pas dire à sa grand-mère qu'il déteste son pain de viande, et le plat grossit chaque fois qu'il dit « yum ».
