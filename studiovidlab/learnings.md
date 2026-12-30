@@ -215,7 +215,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Vidéos faites avec cette routine
 ### I Hate My Grandma's Meatloaf (30 décembre 2026) - test interaction 2/3
-- Lien : @@LINK@@. Fichier : `i-hate-my-grandmas-meatloaf.mp4` (46 s).
+- Lien : https://www.youtube.com/watch?v=bsEUAP_Q7Ok, publié le 30 décembre 2026 à 21 h 02 UTC. Fichier : `i-hate-my-grandmas-meatloaf.mp4` (46 s).
 - Idée : il n'ose pas dire à sa grand-mère qu'il déteste son pain de viande, et le plat grossit chaque fois qu'il dit « yum ».
 - Test interaction : le spectateur est complice. Dès l'image 1 il bondit et lui tend le plat : « Quick, hide this! ». Rappel après le retournement : « You can spit yours out now. »
 - Mouvement de caméra de l'ouverture : elle tourne autour de la table, de la gauche vers la face, en plongeant vers lui. (« Don't Blink » : la caméra reculait devant lui.)
