@@ -98,7 +98,7 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 
 ## Vidéos faites avec cette routine
 ### My Mom Left Me In The Checkout Line (30 décembre 2026) - test court 3/3
-- Lien : pas encore publiée. Fichier : `my-mom-left-me-in-the-checkout-line.mp4` (33 s).
+- Lien : https://www.youtube.com/watch?v=dBbYfck63o0, publié le 30 décembre 2026 à 8 h 56 UTC. Fichier : `my-mom-left-me-in-the-checkout-line.mp4` (33 s).
 - Idée : sa mère le laisse seul à la caisse « one second », et le sol est un tapis roulant qui l'emporte vers la caissière.
 - Modèle : compte à rebours physique, puis boucle (nouveau : la dernière phrase répète celle du début). Lieu : supermarché. Relation : mère et fils. Enjeu : le gâteau d'anniversaire de papa, zéro dollar.
 - Choix qui coûte : crier « Mommy! » devant tout le magasin.
