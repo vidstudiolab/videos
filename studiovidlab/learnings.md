@@ -6,7 +6,7 @@
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
 
 ### À FAIRE : interaction avec le spectateur sur les 3 prochaines vidéos (demande du 30 décembre 2026, après « My Dad Thinks I'm Asleep »)
-**Compteur : 0 sur 3.** Ajouter 1 après chaque publication, avec le titre. À 3 sur 3, marquer FAITE et ne plus le faire d'office.
+**Compteur : 1 sur 3** (1 : « Don't Blink », défi). Ajouter 1 après chaque publication, avec le titre. À 3 sur 3, marquer FAITE et ne plus le faire d'office.
 La propriétaire veut que les premières secondes interagissent avec le spectateur. Premier essai, hors compteur : « Would You Tell Him Before The Wedding? ».
 - Changer de forme à chaque vidéo : par exemple un choix, puis un défi, puis un « tu » lié au problème. Ne pas reprendre « Would you tell him? ».
 - Durée normale : 45 à 55 s, pour comparer avec les autres vidéos longues.
@@ -124,6 +124,27 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Commentaires : un « HAHA » sous « Would You Tell Him ». Aucune idée de sujet.
 - Rétention : toujours vide (« Every Lie » vérifié).
 
+### Relevé du 30 décembre 2026 à 17 h 50 UTC (données de 15 h 20 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 47 h | 1493 | 1,4 |
+| The moon quit | 41 h | 1431 | 0,6 |
+| My grandpa is at 1% | 40 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 39 h | 1391 | 1,2 |
+| I steal people's letters | 30 h | 1279 | 0,4 |
+| Three dots | 21 h | 1207 | 1,4 |
+| I hid one tiny crack | 18 h | 1431 | 1,0 |
+| My head grows | 15 h | 1206 | 0,9 |
+| My bed won't let go of me (court) | 12 h | 1191 | 0,5 |
+| She wasn't waving at me (court) | 9 h | 1147 | 0,8 |
+| My mom left me (court) | 6 h | 1576 | 1,4 |
+| Would you tell him (interaction) | 3 h | 981 | 1,0 |
+| My dad thinks I'm asleep | 16 min | 192 | 1,6 |
+
+- « My mom left me » est déjà la vidéo la plus vue de la chaîne, en 6 h (1576, contre 1493 pour « Every Lie » en 47 h). Moins de 24 h : à confirmer.
+- À 3 h, « Would you tell him » (981) fait mieux que les deux vidéos longues relevées au même âge (719 et 693). Indice favorable à l'interaction, pas une preuve.
+- Commentaires : rien de nouveau, aucune idée de sujet. Rétention : toujours vide (« Every Lie » vérifié).
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
@@ -143,6 +164,7 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - 30 décembre 2026, 8 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 11 h 50 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 14 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
+- 30 décembre 2026, 17 h 50 UTC : solde vérifié **35**, aucun appel payant ce passage. Les 80 crédits manquants viennent d'une génération de vidéo (72, à 16 h 30) et de 4 montages (2 chacun, 16 h 37 à 16 h 44), faits hors de cette routine. Il ne se recharge que le 30 janvier 2027 et le seuil est de 20 : au plus 3 vidiq_outliers d'ici là, ou 1 vidiq_watch_shortform_content et 1 vidiq_outliers.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -151,6 +173,18 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Don't Blink (30 décembre 2026) - test interaction 1/3
+- Lien : LIEN. Fichier : `dont-blink.mp4` (47 s).
+- Idée : un frère et une sœur jouent la belle chambre au concours de regard, et leurs yeux grossissent tant qu'ils ne clignent pas.
+- Test interaction : un défi. Dès l'image 1 il plonge vers la caméra, ses yeux jaillissent et il dit « Don't blink » au spectateur, qui est à la place de la petite sœur. Rappel après le retournement : « And you blinked. I saw you. »
+- Modèle : duel (nouveau : deux adversaires, chacun triche à son tour), puis il perd exprès. Lieu : maison neuve pleine de cartons, et sa cave. Relation : grand frère et petite sœur.
+- Choix qui coûte : cligner alors qu'il allait gagner, et dormir dans la cave.
+- Retournement : elle a la belle chambre, et elle descend dormir avec lui.
+- Cliffhanger : la revanche, en écran partagé ; les quatre paupières tombent. Question : qui cligne le premier ? L'enjeu du début (qui dort dans la cave) est réglé avant.
+- Phrase à partager : « Send this to the one you always let win. »
+- Idées écartées : retenir sa respiration dans un tunnel en voiture avec son frère, les joues gonflent (bonne réserve pour un prochain défi) ; « left or right? » avec sa mère au volant et une route qui s'allonge à chaque erreur (enjeu trop faible).
+- À comparer après le 31 décembre 2026 à 18 h UTC : vues, likes et commentaires face aux autres Shorts de 45 à 55 s.
+
 ### My Dad Thinks I'm Asleep (30 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=7cqVwByhq_U, publié le 30 décembre 2026 à 15 h 03 UTC. Fichier : `my-dad-thinks-im-asleep.mp4` (45 s).
 - Idée : il fait semblant de dormir pour que son père le porte jusqu'à la maison, et chaque faux ronflement le rend plus lourd.

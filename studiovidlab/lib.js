@@ -35,7 +35,7 @@ function drawFace(x,f){
  x.lineCap='round';x.lineJoin='round';
  if(f.fr){x.fillStyle='rgba(170,84,40,.55)';for(const [a,b] of[[-78,150],[-64,158],[-70,142],[78,150],[64,158],[70,142]]){x.beginPath();x.arc(128+a,b,3.4,0,7);x.fill()}}
  x.fillStyle=`rgba(240,110,95,${f.bl??.28})`;for(const s of[-1,1]){x.beginPath();x.ellipse(128+s*78,160,19,10,0,0,7);x.fill()}
- for(const s of[-1,1]){const cx=128+s*ex;x.fillStyle=ink;x.strokeStyle=ink;x.lineWidth=8;const e=f.e==='one'?(s>0?'wide':'closed'):f.e==='wink'?(s>0?'closed':'open'):f.e||'open';
+ for(const s of[-1,1]){const cx=128+s*ex;x.fillStyle=ink;x.strokeStyle=ink;x.lineWidth=8;const e=f.e==='one'?(s>0?'wide':'closed'):f.e==='wink'?(s>0?'closed':'open'):f.e||'open';if(e==='none')continue;
   if(e==='closed'){x.beginPath();x.arc(cx,ey-6,16,.35,Math.PI-.35);x.stroke()}
   else if(e==='happy'){x.beginPath();x.arc(cx,ey+12,17,Math.PI+.3,-.3);x.stroke()}
   else if(e==='wide'){x.fillStyle='#fff';x.beginPath();x.ellipse(cx,ey,24,28,0,0,7);x.fill();x.lineWidth=5;x.stroke();x.fillStyle=ink;x.beginPath();x.ellipse(cx+gx*1.1,ey+gy*1.2,11,13,0,0,7);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(cx+gx*1.1+4,ey+gy*1.2-5,4,0,7);x.fill()}
@@ -71,6 +71,19 @@ export function textBubble(txt,col='#ffffff',fg='#1c2430',bigness=1){
  for(const[x,y,r]of[[-.16,.08,.09],[-.05,-.07,.05]]){const s=new T.Mesh(new T.SphereGeometry(r,14,10),b.material);s.position.set(x,y,0);g.add(s)}
  const t=tex(Math.round(w*220),Math.round(h*220),(x,W,H)=>{x.fillStyle=fg;x.textAlign='center';x.textBaseline='middle';x.font=`${92*bigness}px ${F}`;L.forEach((l,i)=>x.fillText(l,W/2,H/2+(i-(L.length-1)/2)*97*bigness+7))});
  const p=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}));p.position.set(0,.16+h/2,.126);g.add(p);return g}
+
+/* ---------- yeux géants en 3D ---------- */
+// makeEyes(perso) puis .set({r:rayon, gx, gy, lid:0 ouvert à 1 fermé, br:sourcils, red:0 à 1, p:taille pupille, refl:0/1}). Visage : e:'none'
+const capG=(r,th)=>{const g=new T.SphereGeometry(r,40,20,0,Math.PI*2,0,th);g.rotateX(Math.PI/2);const p=g.attributes.position,u=g.attributes.uv,q=2*r*Math.sin(th);for(let i=0;i<p.count;i++)u.setXY(i,p.getX(i)/q+.5,p.getY(i)/q+.5);return g};
+export function makeEyes(c,o={}){const sm=(col,x={})=>new T.MeshStandardMaterial({color:col,roughness:.18,...x}),wh=sm('#ffffff',{emissive:0xffffff,emissiveIntensity:.12}),lidM=sm(new T.Color(c.o.skin).multiplyScalar(.93),{roughness:.6,side:T.DoubleSide}),ink=new T.MeshBasicMaterial({color:'#2a1a1c',side:T.BackSide}),dk=sm('#17111a'),iris=sm(o.iris||'#3f8f5a'),ring=sm(new T.Color(o.iris||'#3f8f5a').multiplyScalar(.5)),spec=new T.MeshBasicMaterial({color:'#ffffff',toneMapped:false}),refM=new T.MeshBasicMaterial({color:'#ffffff'});
+ const vein=tex(512,512,(x,W)=>{x.clearRect(0,0,W,W);x.strokeStyle='#e8303a';x.lineCap='round';for(let i=0;i<14;i++){const a=i/14*6.28+.2;let r=250,b=a;x.lineWidth=7;x.beginPath();x.moveTo(256+Math.cos(b)*r,256+Math.sin(b)*r);for(let k=0;k<4;k++){r-=24;b+=(k%2?1:-1)*.11;x.lineTo(256+Math.cos(b)*r,256+Math.sin(b)*r)}x.stroke()}}),veM=new T.MeshStandardMaterial({map:vein,transparent:true,roughness:.2,opacity:0,depthWrite:false});
+ const E=[-1,1].map(s=>{const g=G(c.head),add=(p,ge,m,sh)=>{const q=new T.Mesh(ge,m);q.castShadow=!!sh;p.add(q);return q};add(g,new T.SphereGeometry(1,40,28),wh,1);add(g,new T.SphereGeometry(1.075,40,28),ink);
+  const k=G(g);add(k,capG(1.004,1.25),veM);add(k,capG(1.008,.62),ring);const ir=add(k,capG(1.014,.55),iris),pu=add(k,capG(1.02,.34),dk),rf=add(k,capG(1.024,.56),refM);const s1=add(k,capG(1.032,.13),spec);s1.rotation.set(-.3,.27,0);const s2=add(k,capG(1.032,.06),spec);s2.rotation.set(.2,-.22,0);
+  const lid=(up)=>{const l=add(g,new T.SphereGeometry(1.046,40,14,0,Math.PI*2,0,Math.PI/2),lidM,0),t=add(l,new T.TorusGeometry(1.046,.035,8,40,Math.PI),dk);t.rotation.x=(up?1:-1)*Math.PI/2;if(up)l.lash=[-.62,-.21,.21,.62].map(f=>{const q=add(l,new T.BoxGeometry(.07,.3,.07),dk);q.position.set(Math.sin(f)*1.08,-.13,Math.cos(f)*1.08);q.rotation.z=f*.7;q.visible=false;return q});return l};
+  const b=mk(c.head,.34,.09,.12,c.o.brow||c.o.hc,0,0,0,.04);return{g,k,pu,rf,s1,s2,u:lid(1),l:lid(0),b,s}});
+ const e={refM};e.set=p=>{const r=p.r||0,on=r>.01;E.forEach(q=>{q.g.visible=on;q.b.visible=on;if(!on)return;const R=r*(1+(q.s>0?(p.un||0):-(p.un||0))),d=Math.max(.21,r*1.0),y=.46+Math.max(0,r-.17)*1.0;q.g.position.set(q.s*d,y,.4+R*.22);q.g.scale.set(R,R*1.04,R*.82);q.k.rotation.set(-(p.gy||0)*.5,(p.gx||0)*.55,0);const a=p.lid||0;q.u.rotation.x=lp(-.75,.5,a);q.l.rotation.x=Math.PI+lp(1.15,.5,a);q.u.lash.forEach(m=>m.visible=!!p.lash);q.pu.scale.set(p.p||1,p.p||1,1);q.rf.visible=!!p.refl;q.s1.visible=q.s2.visible=!p.refl;
+   q.b.position.set(q.s*d,y+R*1.12+.07+(p.by||0)*.1,.42+R*.35);q.b.scale.setScalar(1+R*1.3);q.b.rotation.z=-q.s*(p.br||0)*.38});veM.opacity=p.red||0;wh.color.set('#ffffff').lerp(new T.Color('#ffb0ac'),(p.red||0)*.7)};
+ e.world=(i,v)=>{E[i].g.updateWorldMatrix(true,false);return E[i].g.localToWorld(v||new T.Vector3(0,0,1))};return e}
 
 /* ---------- characters ---------- */
 const mc=new Map(),mat=c=>{let m=mc.get(c);if(!m){m=new T.MeshStandardMaterial({color:c,roughness:.62});mc.set(c,m)}return m};
