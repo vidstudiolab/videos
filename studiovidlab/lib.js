@@ -35,7 +35,7 @@ function drawFace(x,f){
  x.lineCap='round';x.lineJoin='round';
  if(f.fr){x.fillStyle='rgba(170,84,40,.55)';for(const [a,b] of[[-78,150],[-64,158],[-70,142],[78,150],[64,158],[70,142]]){x.beginPath();x.arc(128+a,b,3.4,0,7);x.fill()}}
  x.fillStyle=`rgba(240,110,95,${f.bl??.28})`;for(const s of[-1,1]){x.beginPath();x.ellipse(128+s*78,160,19,10,0,0,7);x.fill()}
- for(const s of[-1,1]){const cx=128+s*ex;x.fillStyle=ink;x.strokeStyle=ink;x.lineWidth=8;const e=f.e||'open';
+ for(const s of[-1,1]){const cx=128+s*ex;x.fillStyle=ink;x.strokeStyle=ink;x.lineWidth=8;const e=f.e==='one'?(s>0?'wide':'closed'):f.e==='wink'?(s>0?'closed':'open'):f.e||'open';
   if(e==='closed'){x.beginPath();x.arc(cx,ey-6,16,.35,Math.PI-.35);x.stroke()}
   else if(e==='happy'){x.beginPath();x.arc(cx,ey+12,17,Math.PI+.3,-.3);x.stroke()}
   else if(e==='wide'){x.fillStyle='#fff';x.beginPath();x.ellipse(cx,ey,24,28,0,0,7);x.fill();x.lineWidth=5;x.stroke();x.fillStyle=ink;x.beginPath();x.ellipse(cx+gx*1.1,ey+gy*1.2,11,13,0,0,7);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(cx+gx*1.1+4,ey+gy*1.2-5,4,0,7);x.fill()}
