@@ -112,7 +112,7 @@ export function makeChar(o){
  const dots=dotsBubble();root.add(dots);
  const blob=new T.Mesh(new T.PlaneGeometry(1.7,1.2),blobM);blob.rotation.x=-Math.PI/2;blob.position.y=.015;root.add(blob);
  const c={root,body,tor,legs,arms,head,dots,extra:null,o,bib};
- c.pose=(p={})=>{root.visible=true;root.position.set(p.x||0,p.y||0,p.z||0);bib.visible=!!p.bib;root.rotation.order='YXZ';root.rotation.set(p.rx||0,p.ry||0,p.rz||0);root.scale.setScalar(p.s||1);
+ c.pose=(p={})=>{root.visible=true;blob.visible=!(Math.abs(p.rx||0)>.6||(p.y||0)>.45);root.position.set(p.x||0,p.y||0,p.z||0);bib.visible=!!p.bib;root.rotation.order='YXZ';root.rotation.set(p.rx||0,p.ry||0,p.rz||0);root.scale.setScalar(p.s||1);
   const w=p.walk,sw=w!=null?Math.sin(w)*.62*(p.wa??1):0,bob=w!=null?Math.abs(Math.cos(w))*.05:0;
   body.position.y=(p.sit?.55:.72)+bob+(p.hop||0);body.rotation.x=0;
   legs[0].rotation.x=p.sit?-1.5:sw;legs[1].rotation.x=p.sit?-1.5:-sw;
