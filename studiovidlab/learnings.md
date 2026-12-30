@@ -20,16 +20,56 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - Commentaires : un seul, illisible. Aucune idée de sujet à en tirer.
 - Seul « Every Lie » avait plus de 24 h. Pour les autres, ce sont des indices, pas des conclusions.
 
+### Relevé du 30 décembre 2026 à 2 h 40 UTC (données YouTube de 0 h UTC)
+| Short | Âge | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 32 h | 1465 | 1,4 |
+| The moon quit | 26 h | 1370 | 0,7 |
+| My grandpa is at 1% | 24 h | 1228 | 1,1 |
+| My brother didn't pay his gravity bill | 24 h | 1182 | 1,2 |
+| I steal people's letters | 15 h | 1175 | 0,4 |
+| Three dots | 6 h | 1083 | 1,5 |
+| I hid one tiny crack | 3 h | 1 | - |
+| My head grows | 0 h | 0 | - |
+
+- Les vues plafonnent vers 1200 à 1450, puis n'avancent presque plus : YouTube teste chaque Short sur un premier public, puis s'arrête. Pour passer ce palier, il faut surtout retenir les gens au début.
+- À surveiller : « I hid one tiny crack » n'a qu'une vue à 3 h, contre 719 pour « Three dots » au même âge. Retard de données ou mauvais départ : à vérifier au prochain passage.
+- Rétention : toujours vide.
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
 - À confirmer : « I steal letters » a le plus faible. La propriétaire l'a jugée trop farfelue.
 
+## Test de durée : courts (30 à 35 s) contre longs (45 à 55 s)
+- Tests courts faits : 1 sur 3 (« My Bed Won't Let Go Of Me », 33 s). Encore 2, puis retour à 45 à 55 s.
+- Comparer ensuite les deux groupes, avec des vidéos de plus de 24 h seulement.
+
+## Appels vidIQ payants
+| Date | Outil | Crédits | Solde après |
+|---|---|---|---|
+| 30 décembre 2026 | vidiq_outliers | 5 | 115 (calculé) |
+
+- Prochain vidiq_outliers : pas avant le 2 janvier 2027. vidiq_watch_shortform_content : jamais noté ici.
+- Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
+
 ## Niche (Shorts d'histoires à personnages cubiques)
+- Relevé vidIQ du 30 décembre : les disputes de frères et sœurs et les situations de famille percent, y compris en 31 s sur de petites chaînes (1 M de vues pour une chaîne de 7 600 abonnés, 5,3 M pour une de 9 700). Souvent peu de likes : c'est la situation reconnue tout de suite qui porte la vidéo.
 - Structure courante : une règle absurde visible, la vie avec cette règle, le héros en souffre, un retournement qui renvoie au début.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Bed Won't Let Go Of Me (30 décembre 2026) - test court 1/3
+- Lien : https://www.youtube.com/watch?v=YQX76QDPSn0, publié le 30 décembre 2026 à 2 h 55 UTC. Fichier : `my-bed-wont-let-go-of-me.mp4` (33 s).
+- Idée : son lit refuse de le lâcher alors qu'il a le billet de train de sa sœur.
+- Modèle : course contre la montre (nouveau : pas de règle expliquée, pas de transformation du corps). Lieu : village enneigé et gare. Relation : frère et sœur.
+- Retournement : il avoue qu'il a dormi trop longtemps ; elle répond « me too » et arrive dans son lit.
+- Cliffhanger : elle saute vers le train, les portes se ferment. Question : aura-t-elle son train ?
+- Phrase à partager : « If someone in your family is always late, send them this. »
+- Choix à confirmer par la propriétaire : le script de la routine demande « une vraie fin », CLAUDE.md demande toujours un cliffhanger. J'ai suivi CLAUDE.md, et réglé la dispute avant la coupe.
+- Idées écartées : la voiture s'allonge chaque fois qu'un frère et une sœur crient « devant ! » ; son ventre répète tout haut qu'il a mangé le gâteau de sa sœur.
+- Ce qu'on teste : 33 s au lieu de 50, l'enjeu montré dès la 1re seconde (billet dans la main), une fin partageable.
+
 ### My Head Grows Every Time I Show Off (30 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=VksfqFRm1X8, publié le 29 décembre 2026 à 23 h 59 UTC. Fichier : `my-head-grows-when-i-show-off.mp4` (52 s).
 - Idée : au premier rendez-vous, sa tête grossit chaque fois qu'il se vante, jusqu'à ne plus voir celle qu'il veut impressionner.
@@ -41,4 +81,4 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - À comparer dans 3 jours : rétention à 3 s et à la fin, face à « Every Lie » et « I hid one tiny crack ».
 
 ## Publication
-- `posts_create` ignore `title` : YouTube prend la première ligne de la description. Juste après la mise en ligne, corriger avec `posts_update_post_metadata` (post_id, platform youtube, title), puis vérifier. Ne jamais republier pour ça.
+- `posts_create` ignore `title` : YouTube prend la première ligne de la description. Juste après la mise en ligne, corriger avec `posts_update_post_metadata` (post_id, platform youtube, title), puis vérifier. Ne jamais republier pour ça. Plus simple : mettre le titre exact en première ligne du texte.
