@@ -53,13 +53,32 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - « My head grows » démarre comme « Three dots » (693 contre 719 vues vers 3 h).
 - Rétention : toujours vide, même pour les Shorts de plus de 24 h.
 
+### Relevé du 30 décembre 2026 à 8 h 40 UTC (données de 5 h 54 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 38 h | 1479 | 1,4 |
+| The moon quit | 31 h | 1409 | 0,6 |
+| My grandpa is at 1% | 30 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 30 h | 1379 | 1,2 |
+| I steal people's letters | 21 h | 1259 | 0,4 |
+| Three dots | 12 h | 1189 | 1,4 |
+| I hid one tiny crack | 9 h | 213 | 1,4 |
+| My head grows | 6 h | 1191 | 0,9 |
+| My bed won't let go of me | 3 h | 840 | 0,8 |
+| She wasn't waving at me | 0 h | 0 | - |
+
+- À 3 h : « My bed » (court) 840, « Three dots » 719, « My head » 693. Bon départ pour le premier test court, mais c'est une seule vidéo de moins de 24 h : ne rien conclure.
+- « My brother » a repris 196 vues entre 27 h et 30 h : le palier n'est pas toujours définitif.
+- « I hid one tiny crack » remonte de 4 à 213 vues : elle n'est donc pas bloquée, mais elle reste loin derrière.
+- Rétention : toujours vide (« Every Lie » et « The moon quit » vérifiés). Commentaires de « Every Lie » : toujours le même, illisible.
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
 - À confirmer : « I steal letters » a le plus faible. La propriétaire l'a jugée trop farfelue.
 
 ## Test de durée : courts (30 à 35 s) contre longs (45 à 55 s)
-- Tests courts faits : 2 sur 3 (« My Bed Won't Let Go Of Me », 33 s ; « She Wasn't Waving At Me », 34 s). Encore 1, puis retour à 45 à 55 s.
+- Tests courts faits : 3 sur 3 (« My Bed Won't Let Go Of Me », 33 s ; « She Wasn't Waving At Me », 34 s ; « My Mom Left Me In The Checkout Line », 33 s). Série terminée : la prochaine vidéo revient à 45 à 55 s.
 - Comparer ensuite les deux groupes, avec des vidéos de plus de 24 h seulement.
 
 ## Appels vidIQ payants
@@ -69,6 +88,7 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 
 - Prochain vidiq_outliers : pas avant le 2 janvier 2027. vidiq_watch_shortform_content : jamais noté ici.
 - 30 décembre 2026, 5 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
+- 30 décembre 2026, 8 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -77,6 +97,18 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Mom Left Me In The Checkout Line (30 décembre 2026) - test court 3/3
+- Lien : pas encore publiée. Fichier : `my-mom-left-me-in-the-checkout-line.mp4` (33 s).
+- Idée : sa mère le laisse seul à la caisse « one second », et le sol est un tapis roulant qui l'emporte vers la caissière.
+- Modèle : compte à rebours physique, puis boucle (nouveau : la dernière phrase répète celle du début). Lieu : supermarché. Relation : mère et fils. Enjeu : le gâteau d'anniversaire de papa, zéro dollar.
+- Choix qui coûte : crier « Mommy! » devant tout le magasin.
+- Retournement : toutes les mamans accourent, sauf la sienne, qui papote avec une voisine.
+- Cliffhanger : elle ouvre son sac, dit « one second » et repart en courant, le tapis redémarre. Question : va-t-il garder le gâteau ?
+- Fin : comme les deux d'avant, cliffhanger demandé par CLAUDE.md. La peur du début (maman ne revient pas) est réglée juste avant.
+- Phrase à partager : « Send this to the mom who always says, one second. »
+- Idées écartées : un « rien » répondu à sa sœur fâchée qui devient un objet de plus en plus lourd (trop proche de « I hid one tiny crack ») ; un éternuement retenu pendant une photo de famille (enjeu trop faible).
+- Ce qu'on teste : une situation d'enfance que presque tout le monde a vécue, la famille (qui perce dans la niche), une fin qui boucle sur le début.
+
 ### She Wasn't Waving At Me (30 décembre 2026) - test court 2/3
 - Lien : https://www.youtube.com/watch?v=G1FS1WzyHf4, publié le 30 décembre 2026 à 5 h 54 UTC. Fichier : `she-wasnt-waving-at-me.mp4` (34 s).
 - Idée : il répond au salut d'une fille qui ne le saluait pas, et sa main ne s'arrête plus.
