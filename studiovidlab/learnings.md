@@ -8,7 +8,7 @@ Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élémen
 Ouverture sur un mouvement de caméra : règle permanente, dans `../CLAUDE.md`. Noter dans la fiche de chaque vidéo le mouvement choisi, pour comparer après 24 h et ne pas reprendre celui de la vidéo d'avant.
 
 ### À FAIRE : interaction avec le spectateur sur les 3 prochaines vidéos (demande du 30 décembre 2026, après « My Dad Thinks I'm Asleep »)
-**Compteur : 1 sur 3** (1 : « Don't Blink », défi). Ajouter 1 après chaque publication, avec le titre. À 3 sur 3, marquer FAITE et ne plus le faire d'office.
+**Compteur : 2 sur 3** (1 : « Don't Blink », défi ; 2 : « I Hate My Grandma's Meatloaf », le spectateur est complice). Ajouter 1 après chaque publication, avec le titre. À 3 sur 3, marquer FAITE et ne plus le faire d'office.
 La propriétaire veut que les premières secondes interagissent avec le spectateur. Premier essai, hors compteur : « Would You Tell Him Before The Wedding? ».
 - Changer de forme à chaque vidéo : par exemple un choix, puis un défi, puis un « tu » lié au problème. Ne pas reprendre « Would you tell him? ».
 - Durée normale : 45 à 55 s, pour comparer avec les autres vidéos longues.
@@ -147,6 +147,44 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - À 3 h, « Would you tell him » (981) fait mieux que les deux vidéos longues relevées au même âge (719 et 693). Indice favorable à l'interaction, pas une preuve.
 - Commentaires : rien de nouveau, aucune idée de sujet. Rétention : toujours vide (« Every Lie » vérifié).
 
+### Relevé du 30 décembre 2026 à 20 h 40 UTC (données de 17 h 44 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 49 h | 1495 | 1,4 |
+| The moon quit | 43 h | 1436 | 0,6 |
+| My grandpa is at 1% | 42 h | 1229 | 1,1 |
+| My brother didn't pay his gravity bill | 41 h | 1392 | 1,1 |
+| I steal people's letters | 32 h | 1273 | 0,4 |
+| Three dots | 24 h | 1212 | 1,4 |
+| I hid one tiny crack | 21 h | 1460 | 1,0 |
+| My head grows | 18 h | 1201 | 0,9 |
+| My bed won't let go of me (court) | 15 h | 1191 | 0,5 |
+| She wasn't waving at me (court) | 12 h | 1152 | 0,8 |
+| My mom left me (court) | 9 h | 1597 | 1,4 |
+| Would you tell him (interaction) | 6 h | 1225 | 0,8 |
+| My dad thinks I'm asleep | 3 h | 916 | 1,3 |
+| Don't blink (interaction) | 0 h | pas encore de données | - |
+
+- À 3 h : « My mom » 1364, « Would you tell him » 981, « My dad » 916, « She wasn't waving » 901, « My bed » 840, « Three dots » 719, « My head » 693. Les départs les plus récents sont meilleurs que les premiers.
+- « My mom left me » garde la première place (1597). Moins de 24 h : à confirmer.
+- Commentaires : rien de nouveau.
+
+### Première courbe de rétention (30 décembre 2026)
+Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
+
+| Part des spectateurs présents | Every Lie (54 s) | The moon quit (48 s) |
+|---|---|---|
+| Au tout début | 145 % | 155 % |
+| À 10 % de la vidéo (environ 5 s) | 112 % | 128 % |
+| À 25 % (environ 12 s) | 83 % | 105 % |
+| À la moitié | 65 % | 77 % |
+| À la fin | 45 % | 56 % |
+| Note face aux vidéos de même durée : début / 25 % / fin (0,5 = moyenne) | 0,67 / 0,49 / 0,80 | 0,67 / 0,54 / 0,89 |
+
+- Plus de 100 % veut dire que des gens revoient le passage.
+- Le début accroche mieux que la moyenne et la fin retient très bien. Le point faible est entre 5 et 13 s, là où ces deux vidéos expliquent leur règle : on retombe à la moyenne.
+- À faire : garder un événement visible entre 5 et 13 s, jamais une explication. Deux vidéos seulement, à confirmer avec les suivantes.
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
@@ -167,6 +205,7 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - 30 décembre 2026, 11 h 50 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 14 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 17 h 50 UTC : solde vérifié **35**, aucun appel payant ce passage. Les 80 crédits manquants viennent d'une génération de vidéo (72, à 16 h 30) et de 4 montages (2 chacun, 16 h 37 à 16 h 44), faits hors de cette routine. Il ne se recharge que le 30 janvier 2027 et le seuil est de 20 : au plus 3 vidiq_outliers d'ici là, ou 1 vidiq_watch_shortform_content et 1 vidiq_outliers.
+- 30 décembre 2026, 20 h 40 UTC : solde vérifié **15**, sous le seuil de 20 : aucun appel payant ce passage, et aucun possible avant la recharge du 30 janvier 2027. Les 20 crédits manquants (18 h 51 à 19 h 09 : une analyse de vidéo à 10, deux lectures TikTok et YouTube à 5) ne viennent pas de cette routine. Les outils gratuits restent utilisables.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -175,6 +214,20 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Hate My Grandma's Meatloaf (30 décembre 2026) - test interaction 2/3
+- Lien : @@LINK@@. Fichier : `i-hate-my-grandmas-meatloaf.mp4` (46 s).
+- Idée : il n'ose pas dire à sa grand-mère qu'il déteste son pain de viande, et le plat grossit chaque fois qu'il dit « yum ».
+- Test interaction : le spectateur est complice. Dès l'image 1 il bondit et lui tend le plat : « Quick, hide this! ». Rappel après le retournement : « You can spit yours out now. »
+- Mouvement de caméra de l'ouverture : elle tourne autour de la table, de la gauche vers la face, en plongeant vers lui. (« Don't Blink » : la caméra reculait devant lui.)
+- Modèle : politesse qui s'emballe, avec des gags très courts en deux temps (« I gave some to the plant. The plant died. »), puis vérité partagée. Lieu : cuisine de mamie. Relation : grand-mère et petit-fils.
+- Choix qui coûte : dire « Grandma, I hate it » alors qu'elle est si contente.
+- Retournement : « oh, thank goodness ». Elle le déteste aussi, elle n'en fait que parce qu'il a dit « yum » à cinq ans.
+- Cliffhanger : elle propose une pizza et attrape son sac, celui où il a caché le reste. La main est sur le fermoir. Question : va-t-elle découvrir la cachette ? Le secret du début est réglé avant.
+- Phrase à partager : « Send this to the cousin who hides it too. »
+- Idées écartées : dire « j'arrive dans 5 minutes » et le chemin s'allonge (trop proche de « My Bed ») ; faire semblant de connaître quelqu'un dont on a oublié le prénom, et son badge devient flou (enjeu trop faible).
+- Ce qu'on teste : la famille et l'enfance, comme « My mom left me » ; un gag visible toutes les 2 s entre 5 et 13 s, là où la rétention baisse.
+- À comparer après le 31 décembre 2026 à 22 h UTC, avec les Shorts de 45 à 55 s.
+
 ### Don't Blink (30 décembre 2026) - test interaction 1/3
 - Lien : https://www.youtube.com/watch?v=RysAFjyAH_8, publié le 30 décembre 2026 à 18 h 09 UTC. Fichier : `dont-blink.mp4` (47 s).
 - Idée : un frère et une sœur jouent la belle chambre au concours de regard, et leurs yeux grossissent tant qu'ils ne clignent pas.
