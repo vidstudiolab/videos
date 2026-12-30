@@ -1,0 +1,15 @@
+{
+ "lines": [
+  {"text": "A cloud crashed through Pip's roof.", "gap": 0.4},
+  {"text": "It rained on everything. So Pip climbed on a chair, to put it back.", "gap": 0.45},
+  {"text": "Too low. He stacked twelve.", "gap": 0.45},
+  {"text": "The neighbors laughed, and closed their windows.", "gap": 0.45},
+  {"text": "One hundred chairs. Two hundred.", "gap": 0.35},
+  {"text": "At three hundred, Pip sneezed.", "gap": 2.4},
+  {"text": "He looked at the mess. Then he picked up one chair.", "gap": 0.5},
+  {"text": "It took him all winter.", "gap": 1.0},
+  {"text": "One thousand chairs. He put it back in the sky.", "gap": 2.3},
+  {"text": "That night, his bed felt too dry.", "gap": 0.6},
+  {"text": "It had never fallen. It had jumped.", "gap": 1.9, "speed": 1.12}
+ ]
+}
