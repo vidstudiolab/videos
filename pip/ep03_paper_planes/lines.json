@@ -1,0 +1,15 @@
+{
+ "lines": [
+  {"text": "The bridge broke, with his best friend on the other side.", "gap": 0.35},
+  {"text": "So Pip threw her a paper plane.", "gap": 0.45},
+  {"text": "The fog ate it. He threw ten more.", "gap": 0.45},
+  {"text": "Two hundred planes. Not one answer.", "gap": 0.5},
+  {"text": "The others told him to stop.", "gap": 0.4},
+  {"text": "At nine hundred, the wind took all his paper.", "gap": 1.0},
+  {"text": "He had one sheet left. Her last letter.", "gap": 0.5},
+  {"text": "He folded it, and let it go.", "gap": 1.1},
+  {"text": "This time, he heard it land.", "gap": 0.8},
+  {"text": "He ran across every plane that had missed.", "gap": 1.3},
+  {"text": "Half of them weren't his.", "gap": 2.4, "speed": 1.08}
+ ]
+}
