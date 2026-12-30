@@ -174,7 +174,7 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 
 ## Vidéos faites avec cette routine
 ### Don't Blink (30 décembre 2026) - test interaction 1/3
-- Lien : LIEN. Fichier : `dont-blink.mp4` (47 s).
+- Lien : https://www.youtube.com/watch?v=RysAFjyAH_8, publié le 30 décembre 2026 à 18 h 09 UTC. Fichier : `dont-blink.mp4` (47 s).
 - Idée : un frère et une sœur jouent la belle chambre au concours de regard, et leurs yeux grossissent tant qu'ils ne clignent pas.
 - Test interaction : un défi. Dès l'image 1 il plonge vers la caméra, ses yeux jaillissent et il dit « Don't blink » au spectateur, qui est à la place de la petite sœur. Rappel après le retournement : « And you blinked. I saw you. »
 - Modèle : duel (nouveau : deux adversaires, chacun triche à son tour), puis il perd exprès. Lieu : maison neuve pleine de cartons, et sa cave. Relation : grand frère et petite sœur.
