@@ -5,6 +5,14 @@
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
 
+### Demande du 30 décembre 2026, pour le PROCHAIN Short (une fois, à tester)
+La propriétaire veut que les premières secondes interagissent avec le spectateur.
+- Dès la 1re seconde, le héros regarde la caméra, en mouvement, et s'adresse au spectateur : un défi, un choix ou un « tu » lié au problème. Exemples de forme (à adapter, ne pas copier tel quel) : « Quick! Red or blue? », « Don't blink. », « Would you wave back? »
+- 4 mots maximum à l'écran. L'événement impossible est visible en même temps.
+- L'histoire répond ensuite vraiment à cette adresse (on voit ce que donne le choix ou le défi), idéalement avec un rappel à la fin.
+- Pas de chantage aux likes ou aux commentaires.
+- Après publication : noter ici « test interaction », et après 24 h comparer avec les autres Shorts de même durée. Une seule vidéo ne prouve rien.
+
 ## Chiffres relevés le 30 décembre 2026
 | Short | Âge au relevé | Vues | Likes | Likes pour 100 vues |
 |---|---|---|---|---|
