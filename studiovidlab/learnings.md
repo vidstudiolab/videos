@@ -100,6 +100,27 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Toutes plafonnent encore entre 1200 et 1500 vues.
 - Rétention : toujours vide (« Every Lie » vérifié).
 
+### Relevé du 30 décembre 2026 à 14 h 40 UTC (données de 11 h 48 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 43 h | 1492 | 1,4 |
+| The moon quit | 37 h | 1427 | 0,6 |
+| My grandpa is at 1% | 36 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 36 h | 1390 | 1,2 |
+| I steal people's letters | 26 h | 1268 | 0,4 |
+| Three dots | 18 h | 1203 | 1,4 |
+| I hid one tiny crack | 15 h | 1389 | 1,1 |
+| My head grows | 12 h | 1204 | 0,9 |
+| My bed won't let go of me (court) | 9 h | 1188 | 0,5 |
+| She wasn't waving at me (court) | 6 h | 1135 | 0,8 |
+| My mom left me (court) | 3 h | 1364 | 1,6 |
+| Would you tell him | 0 h | pas encore de données | - |
+
+- À 3 h : « My mom left me » fait 1364 vues, le meilleur départ de la chaîne (901, 840, 719 et 693 pour les autres), avec 22 likes. Souvenir d'enfance et parent : piste à suivre, à confirmer après 24 h.
+- Comparaison courts contre longs : pas encore possible, les trois courts ont moins de 24 h.
+- Commentaires : un « HAHA » sous « Would You Tell Him ». Aucune idée de sujet.
+- Rétention : toujours vide (« Every Lie » vérifié).
+
 ## Ce qu'on en tire
 - Meilleur modèle : « Every Lie ». Raison probable : la règle se voit sur le corps, elle grandit à chaque étape, et la chute est gentille.
 - À confirmer : « Three dots » a le meilleur taux de likes. Situation très ordinaire, enjeu clair (un ami).
@@ -118,6 +139,7 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - 30 décembre 2026, 5 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 8 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - 30 décembre 2026, 11 h 50 UTC : solde vérifié 115, aucun appel payant ce passage.
+- 30 décembre 2026, 14 h 40 UTC : solde vérifié 115, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -126,6 +148,17 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Dad Thinks I'm Asleep (30 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=7cqVwByhq_U, publié le 30 décembre 2026 à 15 h 03 UTC. Fichier : `my-dad-thinks-im-asleep.mp4` (45 s).
+- Idée : il fait semblant de dormir pour que son père le porte jusqu'à la maison, et chaque faux ronflement le rend plus lourd.
+- Modèle : secret partagé avec le spectateur (nouveau : on sait dès la 1re phrase ce que l'autre personnage est censé ignorer), puis aveu. Lieu : allée d'une maison. Relation : père et fils.
+- Choix qui coûte : dire « Dad, I'm awake » et risquer de ne plus jamais être porté.
+- Retournement : « I know. You've been faking since you were four. »
+- Cliffhanger : le lendemain il ne fait plus semblant, il lève les bras ; le père se penche et ouvre la bouche. Question : va-t-il le porter ? Cliffhanger gardé car CLAUDE.md le demande ; le secret du début est réglé avant.
+- Phrase à partager : « Send this to the dad who always knew. »
+- Idées écartées : appeler la maîtresse « maman » devant toute la classe, et le mot reste collé à lui ; le dernier biscuit mangé en cachette qui croustille de plus en plus fort (trop proche de « I hid one tiny crack »).
+- Ce qu'on teste : souvenir d'enfance avec un parent, comme « My mom left me », mais en 45 s et avec une fin tendre. À comparer après 24 h.
+
 ### Would You Tell Him Before The Wedding? (30 décembre 2026) - test interaction
 - Lien : https://www.youtube.com/watch?v=pixicAotAZI, publié le 30 décembre 2026 à 12 h 02 UTC. Fichier : `would-you-tell-him.mp4` (48 s).
 - Idée : au mariage de son meilleur ami, il n'ose pas lui dire qu'il a de l'épinard entre les dents, et l'épinard pousse tant qu'il se tait.
