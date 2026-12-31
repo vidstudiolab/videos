@@ -246,6 +246,33 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Le palier de 1150 à 1610 vues tient toujours pour toutes les vidéos de plus de 6 h.
 - Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me », « I hid one tiny crack », « My brother » et « I steal letters ».
 
+### Relevé du 31 décembre 2026 à 8 h 40 UTC (données de 5 h 52 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 61 h | 1496 | 1,4 |
+| The moon quit | 55 h | 1480 | 0,6 |
+| My grandpa is at 1% | 54 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 54 h | 1394 | 1,1 |
+| I steal people's letters | 44 h | 1277 | 0,4 |
+| Three dots | 36 h | 1223 | 1,4 |
+| I hid one tiny crack | 33 h | 1485 | 1,0 |
+| My head grows | 30 h | 1204 | 0,9 |
+| My bed won't let go of me (court) | 27 h | 1183 | 0,5 |
+| She wasn't waving at me (court) | 24 h | 1166 | 0,9 |
+| My mom left me (court) | 21 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 18 h | 1267 | 0,8 |
+| My dad thinks I'm asleep | 15 h | 1235 | 1,1 |
+| Don't blink (interaction) | 12 h | 1252 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 9 h | 1350 | 1,1 |
+| My teacher is picking someone (interaction) | 6 h | 1180 | 0,3 |
+| My dad told the whole pool | 3 h | 753 | 1,3 |
+| Stop copying me | 0 h | pas encore de données | - |
+
+- « My Dad Told » : 753 vues à 3 h, dans le bas des derniers départs (840 à 1364), mais bons likes. Moins de 24 h : à confirmer.
+- Courts contre longs, première indication : les deux courts de 24 h font 1183 et 1166 vues ; les huit longs de plus de 24 h vont de 1204 à 1496. Le troisième court (« My mom left me », 21 h) est premier avec 1614. Le sujet compte donc plus que la durée. À confirmer au prochain passage, quand les trois courts auront 24 h.
+- « My mom left me » reste la vidéo la plus vue : une maman, une attente, un lieu ordinaire.
+- Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me », « I hid one tiny crack », « Three dots » et « My brother ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -286,6 +313,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 30 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -294,6 +322,22 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Mom Said Two Minutes (31 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=1pIf8UKQRUc, publié le 31 décembre 2026 à 9 h 04 UTC. Fichier : `my-mom-said-two-minutes.mp4` (45 s).
+- Idée : sa mère a dit « deux minutes », elle croise Linda, et il vieillit pendant qu'elles papotent.
+- Élément absurde : la barbe qui pousse et blanchit tant que les mamans parlent. Règle jamais expliquée, on la voit à 0,5 s.
+- Mouvement de caméra de l'ouverture : elle poursuit la mère et le fils au ras du sol, par l'arrière, les double et arrive de face. (« Stop Copying Me » : elle décollait du sol et tournait autour des skateurs.)
+- Action de la 1re seconde : sa mère court en le tirant comme un drapeau, elle freine, il retombe et la barbe jaillit.
+- Modèle : attente qui fait vieillir, avec une horloge visible (de 2 h 15 à 3 h), puis un miroir caché (nouveau). Lieu : petit port. Relation : mère et fils, puis meilleurs amis. Enjeu : la fête d'anniversaire de son meilleur ami à trois heures.
+- Choix qui coûte : couper la parole aux adultes. Il est privé de gâteau.
+- Retournement : Linda se décale, le roi de la fête attendait derrière elle, avec la même barbe. Indice visible dès le plan 2 : le ballon rouge qui dépasse derrière Linda.
+- Vraie fin, puis cliffhanger : son ami lui donne la moitié de son gâteau, les barbes tombent. En voiture, Linda toque à la vitre, la mère approche le doigt du bouton, un premier poil sort au menton des enfants. Coupé. Question : vont-ils arriver à la fête ?
+- Phrase à partager : « Send this to the friend who waited with you. »
+- Idées écartées : quand sa mère l'appelle par son nom complet, le nom devient de plus en plus long et lourd (enjeu trop faible) ; la dernière frite au restaurant avec son grand-père (trop proche de « Three dots »).
+- Ce qu'on teste : une attente avec sa mère, comme la vidéo la plus vue de la chaîne ; une horloge qui montre l'enjeu sans le son ; un gag visible toutes les 2 à 3 s entre 5 et 16 s.
+- Proche de « My mom left me » (une maman qui bavarde) : ne pas refaire de maman ni d'attente dans les trois prochaines vidéos.
+- À comparer après le 1er janvier 2027 à 10 h UTC, avec les Shorts de 45 à 55 s.
+
 ### Stop Copying Me! (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=5pFu319OAYM, publié le 31 décembre 2026 à 6 h 02 UTC. Fichier : `stop-copying-me.mp4` (46 s).
 - Idée : son petit frère le copie, et chaque fois qu'il lui crie d'arrêter, il y en a un de plus.
