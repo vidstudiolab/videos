@@ -302,6 +302,11 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « My Mom Said » a de bons likes pour son âge (13).
 - Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me » et « I hid one tiny crack ».
 
+### Relevé du 31 décembre 2026 à 14 h 40 UTC (données de 11 h 48 UTC, les mêmes qu'au passage de 12 h)
+- Zernio n'a rien resynchronisé depuis midi : pas de nouveau tableau. Seuls changements : « Every Lie » 1511 vues, « The moon quit » 1483, « I hid one tiny crack » 1486. Les 11 vidéos de plus de 24 h font 1204 à 1614 vues : le palier tient toujours.
+- « My Sister Always Gets The Front Seat » a déjà 14 likes à 2 h 40, plus que « My Mom Said » (12), « Stop Copying Me » (10) et « My Dad Told » (7), pourtant plus anciennes. Vues pas encore connues. Moins de 24 h : à confirmer.
+- Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me » et « I hid one tiny crack ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -344,14 +349,32 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
 - Relevé vidIQ du 30 décembre : les disputes de frères et sœurs et les situations de famille percent, y compris en 31 s sur de petites chaînes (1 M de vues pour une chaîne de 7 600 abonnés, 5,3 M pour une de 9 700). Souvent peu de likes : c'est la situation reconnue tout de suite qui porte la vidéo.
 - Structure courante : une règle absurde visible, la vie avec cette règle, le héros en souffre, un retournement qui renvoie au début.
+- 31 décembre 2026, recherche web : selon deux sondages cités par la presse, 34 à 41 % des parents américains ont déjà fait croire à leurs enfants qu'il était minuit au réveillon. Situation très partagée, utilisée pour « Don't Yawn! ».
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Don't Yawn! (31 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=cVfF1qNwm8k, publié le 31 décembre 2026 à 15 h 06 UTC. Fichier : `dont-yawn.mp4` (45 s).
+- Idée : au réveillon, un garçon veut voir minuit pour la première fois, mais s'il bâille, papi l'envoie au lit.
+- Élément absurde : ses bâillements aspirent tout (oreiller, manteaux, sapin). Règle jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle est aspirée vers sa bouche, en vrille. (« Front Seat » : elle reculait le long de la voiture.)
+- Action de la 1re seconde : bâillement géant en plein saut, le pop-corn et un coussin s'engouffrent dans sa bouche, il la referme avec les mains.
+- Modèle : fausse victoire au milieu (nouveau : il gagne à 17 s, puis découvre que c'était faux). Lieu : salon et chambre, le soir du 31 décembre. Relation : papi et petit-fils.
+- Choix qui coûte : laisser le vrai minuit derrière lui pour aller chercher papi, qui dort.
+- Retournement : papi avait avancé l'horloge avec un balai. Indices visibles : on le voit passer avec le balai, puis de dos devant l'horloge ; les rideaux sont fermés au faux minuit.
+- Cliffhanger : le grand compteur affiche 1, papi ouvre les yeux, puis la bouche, et c'est le plus gros bâillement de tous. Coupé. Question : vont-ils voir minuit ? Le dernier bâillement s'enchaîne avec le premier quand la vidéo boucle.
+- Phrase à partager : « Send this to whoever let you stay up late. »
+- Idées écartées : dire « j'adore » devant un cadeau raté qui grossit (trop proche de « Meatloaf ») ; l'ami à qui on rend sa salutation avec la mauvaise poignée de main (enjeu trop faible).
+- Ce qu'on teste : un sujet d'actualité, publié le jour même (attention : l'intérêt peut retomber dès le 1er janvier) ; un bâillement, qui est contagieux ; un compte à rebours à l'écran de 10 à 1 sur les 20 dernières secondes.
+- Il y a encore une attente et une horloge, comme dans « My Mom Said » : choix fait pour la date. Ne pas refaire d'horloge, d'attente ni de grand-parent dans les trois prochaines.
+- À comparer après le 1er janvier 2027 à 16 h UTC, avec les Shorts de 45 à 55 s.
+
 ### My Sister Always Gets The Front Seat (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=ONIYSn1kbPc, publié le 31 décembre 2026 à 12 h 03 UTC. Fichier : `my-sister-always-gets-the-front-seat.mp4` (45 s).
 - Idée : il se bat avec sa grande sœur pour la place de devant, jusqu'au jour où elle la lui laisse, parce qu'elle part à l'université.
