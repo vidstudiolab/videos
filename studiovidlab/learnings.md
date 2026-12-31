@@ -273,6 +273,35 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « My mom left me » reste la vidéo la plus vue : une maman, une attente, un lieu ordinaire.
 - Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me », « I hid one tiny crack », « Three dots » et « My brother ».
 
+### Relevé du 31 décembre 2026 à 12 h UTC (données de 11 h 48 UTC ; les 6 plus anciennes, de 8 h 46 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 64 h | 1500 | 1,4 |
+| The moon quit | 58 h | 1480 | 0,6 |
+| My grandpa is at 1% | 57 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 57 h | 1394 | 1,1 |
+| I steal people's letters | 47 h | 1277 | 0,4 |
+| Three dots | 39 h | 1224 | 1,4 |
+| I hid one tiny crack | 36 h | 1485 | 1,0 |
+| My head grows | 36 h | 1204 | 0,9 |
+| My bed won't let go of me (court) | 33 h | 1299 | 0,6 |
+| She wasn't waving at me (court) | 30 h | 1436 | 0,9 |
+| My mom left me (court) | 27 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 24 h | 1267 | 0,8 |
+| My dad thinks I'm asleep | 21 h | 1239 | 1,0 |
+| Don't blink (interaction) | 18 h | 1262 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 15 h | 1373 | 1,1 |
+| My teacher is picking someone (interaction) | 12 h | 1184 | 0,3 |
+| My dad told the whole pool | 9 h | 1007 | 0,7 |
+| Stop copying me | 6 h | 956 | 1,0 |
+| My mom said two minutes | 3 h | 754 | 1,7 |
+
+- **Courts contre longs, les trois courts ont plus de 24 h** : 1450 vues en moyenne pour les 3 courts (1299, 1436, 1614), 1349 pour les 8 longs de plus de 24 h (1204 à 1500), pourtant plus âgés. Léger avantage aux courts, mais 3 vidéos seulement et des sujets différents : c'est un indice, pas une preuve. Proposition à la propriétaire : refaire quelques vidéos de 30 à 35 s. Tant qu'elle n'a pas décidé, garder 45 à 55 s.
+- « She Wasn't Waving » est passée de 1166 à 1436 vues entre 24 h et 30 h : une vidéo peut repartir après 24 h.
+- Les départs du 31 décembre sont plus lents : 753 vues à 3 h pour « My Dad Told », 754 pour « My Mom Said », contre 901 à 1364 la veille. À 6 h, « Stop Copying Me » fait 956, contre 1117 à 1576. Causes possibles, non vérifiées : jour de fête, ou huit vidéos par jour qui se partagent le même public.
+- « My Mom Said » a de bons likes pour son âge (13).
+- Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me » et « I hid one tiny crack ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -296,7 +325,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Test de durée : courts (30 à 35 s) contre longs (45 à 55 s)
 - Tests courts faits : 3 sur 3 (« My Bed Won't Let Go Of Me », 33 s ; « She Wasn't Waving At Me », 34 s ; « My Mom Left Me In The Checkout Line », 33 s). Série terminée. « Would You Tell Him » est revenue à 48 s.
-- Comparer ensuite les deux groupes, avec des vidéos de plus de 24 h seulement.
+- Comparaison faite le 31 décembre 2026 à 12 h UTC : 1450 vues en moyenne pour les courts, 1349 pour les longs. Avantage léger, pas une preuve (voir le relevé).
 
 ## Appels vidIQ payants
 | Date | Outil | Crédits | Solde après |
@@ -314,6 +343,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -322,6 +352,22 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Sister Always Gets The Front Seat (31 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=ONIYSn1kbPc, publié le 31 décembre 2026 à 12 h 03 UTC. Fichier : `my-sister-always-gets-the-front-seat.mp4` (45 s).
+- Idée : il se bat avec sa grande sœur pour la place de devant, jusqu'au jour où elle la lui laisse, parce qu'elle part à l'université.
+- Élément absurde : la voiture de papi s'allonge tant qu'ils se disputent. Règle jamais expliquée, on la voit dès la 1re seconde.
+- Mouvement de caméra de l'ouverture : elle est à côté d'eux, recule le long de la voiture qui s'étire et pivote pour les voir de face. (« My Mom Said » : elle les poursuivait au ras du sol, puis les doublait.)
+- Action de la 1re seconde : ils plongent tous les deux vers la portière, elle file, ils s'écrasent sur la route.
+- Modèle : course à deux, puis victoire qui n'a plus de goût (nouveau : il obtient ce qu'il voulait, et n'en veut plus). Lieu : route de campagne, puis campus. Relation : petit frère et grande sœur.
+- Choix qui coûte : fermer la portière et laisser vide la place dont il a toujours rêvé.
+- Retournement : elle lâche la poignée, et on comprend où ils vont. Indice visible dès la 1re seconde : les cartons « COLLEGE » sur le coffre.
+- Vraie fin, puis cliffhanger : il monte derrière avec elle et ils se battent pour l'accoudoir. Après l'université, la place de devant est à lui et il déteste ça ; une main attrape la poignée et la portière s'entrouvre. Coupé. Question : est-ce qu'elle revient ? Le début (« Front seat! ») s'enchaîne quand la vidéo boucle.
+- Phrase à partager : « Send this to whoever always stole your front seat. »
+- Idées écartées : ne pas savoir quoi faire de son visage pendant qu'on lui chante joyeux anniversaire (enjeu trop faible) ; un secret confié par un ami qui gonfle ses joues (enjeu trop faible, déjà écarté).
+- Ce qu'on teste : une dispute de frère et sœur avec une fin émouvante ; six gags courts entre 3 et 17 s ; le départ d'un aîné, jamais traité ici.
+- À éviter dans les trois prochaines : frères et sœurs, voiture, départ.
+- À comparer après le 1er janvier 2027 à 13 h UTC, avec les Shorts de 45 à 55 s.
+
 ### My Mom Said Two Minutes (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=1pIf8UKQRUc, publié le 31 décembre 2026 à 9 h 04 UTC. Fichier : `my-mom-said-two-minutes.mp4` (45 s).
 - Idée : sa mère a dit « deux minutes », elle croise Linda, et il vieillit pendant qu'elles papotent.
