@@ -241,7 +241,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Vidéos faites avec cette routine
 ### My Teacher Is Picking Someone (31 décembre 2026) - test interaction 3/3
-- Lien : publication en cours. Fichier : `my-teacher-is-picking-someone.mp4` (45 s).
+- Lien : https://www.youtube.com/watch?v=giOulnYDEG8, publié le 31 décembre 2026 à 0 h 03 UTC. Fichier : `my-teacher-is-picking-someone.mp4` (45 s).
 - Idée : en classe, il se cache du doigt de la prof qui cherche quelqu'un à interroger, puis il lève la main pour sauver son meilleur ami.
 - Élément absurde : le bras de la prof s'allonge et son doigt grossit quand on se cache.
 - Test interaction : le spectateur EST le meilleur ami. Dès l'image 1 le héros plonge et lui crie « Get down! ». Le doigt s'arrête sur lui, on voit ses mains, on lui donne la moitié du cupcake.
