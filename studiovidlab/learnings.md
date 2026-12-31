@@ -307,6 +307,35 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « My Sister Always Gets The Front Seat » a déjà 14 likes à 2 h 40, plus que « My Mom Said » (12), « Stop Copying Me » (10) et « My Dad Told » (7), pourtant plus anciennes. Vues pas encore connues. Moins de 24 h : à confirmer.
 - Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me » et « I hid one tiny crack ».
 
+### Relevé du 31 décembre 2026 à 17 h 40 UTC (données de 14 h 40 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 70 h | 1519 | 1,4 |
+| The moon quit | 64 h | 1483 | 0,6 |
+| My grandpa is at 1% | 63 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 62 h | 1394 | 1,1 |
+| I steal people's letters | 53 h | 1277 | 0,4 |
+| Three dots | 45 h | 1224 | 1,4 |
+| I hid one tiny crack | 42 h | 1488 | 1,0 |
+| My head grows | 39 h | 1205 | 0,9 |
+| My bed won't let go of me (court) | 36 h | 1330 | 0,6 |
+| She wasn't waving at me (court) | 33 h | 1437 | 0,9 |
+| My mom left me (court) | 30 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 27 h | 1267 | 0,8 |
+| My dad thinks I'm asleep | 24 h | 1240 | 1,0 |
+| Don't blink (interaction) | 20 h | 1262 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 18 h | 1384 | 1,1 |
+| My teacher is picking someone (interaction) | 15 h | 1195 | 0,3 |
+| My dad told the whole pool | 12 h | 1035 | 0,7 |
+| Stop copying me | 9 h | 960 | 1,0 |
+| My mom said two minutes | 6 h | 787 | 1,5 |
+| My sister always gets the front seat | 3 h | 814 | 1,7 |
+| Don't yawn | 0 h | pas encore de données | - |
+
+- Les vidéos du 31 décembre font nettement moins de vues que celles de la veille au même âge : à 6 h, 787 pour « My Mom Said », contre 1117 à 1576. À 12 h, 1035 pour « My Dad Told », contre 1152 à 1305. Causes possibles, non vérifiées : jour de fête, ou huit vidéos par jour qui se partagent le même public. Proposition à la propriétaire : essayer 3 ou 4 vidéos par jour pendant quelques jours, pour comparer.
+- Les likes restent bons (1,5 et 1,7 pour les deux dernières) : les sujets plaisent, c'est la diffusion qui baisse.
+- Commentaires : rien de nouveau, aucune idée de sujet.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -350,6 +379,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -359,6 +389,24 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Promised I'd Walk Him Every Day (31 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=e9nRrOUT5Ec, publié le 31 décembre 2026 à 18 h 00 UTC. Fichier : `i-promised-id-walk-him.mp4` (45 s).
+- Idée : il a promis de promener son chien tous les jours, et le chien grossit chaque fois qu'il lui répond « pas maintenant ».
+- Élément absurde : le chien qui grossit, jusqu'à la taille de la maison. Règle jamais expliquée, on la voit à 0,2 s.
+- Mouvement de caméra de l'ouverture : elle part penchée au ras des feuilles et monte d'un coup en reculant, au rythme du chien qui gonfle. (« Don't Yawn! » : elle était aspirée en vrille.)
+- Action de la 1re seconde : le garçon freine des talons, laisse tendue ; le chien enfle et l'arrache du sol.
+- Modèle : cadeaux de plus en plus gros (bâton, arbre, facteur), puis silence (nouveau : le moment triste, c'est quand le chien arrête de demander). Lieu : jardin d'automne, puis rue de la ville. Relation : un enfant et son chien.
+- Enjeu dès 1,5 s : papa arrive avec une pancarte « FREE DOG ».
+- Choix qui coûte : éteindre son jeu à dix secondes de la victoire, au dernier niveau.
+- Vraie fin : la balade, le chien redevient petit, il emporte la pancarte comme un bâton.
+- Retournement : il propose à papa de venir, papa répond « not now, buddy » sans lever les yeux, et c'est le garçon qui grandit. Indice visible depuis le début : papa ne lâche jamais son téléphone.
+- Cliffhanger : l'ombre du garçon géant couvre papa, le téléphone commence à baisser, il lève les yeux. Coupé. Question : va-t-il venir ? « Not now, buddy » s'enchaîne avec « Not now, Peanut! » quand la vidéo boucle.
+- Phrase à partager : « Send this to whoever walks the dog at your house. »
+- Idées écartées : répondre « you too » au serveur qui souhaite bon appétit (enjeu trop faible) ; prêter son stylo à la fille qu'on aime bien et ne plus oser le réclamer (enjeu trop faible).
+- Ce qu'on teste : un animal comme deuxième personnage, jamais fait ici ; un titre qui est une promesse que beaucoup d'enfants ont faite ; un moment triste au milieu.
+- À éviter dans les trois prochaines : chien, père, héros ou objet qui grossit, téléphone.
+- À comparer après le 1er janvier 2027 à 18 h UTC, avec les Shorts de 45 à 55 s.
+
 ### Don't Yawn! (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=cVfF1qNwm8k, publié le 31 décembre 2026 à 15 h 06 UTC. Fichier : `dont-yawn.mp4` (45 s).
 - Idée : au réveillon, un garçon veut voir minuit pour la première fois, mais s'il bâille, papi l'envoie au lit.
