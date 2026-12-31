@@ -194,6 +194,32 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Commentaires : un encouragement sous « Meatloaf ». Aucune idée de sujet.
 - Troisième courbe de rétention, « My grandpa is at 1% » (49 s) : 154 % au début, 110 % à 10 %, 88 % à 25 %, 74 % à la moitié, 60 % à la fin. Notes face aux vidéos de même durée : 0,69 au début, 0,46 à 25 %, 0,83 à la fin. Même profil que les deux premières : le creux entre 5 et 13 s est confirmé sur trois vidéos. Encore vide pour « I hid one tiny crack » et « My mom left me ».
 
+### Relevé du 31 décembre 2026 à 2 h 40 UTC (données de 1 h UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 57 h | 1496 | 1,4 |
+| The moon quit | 51 h | 1464 | 0,6 |
+| My grandpa is at 1% | 49 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 49 h | 1394 | 1,1 |
+| I steal people's letters | 40 h | 1276 | 0,4 |
+| Three dots | 31 h | 1219 | 1,4 |
+| I hid one tiny crack | 28 h | 1483 | 1,0 |
+| My head grows | 25 h | 1204 | 0,9 |
+| My bed won't let go of me (court) | 22 h | 1181 | 0,5 |
+| She wasn't waving at me (court) | 19 h | 1165 | 0,9 |
+| My mom left me (court) | 16 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 13 h | 1266 | 0,8 |
+| My dad thinks I'm asleep | 10 h | 1223 | 1,0 |
+| Don't blink (interaction) | 7 h | 1239 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 4 h | 1292 | 1,2 |
+| My teacher is picking someone (interaction) | 1 h | 361 | 1,7 |
+
+- « My mom left me » reste première (1614). « Meatloaf » est à 1292 en 4 h, mais ralentit déjà : le palier de 1200 à 1600 vues tient toujours.
+- Les 8 vidéos de plus de 24 h font 1204 à 1496 vues. Aucune n'a dépassé ce palier.
+- Courts contre longs : aucun court n'a encore 24 h de données. À faire au prochain passage de l'après-midi.
+- Commentaires sous « My Teacher » : un merci et « I have a hard time right now » (personne qui dit traverser un moment difficile : la propriétaire peut vouloir lui répondre). Aucune idée de sujet.
+- Rétention : encore vide pour « I hid one tiny crack », « My mom left me » et « My brother ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -232,6 +258,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 30 décembre 2026, 17 h 50 UTC : solde vérifié **35**, aucun appel payant ce passage. Les 80 crédits manquants viennent d'une génération de vidéo (72, à 16 h 30) et de 4 montages (2 chacun, 16 h 37 à 16 h 44), faits hors de cette routine. Il ne se recharge que le 30 janvier 2027 et le seuil est de 20 : au plus 3 vidiq_outliers d'ici là, ou 1 vidiq_watch_shortform_content et 1 vidiq_outliers.
 - 30 décembre 2026, 20 h 40 UTC : solde vérifié **15**, sous le seuil de 20 : aucun appel payant ce passage, et aucun possible avant la recharge du 30 janvier 2027. Les 20 crédits manquants (18 h 51 à 19 h 09 : une analyse de vidéo à 10, deux lectures TikTok et YouTube à 5) ne viennent pas de cette routine. Les outils gratuits restent utilisables.
 - 30 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -240,6 +267,21 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Dad Told The Whole Pool I'd Jump (31 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=SM2_gwz-uN0, publié le 31 décembre 2026 à 2 h 59 UTC. Fichier : `my-dad-told-the-whole-pool.mp4` (45 s).
+- Idée : son père a dit à toute la piscine qu'il sauterait, et le plongeoir monte tant qu'il cherche des excuses.
+- Élément absurde : le plongeoir qui monte jusqu'aux nuages.
+- Mouvement de caméra de l'ouverture : elle suit la course de côté, puis passe au-dessus du vide et regarde vers le bas. (« My Teacher » : elle plongeait du plafond.)
+- Action de la 1re seconde : il court, freine au bout de la planche, bras qui moulinent, ses lunettes tombent dans le vide.
+- Modèle : excuses de plus en plus ridicules, puis la peur qui se dégonfle (nouveau : ce qu'on voyait était grossi par sa peur). Lieu : piscine. Relation : père et fils.
+- Choix qui coûte : crier « Dad! I'm scared! » devant tout le monde au lieu de redescendre et d'inventer une excuse.
+- Retournement : la planche était à un mètre de l'eau (« three feet high. It always was. »).
+- Vraie fin, puis cliffhanger : il saute dans les bras de son père. Puis c'est au tour du père, le plongeoir s'envole, il bascule ; en bas, son fils ouvre les bras. Question : va-t-il sauter ?
+- Phrase à partager : « Send this to the one who waited in the water for you. »
+- Idées écartées : un petit frère qui copie tout et se multiplie chaque fois qu'on lui dit d'arrêter (bonne réserve) ; avoir perdu la boîte en plastique préférée de sa mère (enjeu trop faible).
+- Ce qu'on teste : retour sans adresse au spectateur, après trois tests interaction ; une image spectaculaire (la hauteur) sur une peur d'enfance ; un gag visible toutes les 2 à 3 s entre 5 et 16 s.
+- À comparer après le 1er janvier 2027 à 4 h UTC, avec les Shorts de 45 à 55 s.
+
 ### My Teacher Is Picking Someone (31 décembre 2026) - test interaction 3/3
 - Lien : https://www.youtube.com/watch?v=giOulnYDEG8, publié le 31 décembre 2026 à 0 h 03 UTC. Fichier : `my-teacher-is-picking-someone.mp4` (45 s).
 - Idée : en classe, il se cache du doigt de la prof qui cherche quelqu'un à interroger, puis il lève la main pour sauver son meilleur ami.
