@@ -295,7 +295,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Vidéos faites avec cette routine
 ### Stop Copying Me! (31 décembre 2026)
-- Lien : @@LINK@@. Fichier : `stop-copying-me.mp4` (46 s).
+- Lien : https://www.youtube.com/watch?v=5pFu319OAYM, publié le 31 décembre 2026 à 6 h 02 UTC. Fichier : `stop-copying-me.mp4` (46 s).
 - Idée : son petit frère le copie, et chaque fois qu'il lui crie d'arrêter, il y en a un de plus.
 - Élément absurde : le petit frère qui se dédouble. Règle jamais expliquée, on la voit dès la 1re seconde.
 - Mouvement de caméra de l'ouverture : elle décolle du sol avec les skateurs et tourne autour d'eux en se redressant. (« My Dad Told » : elle suivait la course de côté puis passait au-dessus du vide.)
