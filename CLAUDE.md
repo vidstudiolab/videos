@@ -65,6 +65,19 @@ Sixième demande du propriétaire, le 30 décembre 2026, règle permanente : cha
 - Changer de mouvement à chaque vidéo : ne pas reprendre celui de la vidéo d'avant.
 - Contrôle avant publication : sur les 6 images de la première seconde, le cadrage doit changer nettement d'une image à l'autre. Sinon, refaire l'ouverture.
 
+## Tester du nouveau à chaque vidéo, puis suivre ce qui marche
+
+Septième demande du propriétaire, le 31 décembre 2026, règle permanente.
+
+- Chaque vidéo teste une chose nouvelle, jamais essayée sur la chaîne : type d'accroche, structure, type de personnage, ton, rythme, durée, style de titre, type de fin... Une seule nouveauté importante à la fois, pour savoir ce qui a fait la différence.
+- L'écrire dans la fiche de la vidéo dans `studiovidlab/learnings.md`, sur une ligne « Nouveauté testée : ... ». Lire d'abord les fiches passées pour ne pas refaire un test déjà fait.
+- À chaque passage, vérifier les vues de TOUTES les vidéos en ligne, même anciennes. Dès qu'une vidéo dépasse 10 000 vues, elle devient le modèle : le noter tout en haut de `studiovidlab/learnings.md`, avec son lien, ses vues et ce qui l'explique probablement (accroche, situation, structure, rythme, titre, fin).
+- Les vidéos suivantes se basent alors sur ce modèle : garder ce qui a marché, avec une nouvelle histoire, un nouveau lieu et de nouveaux personnages. Ne jamais republier ni recopier la vidéo.
+- Même avec un modèle, continuer à tester une petite nouveauté par vidéo, sans toucher à ce qui fait marcher le modèle.
+- Si plusieurs vidéos dépassent 10 000 vues, partir de la plus vue et noter ce qu'elles ont en commun.
+- Tant qu'aucune vidéo n'a dépassé 10 000 vues, continuer à tester des choses vraiment différentes, pas des variantes de la même idée.
+- Pour la structure, le modèle passe avant la consigne de la routine qui demande d'en changer à chaque vidéo. Les autres règles de ce fichier restent valables.
+
 ## Thème imposé pour la prochaine vidéo (une seule fois)
 
 Demande du propriétaire, le 29 décembre 2026 : des superpouvoirs. Si une vidéo sur ce thème est déjà dans le dépôt ou sur la chaîne, ignorer cette partie et choisir un nouveau sujet.

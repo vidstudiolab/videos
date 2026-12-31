@@ -2,6 +2,9 @@
 
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
+## Modèle à suivre (vidéo de plus de 10 000 vues)
+Aucun pour l'instant, au 31 décembre 2026 : la plus vue est « My Mom Left Me In The Checkout Line » (1614 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
 
