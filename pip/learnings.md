@@ -1,6 +1,16 @@
 # Pip: what we learned
 Newest first. For each Short: views, retention, comments, probable reason, decision for the next one.
 
+2026-12-31, evening (reading of 14:42 UTC; four Shorts, still no rule):
+- Ep 4 little cloud: 429 views, 2 likes only 1 h 42 after release (7 likes at 5 h 45). Ep 2, same 14:00 slot, had 104 views in the reading of its first evening and needed about 25 h to reach 400. So ep 4 starts much faster than ep 2 at the same hour: the hour alone does not explain the good result of ep 3.
+- Ep 3 paper planes: 1153 views, 9 likes at 17 h 40, against 1139 six hours earlier. It has almost stopped growing: it seems to have reached the end of its first push.
+- Ep 2: 400 views, 5 likes at 25 h 40. Ep 1: 410 views, 4 likes at 39 h. Both still climb slowly. 0 comments on the four.
+- Retention: empty for ep 1 and ep 3. Channel insights: 0 everywhere. We still do not know where people leave.
+- Probable reasons (guesses): ep 3 and 4 both have an odd event, a big number in the title, and something happening TO Pip or his home at second 0. Ep 1 and 2 are quieter "patient work" stories. The channel may also simply be shown more as it gets older: we cannot separate that yet.
+- Decisions for ep 6: 1) keep an odd event that hits Pip's home + a big number in the title; 2) test a new kind of ending: hide the answer in plain sight from the first image (the four ponds), so people may watch again to check. Compare its watch ratio with the others once retention exists.
+- To check next: ep 5 (22:00) against ep 3 (22:00) at the same age, and ep 4 at 24 h against ep 2 (400).
+- Originality check for ep 6: two web searches, no Short or film found with an island that is a giant's button. Two other ideas dropped: Pip chasing his own runaway shadow (too close to a famous tale), feeding cakes to an angry volcano (predictable).
+
 2026-12-31, noon (reading of 08:28 UTC; three Shorts, still no rule):
 - Ep 3 paper planes: 1139 views, 9 likes at about 11 h 30. Ep 1 lighthouse had 254 at 9 to 12 h. Ep 2 last meter had 263 views, 2 likes at about 19 h 30 (104 in the reading of the day before). So ep 3 has at least 4 times the views of the others, even against an older ep 2.
 - Ep 1: 365 views, 4 likes at about 33 h, so it is still growing slowly. 0 comments on the three.
