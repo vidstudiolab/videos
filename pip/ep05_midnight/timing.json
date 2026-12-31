@@ -1,0 +1,55 @@
+{
+ "lines": [
+  {
+   "text": "The village clock broke, on the last day of the year.",
+   "start": 0.25,
+   "end": 2.557
+  },
+  {
+   "text": "No clock, no midnight. So Pip pushed the hand himself.",
+   "start": 2.907,
+   "end": 5.689
+  },
+  {
+   "text": "One minute. Ten. A hundred.",
+   "start": 6.089,
+   "end": 7.546
+  },
+  {
+   "text": "Everyone was home for the party. Almost everyone.",
+   "start": 7.996,
+   "end": 10.524
+  },
+  {
+   "text": "Six hundred minutes. The others went to bed.",
+   "start": 11.124,
+   "end": 13.289
+  },
+  {
+   "text": "At two minutes to midnight, he slipped.",
+   "start": 13.739,
+   "end": 15.335
+  },
+  {
+   "text": "Half an hour, gone.",
+   "start": 17.435,
+   "end": 18.379
+  },
+  {
+   "text": "He climbed back up, and pushed it again.",
+   "start": 19.379,
+   "end": 21.14
+  },
+  {
+   "text": "Midnight came half an hour late.",
+   "start": 22.74,
+   "end": 24.194
+  },
+  {
+   "text": "So did his mom.",
+   "start": 26.394,
+   "end": 27.347
+  }
+ ],
+ "total": 29.95
+}

@@ -1,0 +1,12 @@
+{"lines": [
+  {"text": "The village clock broke, on the last day of the year.", "gap": 0.35},
+  {"text": "No clock, no midnight. So Pip pushed the hand himself.", "gap": 0.4},
+  {"text": "One minute. Ten. A hundred.", "gap": 0.45},
+  {"text": "Everyone was home for the party. Almost everyone.", "gap": 0.6},
+  {"text": "Six hundred minutes. The others went to bed.", "gap": 0.45},
+  {"text": "At two minutes to midnight, he slipped.", "gap": 2.1},
+  {"text": "Half an hour, gone.", "gap": 1.0},
+  {"text": "He climbed back up, and pushed it again.", "gap": 1.6},
+  {"text": "Midnight came half an hour late.", "gap": 2.2},
+  {"text": "So did his mom.", "gap": 2.6, "speed": 1.05}
+]}

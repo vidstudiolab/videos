@@ -1,6 +1,17 @@
 # Pip: what we learned
 Newest first. For each Short: views, retention, comments, probable reason, decision for the next one.
 
+2026-12-31, noon (reading of 08:28 UTC; three Shorts, still no rule):
+- Ep 3 paper planes: 1139 views, 9 likes at about 11 h 30. Ep 1 lighthouse had 254 at 9 to 12 h. Ep 2 last meter had 263 views, 2 likes at about 19 h 30 (104 in the reading of the day before). So ep 3 has at least 4 times the views of the others, even against an older ep 2.
+- Ep 1: 365 views, 4 likes at about 33 h, so it is still growing slowly. 0 comments on the three.
+- Likes per 100 views are about the same (ep 1: 1.1, ep 2: 0.8, ep 3: 0.8): people do not like ep 3 more often, YouTube showed it to more people.
+- Retention: empty for ep 1 and ep 3. Channel insights: 0 everywhere, so not processed. We still do not know where people leave.
+- Probable reasons for ep 3 (guesses, one case only): Pip himself in danger at second 0, a loved one in the stakes, a big odd number plus a mystery in the title. The 22:00 slot may also explain it: ep 2 went out at 14:00, so hour and story cannot be separated yet.
+- Decisions for ep 5: 1) keep what ep 3 had: Pip hanging in danger in the first image, a loved one at stake (his mom), title = big odd number + something goes wrong; 2) let the viewer see what Pip does not (mom's lantern on the mountain road in the background) and make his mistake the cause of the happy ending.
+- To check: ep 4 (14:00) against ep 2 (14:00) at the same age, to separate the hour from the story.
+- Originality check for ep 5: two web searches, no Short or film found with someone pushing a clock hand toward midnight. Two other ideas dropped: a stranded whale watered with a teacup (too close to known kindness tales), an island that is a sleeping turtle (old legend, predictable).
+- Ep 5 happens on New Year's Eve: best posted at the evening slot of 31 December.
+
 2026-12-30, evening (still too early for a rule):
 - Ep 1 lighthouse: still 254 views, 4 likes, 0 comments (last Zernio sync 11:40 UTC, about 12 h after release): same number as this morning's reading. Either YouTube stopped testing it or the counter is late; we cannot tell which.
 - Ep 2 last meter, about 6 h after release: 1 like, 0 comments; views not returned yet (sync "pending"). No same-age comparison possible.
