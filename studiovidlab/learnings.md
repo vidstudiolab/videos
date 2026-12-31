@@ -220,6 +220,32 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Commentaires sous « My Teacher » : un merci et « I have a hard time right now » (personne qui dit traverser un moment difficile : la propriétaire peut vouloir lui répondre). Aucune idée de sujet.
 - Rétention : encore vide pour « I hid one tiny crack », « My mom left me » et « My brother ».
 
+### Relevé du 31 décembre 2026 à 5 h 40 UTC (données de 3 h 07 UTC, pas plus récentes)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 59 h | 1496 | 1,4 |
+| The moon quit | 53 h | 1463 | 0,6 |
+| My grandpa is at 1% | 52 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 51 h | 1394 | 1,1 |
+| I steal people's letters | 42 h | 1276 | 0,4 |
+| Three dots | 33 h | 1223 | 1,4 |
+| I hid one tiny crack | 30 h | 1484 | 1,0 |
+| My head grows | 27 h | 1204 | 0,9 |
+| My bed won't let go of me (court) | 24 h | 1182 | 0,5 |
+| She wasn't waving at me (court) | 21 h | 1166 | 0,9 |
+| My mom left me (court) | 18 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 15 h | 1267 | 0,8 |
+| My dad thinks I'm asleep | 12 h | 1230 | 1,0 |
+| Don't blink (interaction) | 9 h | 1248 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 6 h | 1309 | 1,1 |
+| My teacher is picking someone (interaction) | 3 h | 989 | 0,3 |
+| My dad told the whole pool | 7 min | 5 | - |
+
+- « My Teacher » : 989 vues à 3 h, un bon départ (690 à 1364 pour les autres), mais très peu de likes (3). Moins de 24 h : à confirmer.
+- Premier court à 24 h : « My bed » (1182 vues, 0,5 like pour 100), un peu sous les longs au même âge (1203 à 1479 relevés entre 22 et 28 h). Les deux autres courts n'ont pas encore 24 h de données : ne pas conclure.
+- Le palier de 1150 à 1610 vues tient toujours pour toutes les vidéos de plus de 6 h.
+- Commentaires : rien de nouveau. Rétention : encore vide pour « My mom left me », « I hid one tiny crack », « My brother » et « I steal letters ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -259,6 +285,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 30 décembre 2026, 20 h 40 UTC : solde vérifié **15**, sous le seuil de 20 : aucun appel payant ce passage, et aucun possible avant la recharge du 30 janvier 2027. Les 20 crédits manquants (18 h 51 à 19 h 09 : une analyse de vidéo à 10, deux lectures TikTok et YouTube à 5) ne viennent pas de cette routine. Les outils gratuits restent utilisables.
 - 30 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -267,6 +294,21 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Stop Copying Me! (31 décembre 2026)
+- Lien : @@LINK@@. Fichier : `stop-copying-me.mp4` (46 s).
+- Idée : son petit frère le copie, et chaque fois qu'il lui crie d'arrêter, il y en a un de plus.
+- Élément absurde : le petit frère qui se dédouble. Règle jamais expliquée, on la voit dès la 1re seconde.
+- Mouvement de caméra de l'ouverture : elle décolle du sol avec les skateurs et tourne autour d'eux en se redressant. (« My Dad Told » : elle suivait la course de côté puis passait au-dessus du vide.)
+- Action de la 1re seconde : saut en skate, il se retourne et crie, le petit frère se dédouble en l'air, il perd sa planche.
+- Modèle : effet miroir (nouveau : la règle se retourne contre le héros, il copiait lui aussi quelqu'un). L'indice est visible depuis le début : tout le monde porte la même tenue. Lieu : skatepark. Relation : grand frère et petit frère.
+- Choix qui coûtent : dire « never seen him before » pour avoir la place sur le canapé, puis rendre sa casquette et sa place.
+- Retournement : le grand du canapé lui dit « stop copying me », et il se dédouble à son tour.
+- Vraie fin, puis cliffhanger : « copy me all you want ». Puis c'est lui qui copie la démarche du petit frère, qui se retourne et commence « stop... ». Il se met à trembler comme avant un dédoublement. Coupé. Question : va-t-il le dire ? La dernière phrase s'enchaîne avec la première quand la vidéo boucle.
+- Phrase à partager : « Send this to your little copycat. »
+- Idées écartées : retenir sa respiration dans un tunnel en voiture avec son frère (toujours en réserve, trop proche de « Don't Blink ») ; la voix enregistrée qu'on trouve affreuse et qui parle à notre place (difficile à montrer sans le son).
+- Ce qu'on teste : frères et sœurs, le thème qui perce dans la niche ; l'événement impossible à 0,4 s ; une fin coupée au milieu d'une phrase, qui boucle sur le début.
+- À comparer après le 1er janvier 2027 à 7 h UTC, avec les Shorts de 45 à 55 s.
+
 ### My Dad Told The Whole Pool I'd Jump (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=SM2_gwz-uN0, publié le 31 décembre 2026 à 2 h 59 UTC. Fichier : `my-dad-told-the-whole-pool.mp4` (45 s).
 - Idée : son père a dit à toute la piscine qu'il sauterait, et le plongeoir monte tant qu'il cherche des excuses.
