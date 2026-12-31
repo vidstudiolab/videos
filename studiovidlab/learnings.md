@@ -339,6 +339,38 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Les likes restent bons (1,5 et 1,7 pour les deux dernières) : les sujets plaisent, c'est la diffusion qui baisse.
 - Commentaires : rien de nouveau, aucune idée de sujet.
 
+### Relevé du 31 décembre 2026 à 20 h 40 UTC (données de 18 h 24 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 74 h | 1521 | 1,4 |
+| The moon quit | 68 h | 1483 | 0,6 |
+| My grandpa is at 1% | 67 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 66 h | 1395 | 1,1 |
+| I steal people's letters | 57 h | 1277 | 0,4 |
+| Three dots | 48 h | 1224 | 1,4 |
+| I hid one tiny crack | 45 h | 1485 | 1,0 |
+| My head grows | 42 h | 1205 | 0,9 |
+| My bed won't let go of me (court) | 39 h | 1331 | 0,6 |
+| She wasn't waving at me (court) | 37 h | 1440 | 0,9 |
+| My mom left me (court) | 33 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 30 h | 1260 | 0,8 |
+| My dad thinks I'm asleep | 27 h | 1239 | 1,0 |
+| Don't blink (interaction) | 24 h | 1263 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 21 h | 1370 | 1,1 |
+| My teacher is picking someone (interaction) | 18 h | 1211 | 0,3 |
+| My dad told the whole pool | 15 h | 1030 | 0,7 |
+| Stop copying me | 12 h | 960 | 1,0 |
+| My mom said two minutes | 9 h | 1003 | 1,2 |
+| My sister always gets the front seat | 6 h | 996 | 1,0 |
+| Don't yawn | 3 h | 925 | 1,7 |
+| I promised I'd walk him | 23 min | 204 | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas encore de modèle, on continue à tester des choses vraiment différentes.
+- « Don't Yawn! » : 925 vues à 3 h, le meilleur départ du 31 décembre (753 à 814 pour les quatre précédentes) et de bons likes. Moins de 24 h : à confirmer.
+- Le 31 décembre reste plus lent que la veille : à 6 h, 996 pour « Front Seat », contre 1117 à 1576.
+- « I Promised I'd Walk Him » a déjà 12 likes en 3 h (compteur des commentaires, plus récent que les vues).
+- Commentaires : rien de nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -383,6 +415,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -392,6 +425,23 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Somebody Farted In The Elevator (31 décembre 2026)
+- Lien : https://www.youtube.com/watch?v=I61aVq1QRj4, publié le 31 décembre 2026 à 21 h 01 UTC. Fichier : `it-wasnt-me.mp4` (45 s).
+- **Nouveauté testée : l'humour de prout (honte du corps), jamais essayé sur la chaîne.** Le titre dit la gêne tout de suite.
+- Idée : il a pété dans l'ascenseur devant la fille qu'il aime bien, et c'est elle qu'on accuse.
+- Élément absurde : le petit nuage vert qui suit le coupable et se transforme en flèche pour le montrer. Règle jamais expliquée, on la voit à 0,8 s.
+- Mouvement de caméra de l'ouverture : elle plonge en travers de la cabine, penchée, et se redresse face à lui. (« I Promised » : elle partait au ras des feuilles et montait en reculant.)
+- Action de la 1re seconde : il traverse les portes en volant, poussé par le nuage, atterrit et agite les mains ; sa fleur fane.
+- Modèle : mensonge qui retombe sur quelqu'un d'autre (nouveau : le héros fait accuser une innocente, puis se dénonce). Lieu : ascenseur vitré au-dessus de la ville. Relation : deux collègues, lui et Zoé.
+- Enjeu : un an pour oser lui offrir une fleur.
+- Choix qui coûte : crier « it was me! » alors qu'il suffisait de se taire.
+- Retournement : « not all of it ». Elle soulève son chapeau, un petit nuage rose était caché dessous. Indices visibles : le chapeau qui tremble, et la flèche qui la montre elle aussi.
+- Cliffhanger : il propose un café, son doigt hésite entre le bouton 9 (OFFICE) et le bouton 10 (CAFÉ). Coupé. Question : va-t-elle dire oui ?
+- Phrase à partager : « Send this to the friend who'd take the blame for you. »
+- Idées écartées : tenir la porte à quelqu'un qui est encore très loin, et il s'éloigne (enjeu trop faible) ; faire semblant de comprendre une phrase qu'on a déjà fait répéter trois fois (difficile à montrer sans le son).
+- À éviter dans les trois prochaines : ascenseur, histoire de cœur, nuage, prout, bouton ou doigt qui hésite.
+- À comparer après le 1er janvier 2027 à 21 h UTC, avec les Shorts de 45 à 55 s.
+
 ### I Promised I'd Walk Him Every Day (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=e9nRrOUT5Ec, publié le 31 décembre 2026 à 18 h 00 UTC. Fichier : `i-promised-id-walk-him.mp4` (45 s).
 - Idée : il a promis de promener son chien tous les jours, et le chien grossit chaque fois qu'il lui répond « pas maintenant ».
