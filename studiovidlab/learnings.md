@@ -624,7 +624,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Vidéos faites avec cette routine
 ### This Hoodie Isn't Mine (1er janvier 2027)
-- Lien : à venir. Fichier : `this-hoodie-isnt-mine.mp4` (46 s).
+- Lien : https://www.youtube.com/watch?v=PB25qJWLkTI, publié le 1er janvier 2027 à 12 h 06 UTC. Fichier : `this-hoodie-isnt-mine.mp4` (46 s).
 - **Nouveauté testée : une boucle parfaite à l'image. La dernière image de la vidéo est la première (même cadrage, même pose).** Les boucles passées se faisaient seulement par la phrase.
 - Idée : il porte depuis longtemps le sweat de son meilleur ami, à qui il a dit l'avoir perdu, et le sweat le traîne jusqu'à sa porte.
 - Élément absurde : le sweat vivant. Règle jamais expliquée, on la voit dès l'image 1.
