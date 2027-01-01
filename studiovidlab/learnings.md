@@ -449,6 +449,43 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « I Promised I'd Walk Him » n'a pas bougé entre 3 h et 6 h (821 vues). À revoir après 24 h.
 - Commentaires : rien de nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me » et « She wasn't waving ».
 
+### Relevé du 1er janvier 2027 à 5 h 40 UTC (données de 2 h 46 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 82 h | 1520 | 1,4 |
+| The moon quit | 76 h | 1486 | 0,6 |
+| My grandpa is at 1% | 75 h | 1234 | 1,1 |
+| My brother didn't pay his gravity bill | 75 h | 1398 | 1,1 |
+| I steal people's letters | 65 h | 1283 | 0,4 |
+| Three dots | 57 h | 1226 | 1,4 |
+| I hid one tiny crack | 54 h | 1488 | 1,0 |
+| My head grows | 51 h | 1208 | 0,9 |
+| My bed won't let go of me (court) | 48 h | 1335 | 0,6 |
+| She wasn't waving at me (court) | 45 h | 1444 | 0,9 |
+| My mom left me (court) | 42 h | 1612 | 1,4 |
+| Would you tell him (interaction) | 39 h | 1262 | 0,8 |
+| My dad thinks I'm asleep | 36 h | 1242 | 1,0 |
+| Don't blink (interaction) | 33 h | 1271 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 30 h | 1385 | 1,1 |
+| My teacher is picking someone (interaction) | 27 h | 1209 | 0,3 |
+| My dad told the whole pool | 24 h | 1055 | 0,7 |
+| Stop copying me | 21 h | 981 | 1,2 |
+| My mom said two minutes | 18 h | 1013 | 1,2 |
+| My sister always gets the front seat | 15 h | 1044 | 0,9 |
+| Don't yawn | 12 h | 1252 | 1,3 |
+| I promised I'd walk him | 9 h | 1144 | 1,0 |
+| Somebody farted in the elevator | 6 h | 1161 | 0,3 |
+| I always run after turning off the light | 3 h | 932 | 1,9 |
+| My lunch keeps running away | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « My Dad Told » a maintenant 24 h : 1055 vues, la plus faible à cet âge (les autres de plus de 24 h font 1208 à 1612).
+- « I Always Run » : 932 vues et 18 likes à 3 h, le meilleur taux de likes de ces départs (1,9). Moins de 24 h : à confirmer.
+- « I Promised » est repartie : 821 à 6 h, 1144 à 9 h. « Somebody Farted » est à 1161 en 6 h, mais avec très peu de likes (4).
+- Les trois vidéos les plus récentes du 31 décembre (15 h, 18 h, 21 h) remontent au-dessus de 1100, contre environ 1000 pour celles du matin au même moment. Heure de publication ou sujet : non vérifié.
+- « My Lunch » : 5 likes à 3 h (compteur des commentaires, plus récent que les vues).
+- Commentaires : rien de nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me », « My bed » et « My head grows ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -496,6 +533,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -503,9 +541,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Structure courante : une règle absurde visible, la vie avec cette règle, le héros en souffre, un retournement qui renvoie au début.
 - 31 décembre 2026, recherche web : selon deux sondages cités par la presse, 34 à 41 % des parents américains ont déjà fait croire à leurs enfants qu'il était minuit au réveillon. Situation très partagée, utilisée pour « Don't Yawn! ».
 - 1er janvier 2027, recherche web : un guide conseille de montrer l'indice du retournement dès le début, sinon la fin paraît injuste. Suivi pour « My Lunch » (le couvercle de Sam). Avis, sans chiffres vérifiables.
+- 1er janvier 2027, recherche web (2e passage) : surtout des pages commerciales. Un avis revient : éviter les histoires toutes construites pareil, YouTube peut les juger répétitives. Aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Babysitting Is Easy (1er janvier 2027)
+- Lien : https://www.youtube.com/watch?v=pyESMXOUupk, publié le 1er janvier 2027 à 5 h 56 UTC. Fichier : `babysitting-is-easy.mp4` (45 s).
+- **Nouveauté testée : un narrateur qui ment. La voix jure que tout va bien pendant que l'image montre la catastrophe ; il avoue à mi-vidéo.** Jamais fait sur la chaîne (idée gardée en réserve depuis « I Always Run »).
+- Idée : sa sœur lui confie son bébé pendant qu'elle va chercher un café, et le bébé s'envole chaque fois qu'il rit.
+- Élément absurde : rire fait s'envoler. Jamais expliqué avant « it runs in the family », on le voit dès l'image 1. Plus le héros se fait mal, plus le bébé rit, plus il monte.
+- Mouvement de caméra de l'ouverture : elle part d'en bas, monte d'un coup avec eux et finit en plongée. (« My Lunch » : elle tournait autour du sandwich en reculant.)
+- Action de la 1re seconde : il pend au pied du bébé qui décolle, le chausson lâche, il s'écrase sur le gâteau du pique-nique.
+- Modèle : mensonges contredits par l'image (arbre, statue, étang, oies), puis aveu. Lieu : grand parc. Relation : jeune oncle, sa sœur et le bébé.
+- Enjeu à 2 s : la confiance de sa sœur, visible au premier plan, de dos à la catastrophe.
+- Choix qui coûte : avouer, alors qu'un canard avec un bonnet de bébé pouvait le couvrir.
+- Retournement : elle rit, et ses pieds quittent le sol. Indice visible dans le plan 2 : elle se soulève un peu quand elle rit avec le vendeur.
+- Cliffhanger : elle lui tend le bébé pour dix minutes de plus, il rit pour la première fois et décolle, leurs mains se frôlent. Coupé. Question : va-t-il l'attraper ?
+- Phrase à partager : « Send this to someone you'd never leave a baby with. »
+- Idées écartées : dire au revoir à un ami puis marcher dans la même direction (enjeu trop faible, bonne réserve) ; un fou rire retenu avec son meilleur ami (trop proche de « Don't Yawn », toujours en réserve).
+- Proche de « My brother didn't pay his gravity bill » (quelqu'un qui flotte) : ne pas refaire de vol dans les prochaines.
+- À éviter dans les trois prochaines : bébé, parc, vol, rire, canard, sœur, baby-sitting.
+- À comparer après le 2 janvier 2027 à 6 h UTC, avec les Shorts de 45 à 55 s.
+
 ### My Lunch Keeps Running Away (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=5YE5H3yTrs8, publié le 1er janvier 2027 à 2 h 58 UTC. Fichier : `my-lunch-keeps-running-away.mp4` (45 s).
 - **Nouveauté testée : un mystère. La première phrase ouvre une question (pourquoi son déjeuner s'enfuit-il, et vers qui ?), la réponse arrive aux deux tiers.** Jamais fait sur la chaîne.
