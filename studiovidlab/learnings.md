@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 à 20 h 40 UTC : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 à 23 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1638 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -679,6 +679,50 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Rétention encore vide pour « She wasn't waving » et « My head grows ».
 - Commentaires : aucun nouveau, aucune idée de sujet.
 
+### Relevé du 1er janvier 2027 à 23 h 40 UTC (données de 22 h 08 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 102 h | 1521 | 1,4 |
+| The moon quit | 96 h | 1486 | 0,6 |
+| My grandpa is at 1% | 95 h | 1236 | 1,1 |
+| My brother didn't pay his gravity bill | 94 h | 1399 | 1,1 |
+| I steal people's letters | 85 h | 1291 | 0,4 |
+| Three dots | 76 h | 1229 | 1,4 |
+| I hid one tiny crack | 73 h | 1490 | 1,0 |
+| My head grows | 70 h | 1211 | 0,9 |
+| My bed won't let go of me (court) | 67 h | 1336 | 0,6 |
+| She wasn't waving at me (court) | 64 h | 1448 | 0,9 |
+| My mom left me (court) | 61 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 58 h | 1270 | 0,8 |
+| My dad thinks I'm asleep | 55 h | 1245 | 1,0 |
+| Don't blink (interaction) | 52 h | 1274 | 0,5 |
+| I hate my grandma's meatloaf (interaction) | 49 h | 1403 | 1,1 |
+| My teacher is picking someone (interaction) | 46 h | 1212 | 0,3 |
+| My dad told the whole pool | 43 h | 1078 | 0,6 |
+| Stop copying me | 40 h | 1221 | 1,1 |
+| My mom said two minutes | 37 h | 1018 | 1,2 |
+| My sister always gets the front seat | 34 h | 1051 | 0,9 |
+| Don't yawn | 31 h | 1256 | 1,3 |
+| I promised I'd walk him | 28 h | 1166 | 1,0 |
+| Somebody farted in the elevator | 25 h | 1175 | 0,3 |
+| I always run after turning off the light | 22 h | 1241 | 1,4 |
+| My lunch keeps running away | 19 h | 1069 | 1,1 |
+| Babysitting is easy | 16 h | 1064 | 0,8 |
+| Dad, don't let go | 13 h | 1133 | 0,9 |
+| This hoodie isn't mine | 10 h | 1638 | 0,7 |
+| It's just water | 7 h | 970 | 0,7 |
+| How to leave a family party | 4 h | 382 | 0,8 |
+| I can't get up, my cat | 1 h | 204 | 0,0 |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « This Hoodie Isn't Mine » passe première de la chaîne : 1638 vues à 10 h (« My mom left me » : 1614 à 61 h). Moins de 24 h : à confirmer. Points communs possibles : un objet ou une situation que tout le monde a connu, dit dès le titre en moins de 6 mots, à la première personne.
+- « Somebody Farted » a 24 h : 1175 vues et le plus faible taux de likes récent (0,3). L'humour de prout n'apporte rien de visible.
+- « Family Party » : 382 vues à 4 h, « My cat » : 204 à 1 h. Ne pas juger avant 24 h.
+- **Première courbe de rétention de « She wasn't waving » (34 s), provisoire** : 130 % au début, 118 % à 10 %, 83 % à 25 %, 61 % à la moitié, 54 % à 80 %, puis chute de 52 % à 41 % entre 82 et 85 % de la vidéo (28 à 29 s), 31 % à la fin. Notes : 0,59 au début, 0,40 à 25 %, 0,44 à la moitié, 0,79 à la fin.
+- **Deuxième vidéo avec une chute brutale vers 28 à 29 s**, comme « My mom left me ». Le lien avec la phrase « Send this to... » n'est pas vérifié au mot près, mais l'hypothèse se renforce : continuer à la dire pendant le suspense.
+- Elle perd aussi beaucoup entre 13 et 27 % (5 à 9 s), alors que « My mom left me » n'avait pas ce creux.
+- Commentaires : aucun nouveau, aucune idée de sujet.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -732,6 +776,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -745,9 +790,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (5e passage) : rien sur les personnages cubiques. Un guide conseille de mettre le détail le plus précis (un nombre, un nom, un lieu) dans les 3 premières secondes. Suivi pour « It's Just Water » (panneau JOB INTERVIEW). Avis, sans chiffres vérifiables.
 - 1er janvier 2027, recherche web (6e passage) : un créateur raconte que passer de « how to » à « stop doing » a amélioré sa rétention à 3 s (une seule personne, non vérifiable). À garder en tête en lisant les chiffres de « How To Leave A Family Party ». Un guide conseille de couper net juste après la chute.
 - 1er janvier 2027, recherche web (7e passage) : surtout des pages commerciales. Deux avis : la meilleure fin change le sens de la règle en une image (suivi pour « I Can't Get Up », le nom sur le fauteuil), et des vidéos presque identiques apprennent au public à passer. Aucun chiffre vérifiable.
+- 1er janvier 2027, recherche web (8e passage) : surtout des pages commerciales, rien de chiffré. Même conseil que la fois d'avant : la meilleure fin change le sens de la règle en une image (suivi : l'étiquette vide sur le héros).
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Forgot My Best Friend's Name (2 janvier 2027)
+- Lien : https://www.youtube.com/watch?v=_O2zNnlf2bs, publié le 1er janvier 2027 à 23 h 59 UTC (2 janvier, heure locale). Fichier : `i-forgot-my-best-friends-name.mp4` (45 s, 66 Mo).
+- **Nouveauté testée : une histoire qui s'étale sur deux ans, avec un compteur de jours à l'écran (DAY 2, DAY 90, DAY 300, DAY 730).** Toutes les vidéos passées se déroulent en un jour ou quelques jours.
+- Idée : il a oublié le prénom de son meilleur ami, et plus il attend pour le dire, plus c'est gros.
+- Élément absurde : l'étiquette « HELLO MY NAME IS », vide, qui grandit à chaque esquive. Règle jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle est projetée avec lui de côté, penchée, du tapis de course jusqu'aux ballons. (« My cat » : elle descendait en vrille.)
+- Action de la 1re seconde : l'étiquette jaillit sur un ressort, l'arrache du tapis de course, il s'écrase dans un tas de ballons qui giclent.
+- Modèle : trois esquives de plus en plus grosses (buddy, champ, legend), deux ruses ratées (la gourde marquée MINE, sa mère), puis aveu. Lieux : salle de sport, puis maternité. Relation : deux amis adultes.
+- Enjeu à 2 s : « he says I'm his best friend » et le tee-shirt BFF.
+- Choix qui coûte : avouer « I don't know your name » le jour où son ami devient père.
+- Retournement : l'ami a appelé son fils Kevin « after you », et le héros ne s'appelle pas Kevin. Une étiquette vide jaillit de SON torse. Indice visible : l'ami ne dit jamais son prénom non plus (« hi, Mom! »).
+- Cliffhanger : l'ami prend un feutre et commence à écrire son prénom sur l'étiquette géante. Coupé au deuxième trait. Question : comment s'appelle-t-il ? « I forgot this guy's name! » s'enchaîne quand la vidéo boucle.
+- Phrase à partager : « Send this to a friend. And please, use their name. », dite avant la fin du suspense.
+- « Oublier un prénom » est un des exemples de `../CLAUDE.md` : ne plus reprendre ce sujet.
+- Idées écartées : la cachette trop réussie à cache-cache (toujours en réserve) ; un like envoyé par erreur sur une photo de 2019, et le coeur qui grossit (trop proche du rendez-vous amoureux, bonne réserve).
+- À éviter dans les trois prochaines : prénom, étiquette, salle de sport, maternité, bébé, objet qui grossit à chaque excuse, compteur de jours.
+- À comparer après le 3 janvier 2027 à 0 h UTC, avec les Shorts de 45 à 55 s.
+
 ### I Can't Get Up, My Cat Is Asleep (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=vAdXKRgClNQ, publié le 1er janvier 2027 à 21 h 04 UTC. Fichier : `my-cat-is-asleep-on-me.mp4` (45 s).
 - **Nouveauté testée : viser un groupe précis, les gens qui ont un chat, au lieu d'un souvenir que tout le monde a.** Premier chat en vedette sur la chaîne.
