@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 : la plus vue est « My Mom Left Me In The Checkout Line » (1612 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -486,6 +486,43 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « My Lunch » : 5 likes à 3 h (compteur des commentaires, plus récent que les vues).
 - Commentaires : rien de nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me », « My bed » et « My head grows ».
 
+### Relevé du 1er janvier 2027 à 8 h 40 UTC (données de 5 h 46 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 85 h | 1521 | 1,4 |
+| The moon quit | 79 h | 1486 | 0,6 |
+| My grandpa is at 1% | 78 h | 1234 | 1,1 |
+| My brother didn't pay his gravity bill | 78 h | 1399 | 1,1 |
+| I steal people's letters | 68 h | 1287 | 0,4 |
+| Three dots | 60 h | 1227 | 1,4 |
+| I hid one tiny crack | 57 h | 1489 | 1,0 |
+| My head grows | 54 h | 1210 | 0,9 |
+| My bed won't let go of me (court) | 51 h | 1335 | 0,6 |
+| She wasn't waving at me (court) | 48 h | 1444 | 0,9 |
+| My mom left me (court) | 45 h | 1613 | 1,4 |
+| Would you tell him (interaction) | 42 h | 1262 | 0,8 |
+| My dad thinks I'm asleep | 39 h | 1244 | 1,0 |
+| Don't blink (interaction) | 36 h | 1272 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 33 h | 1393 | 1,1 |
+| My teacher is picking someone (interaction) | 30 h | 1210 | 0,3 |
+| My dad told the whole pool | 27 h | 1058 | 0,7 |
+| Stop copying me | 24 h | 1215 | 1,0 |
+| My mom said two minutes | 21 h | 1013 | 1,2 |
+| My sister always gets the front seat | 18 h | 1053 | 0,9 |
+| Don't yawn | 15 h | 1254 | 1,3 |
+| I promised I'd walk him | 12 h | 1144 | 1,0 |
+| Somebody farted in the elevator | 9 h | 1179 | 0,3 |
+| I always run after turning off the light | 6 h | 1156 | 1,5 |
+| My lunch keeps running away | 3 h | 360 | 1,7 |
+| Babysitting is easy | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « Stop Copying Me » est repartie : 981 à 21 h, 1215 à 24 h. « My Dad Told » reste la plus faible des vidéos de plus de 24 h (1058).
+- « I Always Run » : 1156 vues et 17 likes à 6 h (1,5), bon départ. Moins de 24 h : à confirmer.
+- « My Lunch » : 360 vues à 3 h, bien moins que les autres départs (753 à 932). Moins de 24 h, et d'autres vidéos sont reparties après un creux : ne rien en conclure, à revoir.
+- Les vidéos de plus de 24 h restent presque toutes entre 1050 et 1610 vues, quel que soit le sujet, et ne bougent plus après 24 à 48 h. Le thème seul ne semble donc pas suffire à sortir de cette zone. Cause non connue.
+- Commentaires : aucun nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me » et « My head grows ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -534,6 +571,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -542,9 +580,27 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, recherche web : selon deux sondages cités par la presse, 34 à 41 % des parents américains ont déjà fait croire à leurs enfants qu'il était minuit au réveillon. Situation très partagée, utilisée pour « Don't Yawn! ».
 - 1er janvier 2027, recherche web : un guide conseille de montrer l'indice du retournement dès le début, sinon la fin paraît injuste. Suivi pour « My Lunch » (le couvercle de Sam). Avis, sans chiffres vérifiables.
 - 1er janvier 2027, recherche web (2e passage) : surtout des pages commerciales. Un avis revient : éviter les histoires toutes construites pareil, YouTube peut les juger répétitives. Aucun chiffre vérifiable.
+- 1er janvier 2027, recherche web (3e passage) : encore surtout des pages commerciales. Point commun : chute rapide et fin qui renvoie au début. Aucun chiffre vérifiable sur les personnages cubiques.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Dad, Don't Let Go! (1er janvier 2027)
+- Lien : https://www.youtube.com/watch?v=y_6eoVtJZ2Y, publié le 1er janvier 2027 à 9 h 00 UTC. Fichier : `dad-dont-let-go.mp4` (45 s).
+- **Nouveauté testée : le héros est un parent. La voix raconte du point de vue du père, pas de l'enfant ni de l'ami.** Jamais fait sur la chaîne.
+- Idée : il a promis de ne pas lâcher le vélo de sa fille, alors son bras s'étire dans toute la ville.
+- Élément absurde : le bras élastique. Règle jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle part de côté, court le long du bras et pivote jusque devant le vélo. (« Babysitting » : elle montait d'un coup avec eux.)
+- Action de la 1re seconde : la petite file, le bras s'étire, il traverse un étal de fleurs qui explose.
+- Modèle : obstination qui s'aggrave (linge, lampadaire, ficelé), puis il comprend que c'est lui qui la bloque. Lieu : quai de canal. Relation : père et fille.
+- Enjeu avant 3 s : panneau LAST TRY et pansements. Encore une chute et elle arrête pour toujours.
+- Choix qui coûte : lâcher, alors qu'il avait promis de tenir.
+- Retournement : elle savait rouler depuis la boulangerie, elle le laissait tenir parce qu'il avait peur. Indice visible : elle roule sans les mains devant la boulangerie (montré de nouveau à la révélation).
+- Cliffhanger : en haut du grand pont, elle lui dit de lâcher, ses doigts s'ouvrent un par un. Coupé. Question : va-t-il lâcher ?
+- Phrase à partager : « Send this to whoever held your bike. »
+- Idées écartées : garder une place au cinéma pour un ami en retard, et la rangée s'allonge (trop proche de « Front Seat ») ; un père perdu qui refuse de demander son chemin (enjeu trop faible, réserve possible).
+- À éviter dans les trois prochaines : vélo, père, bras ou corps qui s'étire, canal, linge, lampadaire.
+- À comparer après le 2 janvier 2027 à 9 h UTC, avec les Shorts de 45 à 55 s.
+
 ### Babysitting Is Easy (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=pyESMXOUupk, publié le 1er janvier 2027 à 5 h 56 UTC. Fichier : `babysitting-is-easy.mp4` (45 s).
 - **Nouveauté testée : un narrateur qui ment. La voix jure que tout va bien pendant que l'image montre la catastrophe ; il avoue à mi-vidéo.** Jamais fait sur la chaîne (idée gardée en réserve depuis « I Always Run »).
