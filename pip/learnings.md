@@ -1,6 +1,16 @@
 # Pip: what we learned
 Newest first. For each Short: views, retention, comments, probable reason, decision for the next one.
 
+2027-01-01, evening (reading of 14:04 UTC; six Shorts, no new retention curve):
+- Ep 6 giant (14:00): 289 views, 5 likes only 1 h 06 after release, so about 4.4 views a minute. Ep 4 cloud, same slot: 429 views at 1 h 42, about 4.2 a minute. Same start, and both far faster than ep 2 (104 in the reading of its first evening). Too early to say where ep 6 will stop.
+- Ep 5: 1028 views at 17 h (1025 at 11 h 30). Ep 4: 1074 at 25 h (1072 at 19 h 30). Ep 3: 1442 at 41 h (1412). Ep 1: 502 at 62 h 30 (same). So the good ones climb to 1000 - 1400 in the first hours, then stop almost completely.
+- Exception: ep 2, 936 views, 10 likes at 49 h (849 five and a half hours before): it still climbs, slowly. 0 comments on the six.
+- Retention: curves of ep 2, 3 and 4 still empty; ep 1 curve unchanged (biggest fall between 4 and 8 s, flat after). Channel: still 1894 views, 664 minutes, +2 / -1 subscribers, so nothing new was processed.
+- Probable reason of the stop (guess): YouTube gives a first audience of about 1000, then needs a better signal (people who watch to the end or again, likes, comments) to push further. Likes are about 1 per 100 views or less, and nobody comments.
+- Decisions, used in ep 8: 1) the secret is shown to the viewer at 5 s, exactly where people left ep 1: the camera dives under the ground and we see who is pulling, while Pip never knows; 2) the last line mirrors the first one with one word changed (pulled back / pushed), so the end leads straight to the start and the video can loop. Also more comedy, and a funny question in the description to get a first comment.
+- To check next: ep 6 and ep 7 at about 11 h; ep 7 (22:00) against ep 3 and ep 5 (22:00); first curves of ep 2 and ep 3.
+- Originality check for ep 8: two web searches, no Short or film found with a carrot that pulls back or with this ending. Known neighbours: the old folk tale of the enormous turnip (a chain of helpers pulls it out), so we have no chain of helpers on Pip's side. Two other ideas dropped: a hole in the sea that is someone else's rain (too close to ep 2 and ep 6), rain that washes the colours of a town and Pip who paints with his own red (more predictable).
+
 2027-01-01, noon (reading of 08:28 UTC; five Shorts, first retention curve):
 - Ep 5 midnight: 1025 views, 11 likes at 11 h 30. Ep 3, same 22:00 slot and same age: 1139. Ep 4 cloud: 1072 views, 7 likes at 19 h 30; ep 2, same 14:00 slot and same age: 263. Ep 3: 1412 at 35 h 30. Ep 2: 849 at 43 h 30. Ep 1: 502 at 57 h. 0 comments on the five.
 - So ep 3, 4 and 5 all passed 1000 views in less than 20 h, in both slots; ep 1 and 2 did not. First pattern seen three times: an odd event that hits Pip at second 0 + a big number in the title. The hour does not explain it. The channel getting older may also help, we cannot rule it out.
