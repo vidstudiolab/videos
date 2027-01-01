@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 31 décembre 2026 : la plus vue est « My Mom Left Me In The Checkout Line » (1614 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 : la plus vue est « My Mom Left Me In The Checkout Line » (1612 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -415,6 +415,40 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 
 - Le creux entre 5 et 13 s existe sur les six courbes connues. « I hid one tiny crack » est celle qui s'en sort le mieux avec « The moon quit » : le problème empire à l'écran, sans explication.
 
+### Relevé du 1er janvier 2027 à 2 h 40 UTC (données de 23 h 46 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 79 h | 1520 | 1,4 |
+| The moon quit | 73 h | 1486 | 0,6 |
+| My grandpa is at 1% | 72 h | 1234 | 1,1 |
+| My brother didn't pay his gravity bill | 72 h | 1398 | 1,1 |
+| I steal people's letters | 62 h | 1281 | 0,4 |
+| Three dots | 54 h | 1226 | 1,4 |
+| I hid one tiny crack | 51 h | 1487 | 1,0 |
+| My head grows | 48 h | 1208 | 0,9 |
+| My bed won't let go of me (court) | 45 h | 1334 | 0,6 |
+| She wasn't waving at me (court) | 42 h | 1443 | 0,9 |
+| My mom left me (court) | 39 h | 1612 | 1,4 |
+| Would you tell him (interaction) | 36 h | 1262 | 0,8 |
+| My dad thinks I'm asleep | 33 h | 1242 | 1,0 |
+| Don't blink (interaction) | 30 h | 1268 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 27 h | 1373 | 1,1 |
+| My teacher is picking someone (interaction) | 24 h | 1208 | 0,3 |
+| My dad told the whole pool | 21 h | 1054 | 0,7 |
+| Stop copying me | 18 h | 973 | 1,0 |
+| My mom said two minutes | 15 h | 1009 | 1,2 |
+| My sister always gets the front seat | 12 h | 1024 | 1,0 |
+| Don't yawn | 9 h | 1229 | 1,3 |
+| I promised I'd walk him | 6 h | 821 | 1,3 |
+| Somebody farted in the elevator | 3 h | 901 | 0,7 |
+| I always run after turning off the light | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- **Test interaction, les 4 vidéos ont 24 h** : 1278 vues en moyenne, contre 1342 pour les 9 autres longues de plus de 24 h et 1463 pour les 3 courtes. Le taux de likes n'est pas meilleur non plus (0,7 contre environ 1,0). S'adresser au spectateur n'aide pas : ne pas le refaire d'office. Attention, les âges vont de 24 à 79 h et les sujets sont différents : c'est un indice, pas une preuve.
+- « Somebody Farted » : 901 vues à 3 h, un peu mieux que les autres départs du 31 décembre (753 à 925). Moins de 24 h : à confirmer.
+- « I Promised I'd Walk Him » n'a pas bougé entre 3 h et 6 h (821 vues). À revoir après 24 h.
+- Commentaires : rien de nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me » et « She wasn't waving ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -461,15 +495,34 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
 - Relevé vidIQ du 30 décembre : les disputes de frères et sœurs et les situations de famille percent, y compris en 31 s sur de petites chaînes (1 M de vues pour une chaîne de 7 600 abonnés, 5,3 M pour une de 9 700). Souvent peu de likes : c'est la situation reconnue tout de suite qui porte la vidéo.
 - Structure courante : une règle absurde visible, la vie avec cette règle, le héros en souffre, un retournement qui renvoie au début.
 - 31 décembre 2026, recherche web : selon deux sondages cités par la presse, 34 à 41 % des parents américains ont déjà fait croire à leurs enfants qu'il était minuit au réveillon. Situation très partagée, utilisée pour « Don't Yawn! ».
+- 1er janvier 2027, recherche web : un guide conseille de montrer l'indice du retournement dès le début, sinon la fin paraît injuste. Suivi pour « My Lunch » (le couvercle de Sam). Avis, sans chiffres vérifiables.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### My Lunch Keeps Running Away (1er janvier 2027)
+- Lien : publication en cours. Fichier : `my-lunch-keeps-running-away.mp4` (45 s).
+- **Nouveauté testée : un mystère. La première phrase ouvre une question (pourquoi son déjeuner s'enfuit-il, et vers qui ?), la réponse arrive aux deux tiers.** Jamais fait sur la chaîne.
+- Idée : son sandwich s'enfuit tous les jours, et il découvre qu'il court vers un garçon qui fait semblant de manger.
+- Élément absurde : le sandwich à pattes. Règle jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle tourne autour du sandwich en reculant devant lui, penchée, puis se redresse face au héros. (« I Always Run » : elle le frôlait et finissait derrière la main.)
+- Action de la 1re seconde : plongeon à plat ventre sur la table, la boîte s'envole, le sandwich file entre ses mains.
+- Modèle : pièges ratés (cadenas, laisse, assis dessus), puis filature et découverte. Lieu : cantine. Relation : deux élèves, le coach en menace.
+- Enjeu à 2 s : pas de déjeuner, pas de match. Le coach tient le maillot hors de portée, le panneau le dit sans le son.
+- Choix qui coûte : donner tout son déjeuner alors qu'il a faim et que le match est aujourd'hui.
+- Retournement : la boîte de Sam est vide, il faisait semblant de mâcher derrière son couvercle. Le sandwich se coupe ensuite en deux.
+- Cliffhanger : le coach demande s'il a mangé, il ouvre la bouche, sa moitié ressort ses pattes et saute. Coupé. Question : va-t-il manger et jouer ? « My lunch ran away again! » s'enchaîne quand la vidéo boucle.
+- Phrase à partager : « Send this to the friend who'd give you the bigger half. »
+- Idées écartées : un fou rire retenu dans le bureau du proviseur, qui fait décoller la chaise (trop proche de « Don't Yawn » et de « je ne peux pas crier », bonne réserve pour plus tard) ; un collègue qui vole le repas dans le frigo du bureau (enjeu trop faible).
+- À éviter dans les trois prochaines : cantine, école, nourriture, objet à pattes, faim, coach.
+- À comparer après le 2 janvier 2027 à 4 h UTC, avec les Shorts de 45 à 55 s.
+
 ### I Always Run After Turning Off The Light (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=cXjCJUpQbOw, publié le 1er janvier 2027 à 0 h 07 UTC. Fichier : `the-hand-under-my-bed.mp4` (44,7 s).
 - **Nouveauté testée : le ton « frisson drôle » (peur du noir, monstre sous le lit), jamais essayé sur la chaîne.**

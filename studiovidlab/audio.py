@@ -53,7 +53,7 @@ def clink(f=2100,g=.4):return sum(a*np.sin(2*np.pi*f*h*tt(.5))*np.exp(-tt(.5)*(9
 def splash():y=band(nz(.6),400,5000);t=tt(.6);return y/np.abs(y).max()*np.exp(-t*6)*np.minimum(1,t*60)
 
 from math import pi
-for x in [st[x] for x in st if x in(2,3,6,8,10,11,13)]:put(fx,x-.12,whoosh(),.16)
+for x in [st[x] for x in st if x in(3,5,7.5,8,10,13)]:put(fx,x-.12,whoosh(),.16)
 def steps(a,b,p=.21,g=1):
     x=a
     while x<b:step(x);put(fx,x,boom(.09,170),.3*g);x+=p
@@ -187,41 +187,55 @@ def crick(a,b,g=.035):# grillons
     while x<b-.3:
         for q in range(3):t=tt(.05);put(fx,x+q*.065,np.sin(2*pi*4300*t)*np.sin(pi*t/.05),g)
         x+=r.uniform(.7,1.1)
-# 1 : saut, prise, chaussette tendue, claquement
-put(fx,0,whoosh(.55),1.5);scream(0,.5,.16);low(0,.35,.6,95);bonk(.2,.9);put(fx,.24,stretch(.7,150,820),.6);put(fx,.24,creak(.68,180,520),.28);boing(.7,.5,120,.6);put(fx,.95,pop(900,.12,.4),1.4);put(fx,.95,boom(.3,130),2.2);put(fx,.95,band(nz(.05),1500,9000)*np.exp(-tt(.05)*80)*3,.5);put(fx,1.15,whoosh(.4),1.1);low(1.2,.4,.5,80)
-# 2 3
-gasp(S[2]+.05,.3);tremble(S[2]+.2,S[3]-.1,.04);heartb(S[2]+.1,S[3],.42)
-CA=W(3,'cancels');put(fx,S[3],creak(.4,140,220),.3);put(fx,CA-.05,drag(.5,200,1800),.55);bonk(CA+.4,.4);put(fx,S[4]-.3,creak(.22,220,140),.25)
-# 4
-rustle(S[4]+.2,S[4]+.7,.4);put(fx,S[4]+.25,whoosh(.4),1);low(S[4.5]+.2,.4,.35)
-for x in(W(4.5,'blankets')+.05,W(4.5,'blankets')+.38,W(4.5,'monster'),W(4.5,'monster')+.3):pat(x,.9)
-slidedown(W(4.5,'monster')+.8,.4,.16)
-# 5
-FH=S[5];put(fx,FH+.3,band(nz(1.0),3000,9000)*np.sin(pi*tt(1.0)/1.0)*2,.1);put(fx,FH+.3,stretch(.7,200,520),.12)
-ST=W(5.5,'stuck');put(fx,ST,pop(420,.14,2),.8);squeak(ST+.35,2,.07);TOE=W(5.5,'toe');low(TOE+.3,.8,.7,62);put(fx,TOE+.35,rumble(.8),.5);put(fx,TOE+1.02,whoosh(.25),1.5);thud(TOE+1.15,.7);rustle(TOE+1.05,TOE+1.4,.35)
-# 6
-TW=W(6,'threw');put(fx,TW,whoosh(.35),1.3);zip_(TW+.1,.5,.3,620,300);put(fx,TW+.68,pop(230,.14,.7),1.1);chew(TW+.95,TW+1.3) if 0 else low(TW+.9,.35,.4,85)
-TB=W(6.5,'threw');BA=W(6.5,'back');put(fx,TB,pop(260,.12,2.2),.8);put(fx,TB+.05,whoosh(.4),1.3);bonk(BA+.05,1);squeak(BA+.06,1,.2);pat(BA+.6,.7);bells(BA+.75,(0,4,7),.12)
+# 1 : plongeon, table, le sandwich file
+def run(a,b,p=.09,g=.8,f=520):# petites baskets
+    x=a;i=0
+    while x<b:put(fx,x,pop(f+70*(i%2),.05,.7),g*.5);put(fx,x,boom(.06,210),1.1*g);put(fx,x,click(),.2*g);x+=p;i+=1
+def legpop(x,g=1):put(fx,x,pop(380,.12,2.6),1.2*g);put(fx,x+.07,pop(520,.12,2.6),1.1*g);boing(x+.02,.35*g,190,.5)
+def growl(x,d,g=.7):t=tt(d);f=72*(1+.35*np.sin(2*pi*1.7*t)+.12*np.sin(2*pi*5.3*t));y=np.tanh(3*np.sin(2*pi*np.cumsum(f)/sr))*(.45+.55*np.maximum(0,np.sin(2*pi*17*t+2*np.sin(2*pi*2*t))));n=band(nz(d),80,500);put(fx,x,band(y+.5*n/np.abs(n).max(),50,1100)*np.minimum(1,t/.08)*np.minimum(1,(d-t)/.2),g);put(fx,x,rumble(d),g*.9)
+def clack(x,g=1):put(fx,x,clink(1500,.6*g));put(fx,x,boom(.12,180),1.8*g);put(fx,x+.06,click(),.8*g)
+put(fx,0,whoosh(.45),1.5);scream(0,.45,.16);put(fx,0,clink(900,.5));bonk(.02,.8);run(0,.62,.085,1);thud(.42,1.1);put(fx,.44,clink(1700,.35));put(fx,.45,drag(.45,200,1600),.5);put(fx,.62,pop(300,.16,2.2),.9);put(fx,.95,splat(),.5);bonk(1.0,.6);run(.95,1.8,.085,.9);crowd(.7,.7,.25)
+# 2
+NO=W(2,'no');put(fx,NO-.1,whoosh(.28),1.1);rustle(NO-.05,NO+.25,.3)
+for q in range(4):squeak(S[2]+.15+q*.42,1,.07)
+bonk(W(2,'game'),.6)
+# 3 4
+LK=W(3,'lock');put(fx,LK-.45,whoosh(.35),.9);clack(LK+.06,1.1);bells(LK+.15,(0,7),.12)
+TK=W(4,'took');legpop(TK,1);BX=W(4,'box');run(BX-.05,S[5]-.05,.085,1);put(fx,BX+.75,whoosh(.3),1);laugh(BX+.4,S[5]+.1,.14,6)
+# 5 6
+run(S[5]+.05,S[6]-.1,.13,.45);put(fx,S[5]+.95,creak(.3,200,420),.25)
+put(fx,S[6],whoosh(.3),1.4);run(S[6],S[7]-.1,.078,1);put(fx,S[6],drag(S[7]-S[6]-.1,300,2600),.42);scream(S[6]+.05,.7,.14)
+for q in range(4):bonk(S[6]+.29+q*.57,.5);put(fx,S[6]+.3+q*.57,clink(1300+150*q,.25))
+laugh(S[6]+.5,S[7],.13,6)
 # 7
-steps(S[7]+.1,S[7.5]+.35,.15,1);tap(S[7]+.45,S[7.5]+.5,.07,.55);put(fx,S[7],whoosh(.3),1.1)
-FA=W(7.5,'faster');put(fx,FA-.1,whoosh(.25),1.5);bonk(FA,.9);rise(FA+.08,.35,.35,200,640);zip_(FA+.45,.6,.5,760,240);boing(FA+1.17,.6,120,.7);thud(FA+1.17,.6)
-# 8 9
-wind(S[8],S[9],.05);heartb(S[8]+.1,W(9,'closed')-.1,.6);gasp(S[8]+1.55,.35);put(fx,W(9,'closed'),pop(300,.1,.6),.9)
-GV=W(9,'gave');put(fx,GV,pop(360,.14,1.7),.6);FO=W(9,'foot');low(FO+.15,1.4,.75,58);put(fx,FO+.2,rumble(1.4),.8);heartb(FO+.3,W(10,'tucked')-.3,.36);tremble(GV+.2,S[10],.035)
-# 10
-TU=W(10,'tucked');rustle(TU-.15,TU+.35,.35);bells(TU+.1,(0,4,7,12),.22);pat(TU+.75,1.1);pat(TU+1.08,1.1)
-# 11
-put(fx,S[11]+.05,whoosh(.4),.8);bells(W(11,'back'),(0,4,9),.18);AL=W(11.5,'all');slidedown(AL-.4,.4,.25);thud(AL,1.1);wob(AL+.05,.6,5);rustle(AL,AL+.4,.3);bells(AL+.05,(0,4,7,12,16),.2);giggle(AL+.75,S[12]+.1,.16,3)
-# 12
-for q in range(5):rustle(S[12]+.2+q*.45,S[12]+.42+q*.45,.09)
-# 13 14
-OP=W(13,'opened');put(fx,OP-.25,creak(1.15,95,170),.75);put(fx,OP-.2,rumble(1.2),.7)
-HI=W(14,'hid');put(fx,HI-.1,whoosh(.35),1.5);squeak(HI+.1,2,.12);tremble(HI+.3,end(14)+.4,.1)
-E1=end(14)+.35;put(fx,E1,creak(1.05,85,190),.95);put(fx,E1,rumble(1.1),1.1);E0=E1+1.1;gasp(E0+.05,.3)
-x=E1;p=.44
-while x<D-.05:put(fx,x,boom(.14,62),2.0);put(fx,x+p*.3,boom(.1,52),1.2);x+=p;p*=.93
-d=D-E0-.1;t=tt(d);y=band(nz(d),700,5200)[:len(t)];put(fx,E0+.1,y/np.abs(y).max()*(t/d)**1.4,.6);put(fx,E0+.1,np.tanh(2*np.sin(2*np.pi*np.cumsum(np.linspace(170,640,len(t)))/sr))*(t/d)**1.5,.13);put(fx,D-.75,whoosh(.6),.9)
-crick(S[2],D,.03)
+SA=W(7,'sat');put(fx,SA,splat(),1.1);boom_=boom(.3,90);put(fx,SA,boom_,2);put(fx,SA+.02,deflate(.35,420,200),.25);heartb(SA+.3,SA+.9,.3);legpop(SA+.95,1.2);put(fx,SA+.97,stretch(.22,200,700),.4);run(SA+1.25,S[7.5]-.05,.08,1.1);laugh(SA+1.2,S[7.5]+.1,.14,6)
+# 7.5
+YS=W(7.5,'stomach');growl(YS,1.9,.95)
+for q in range(5):put(fx,YS+.1+q*.33,clink(1900+90*q,.12))
+put(fx,YS+.3,drag(.45,300,1800),.3)
+# 8
+for q in range(4):step(S[8]+.15+q*.26);pop_=pop(330,.06,1.5);put(fx,S[8]+.2+q*.26,pop_,.3)
+put(fx,S[8]+1.12,pop(700,.1,.5),.7);put(fx,S[8]+1.15,whoosh(.2),.7);run(S[8]+1.95,S[9]-.1,.15,.4)
+# 9 10
+run(S[9],S[9]+.72,.08,1);put(fx,S[9]+.74,pop(300,.16,2.3),1);put(fx,S[9]+1.1,splat(),.45);bonk(S[9]+1.1,.7)
+# 11 12 : rien dans la boîte
+put(fx,S[11]+.25,stretch(.6,180,420),.14);gasp(S[11]+1.35,.35);EM=W(12,'empty');put(fx,EM,boom(.9,55),1.5);wind(EM-.2,W(12,'he'),.12);put(fx,W(12,'he'),creak(.4,240,140),.18)
+gulp(W(12,'chew')+.3,.7)
+# 13
+VV=W(13,'starving');growl(VV,.7,.55);GV=W(13,'gave');put(fx,GV,drag(.65,250,1500),.35);bells(GV+.75,(0,4,7),.16)
+# 14
+SP=W(14,'split');HF=W(14,'half')+.05;legpop(S[14]+.15,.8);tremble(SP,HF,.12);put(fx,SP,stretch(HF-SP,200,900),.4);popb(HF,1.1,320);put(fx,HF,splat(),.5);bells(HF+.05,(0,4,7,12),.22);run(HF+.5,HF+1.2,.09,.7);giggle(HF+1.25,S[15]+.2,.16,3)
+# 15
+put(fx,S[15]+.75,splat(),.35);bells(S[15]+.75,(7,12),.16);BI=W(15,'bigger');chew(BI+.1,S[16]-.5)
+# 16 : la question, la bouchée, les pattes
+put(fx,S[16],whoosh(.35),1.2);thud(S[16]+.1,.6);E0=end(16)+.15;gulp(E0-.05,.4)
+d=1.25;t=tt(d);y=band(nz(d),600,3800)[:len(t)];put(fx,E0+.1,y/np.abs(y).max()*(t/d)**1.3,.35)
+x=E0+.1;p=.42
+while x<D-.5:put(fx,x,boom(.14,62),1.8);put(fx,x+p*.3,boom(.1,52),1.1);x+=p;p*=.93
+legpop(E0+1.33,1.3);gasp(E0+1.5,.35);run(E0+1.5,E0+2.5,.07,.8);put(fx,E0+1.5,stretch(1.05,220,900),.25);put(fx,E0+2.52,pop(300,.2,2.6),1.5);put(fx,E0+2.52,whoosh(.45),1.6);gasp(E0+2.65,.4)
+def hall(a,b,g=.03):# brouhaha de cantine
+    t=tt(b-a);y=band(nz(b-a),220,1300);put(fx,a,y/np.abs(y).max()*(.7+.3*np.sin(2*pi*.9*t))*np.minimum(1,t*3)*np.minimum(1,(b-a-t)*3),g)
+hall(0,S[11],.06);hall(S[14]+1,D,.05)
 # music
 mf=lambda n:440*2**((n-69)/12)
 def pluck(f,d=.45,k=8):t=tt(d);return (np.sin(2*np.pi*f*t)+.45*np.sin(4*np.pi*f*t)+.18*np.sin(6*np.pi*f*t))*np.exp(-t*k)*np.minimum(1,t*350)
@@ -259,10 +273,10 @@ def march(x,bpm=112,g=.12):
             t=tt(d*q);f=mf(n+h);put(mu,x+b*q,sum(np.sin(2*pi*f*k*t)/k for k in(1,2,3,4))*np.minimum(1,t*40)*np.minimum(1,(d*q-t)*20),g*(.9 if h==0 else .4))
 P3=[0,1,2,3,4,3,2,1]
 Bm,Gb=[71,74,78],[66,70,73]
-groove(.98,S[4],112,[Am,E],P2,.12);groove(S[4],S[5],118,[C,G],P1,.14);groove(S[5],W(5.5,'toe')+.3,108,[F,C],P2,.12);chords(W(5.5,'toe')+.3,S[6],[E],1.3,.1,0)
-groove(S[6],W(6.5,'back'),126,[Am,Dm],P1,.14);groove(S[7],W(7.5,'faster')-.05,168,[Am,Dm,E],P3,.17);groove(W(7.5,'faster')+.1,S[8]-.1,168,[E],P3,.14)
-chords(S[8],W(9,'and')-.1,[Dm,Am],1.5,.16);chords(W(9,'and'),TU-.2,[E],3.2,.12,0)
-chords(TU,S[11],[C,F],1.0,.2);groove(S[11],AL-.4,112,[F,G],P2,.13);groove(AL+.05,OP-.6,122,[C,F,G,C],P1,.15);chords(OP-.2,D,[Dm,E],2.0,.09,0)
+groove(.0,S[2],150,[C,G],P3,.13);groove(S[2],S[3],112,[Am,E],P2,.13);groove(S[3],TK-.05,118,[C,F],P1,.14);groove(TK+.2,S[5],156,[C,G],P3,.14)
+groove(S[5],S[6],118,[F,C],P1,.14);groove(S[6],S[7],162,[C,F,G],P3,.15);groove(S[7],SA+.9,112,[F,G],P2,.13);groove(SA+1.1,S[7.5],162,[C,G],P3,.15)
+groove(S[7.5],YS,104,[Am],P2,.12);groove(YS+1.9,S[9],104,[Am,E],P2,.13);groove(S[9],S[10],150,[Am,C],P3,.14);chords(S[10],EM-.1,[F,C],1.3,.13);chords(EM+.4,S[13],[Am,Dm],1.5,.15);chords(S[13],SP,[F,G],1.2,.17)
+groove(HF+.1,S[16],122,[C,F,G,C],P1,.15);groove(S[16],E0,112,[Am,E],P2,.13);chords(E0,D,[Dm,E],1.6,.11,0)
 fx=np.tanh(fx*.42/.3)*.3/.42
 def env(x):
     b=960;e=np.array([np.abs(x[i:i+b]).max() for i in range(0,len(x),b)]);e=np.convolve(e,np.ones(9)/9,'same');return np.interp(np.arange(len(x)),np.arange(len(e))*b,e)
