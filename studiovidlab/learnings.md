@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 à midi : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -523,6 +523,43 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Les vidéos de plus de 24 h restent presque toutes entre 1050 et 1610 vues, quel que soit le sujet, et ne bougent plus après 24 à 48 h. Le thème seul ne semble donc pas suffire à sortir de cette zone. Cause non connue.
 - Commentaires : aucun nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me » et « My head grows ».
 
+### Relevé du 1er janvier 2027 à 11 h 50 UTC (données de 9 h 06 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 89 h | 1521 | 1,4 |
+| The moon quit | 83 h | 1486 | 0,6 |
+| My grandpa is at 1% | 82 h | 1234 | 1,1 |
+| My brother didn't pay his gravity bill | 81 h | 1399 | 1,1 |
+| I steal people's letters | 72 h | 1287 | 0,4 |
+| Three dots | 63 h | 1227 | 1,4 |
+| I hid one tiny crack | 60 h | 1489 | 1,0 |
+| My head grows | 57 h | 1210 | 0,9 |
+| My bed won't let go of me (court) | 54 h | 1335 | 0,6 |
+| She wasn't waving at me (court) | 51 h | 1444 | 0,9 |
+| My mom left me (court) | 48 h | 1613 | 1,4 |
+| Would you tell him (interaction) | 45 h | 1263 | 0,8 |
+| My dad thinks I'm asleep | 42 h | 1244 | 1,0 |
+| Don't blink (interaction) | 39 h | 1272 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 36 h | 1396 | 1,1 |
+| My teacher is picking someone (interaction) | 33 h | 1210 | 0,3 |
+| My dad told the whole pool | 30 h | 1060 | 0,7 |
+| Stop copying me | 27 h | 1215 | 1,1 |
+| My mom said two minutes | 24 h | 1018 | 1,2 |
+| My sister always gets the front seat | 21 h | 1054 | 0,9 |
+| Don't yawn | 18 h | 1257 | 1,3 |
+| I promised I'd walk him | 15 h | 1160 | 1,0 |
+| Somebody farted in the elevator | 12 h | 1180 | 0,3 |
+| I always run after turning off the light | 9 h | 1239 | 1,4 |
+| My lunch keeps running away | 6 h | 685 | 1,3 |
+| Babysitting is easy | 3 h | 232 | 1,3 |
+| Dad, don't let go | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « My Mom Said » a maintenant 24 h : 1018 vues, la plus faible à cet âge avec « My Dad Told » (1060).
+- Les départs ralentissent nettement : « My Lunch » 360 à 3 h et 685 à 6 h, « Babysitting » 232 à 3 h, contre 753 à 932 à 3 h pour les vidéos du 31 décembre et 690 à 1364 la veille. Causes possibles, non vérifiées : matin du 1er janvier, heure de publication (3 h et 6 h UTC), ou huit vidéos par jour pour le même public. À revoir après 24 h. La proposition d'essayer 3 ou 4 vidéos par jour pendant quelques jours reste à décider par la propriétaire.
+- « I Always Run » reste la meilleure du lot récent : 1239 vues et 17 likes à 9 h.
+- Commentaires : aucun nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me », « She wasn't waving » et « My head grows ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -572,6 +609,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -581,9 +619,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web : un guide conseille de montrer l'indice du retournement dès le début, sinon la fin paraît injuste. Suivi pour « My Lunch » (le couvercle de Sam). Avis, sans chiffres vérifiables.
 - 1er janvier 2027, recherche web (2e passage) : surtout des pages commerciales. Un avis revient : éviter les histoires toutes construites pareil, YouTube peut les juger répétitives. Aucun chiffre vérifiable.
 - 1er janvier 2027, recherche web (3e passage) : encore surtout des pages commerciales. Point commun : chute rapide et fin qui renvoie au début. Aucun chiffre vérifiable sur les personnages cubiques.
+- 1er janvier 2027, recherche web (4e passage) : même constat, accroche puis montée puis chute, et une fin qui boucle sur le début. Rien de précis sur les personnages cubiques, aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### This Hoodie Isn't Mine (1er janvier 2027)
+- Lien : à venir. Fichier : `this-hoodie-isnt-mine.mp4` (46 s).
+- **Nouveauté testée : une boucle parfaite à l'image. La dernière image de la vidéo est la première (même cadrage, même pose).** Les boucles passées se faisaient seulement par la phrase.
+- Idée : il porte depuis longtemps le sweat de son meilleur ami, à qui il a dit l'avoir perdu, et le sweat le traîne jusqu'à sa porte.
+- Élément absurde : le sweat vivant. Règle jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle descend la rue en pente et fonce vers lui pendant qu'il monte vers elle. (« Dad » : elle courait le long du bras.)
+- Action de la 1re seconde : le sweat le tire, il freine des talons, renverse une poubelle et finit à plat ventre en l'air.
+- Modèle : cachettes et refus ratés (arbre, poubelle, sonnette, coucou), puis aveu. Lieu : rue en pente au-dessus d'une baie. Relation : deux meilleurs amis.
+- Enjeu à 2 s : l'affiche « LOST / CALL BEN » à côté du sweat marqué BEN. Si son ami l'apprend, il le perd.
+- Choix qui coûte : enlever le sweat et avouer le mensonge.
+- Retournement : Ben déménage aujourd'hui. Le sweat ne voulait pas rentrer chez lui, il l'emmenait dire au revoir. Indices visibles : les cartons FRAGILE devant la porte et dans l'entrée.
+- Vraie fin : « Keep it. Now you have to bring it back. »
+- Cliffhanger : le camion est parti, une manche se lève, puis l'autre, et le sweat l'arrache du sol. Coupé. Question : va-t-il rattraper son ami ?
+- Phrase à partager : « Send this to the friend who still has your hoodie. »
+- Idées écartées : un mot qu'on lit de travers devant tout le monde et qui reste collé (enjeu trop faible) ; faire semblant de ne pas voir un voisin qu'on connaît, et il se rapproche à chaque regard évité (enjeu trop faible).
+- À éviter dans les trois prochaines : vêtement vivant, déménagement, meilleur ami à qui on a menti, rue en pente, camion, poubelle.
+- À comparer après le 2 janvier 2027 à 12 h UTC, avec les Shorts de 45 à 55 s.
+
 ### Dad, Don't Let Go! (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=y_6eoVtJZ2Y, publié le 1er janvier 2027 à 9 h 00 UTC. Fichier : `dad-dont-let-go.mp4` (45 s).
 - **Nouveauté testée : le héros est un parent. La voix raconte du point de vue du père, pas de l'enfant ni de l'ami.** Jamais fait sur la chaîne.
