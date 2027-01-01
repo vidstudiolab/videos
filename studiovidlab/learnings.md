@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 à midi : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 à 14 h 40 UTC : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -560,6 +560,44 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « I Always Run » reste la meilleure du lot récent : 1239 vues et 17 likes à 9 h.
 - Commentaires : aucun nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me », « She wasn't waving » et « My head grows ».
 
+### Relevé du 1er janvier 2027 à 14 h 40 UTC (données de 12 h 46 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 92 h | 1521 | 1,4 |
+| The moon quit | 86 h | 1486 | 0,6 |
+| My grandpa is at 1% | 85 h | 1234 | 1,1 |
+| My brother didn't pay his gravity bill | 85 h | 1399 | 1,1 |
+| I steal people's letters | 75 h | 1287 | 0,4 |
+| Three dots | 67 h | 1227 | 1,4 |
+| I hid one tiny crack | 64 h | 1489 | 1,0 |
+| My head grows | 61 h | 1210 | 0,9 |
+| My bed won't let go of me (court) | 58 h | 1335 | 0,6 |
+| She wasn't waving at me (court) | 55 h | 1444 | 0,9 |
+| My mom left me (court) | 52 h | 1613 | 1,4 |
+| Would you tell him (interaction) | 49 h | 1264 | 0,8 |
+| My dad thinks I'm asleep | 46 h | 1244 | 1,0 |
+| Don't blink (interaction) | 43 h | 1272 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 40 h | 1398 | 1,1 |
+| My teacher is picking someone (interaction) | 37 h | 1210 | 0,3 |
+| My dad told the whole pool | 34 h | 1069 | 0,7 |
+| Stop copying me | 31 h | 1219 | 1,1 |
+| My mom said two minutes | 28 h | 1018 | 1,2 |
+| My sister always gets the front seat | 25 h | 1055 | 0,9 |
+| Don't yawn | 22 h | 1258 | 1,3 |
+| I promised I'd walk him | 19 h | 1174 | 1,0 |
+| Somebody farted in the elevator | 16 h | 1188 | 0,3 |
+| I always run after turning off the light | 13 h | 1240 | 1,4 |
+| My lunch keeps running away | 10 h | 1049 | 1,0 |
+| Babysitting is easy | 7 h | 1057 | 0,9 |
+| Dad, don't let go | 4 h | 1093 | 0,9 |
+| This hoodie isn't mine | 40 min | 260 | 0,4 |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- Les départs lents du 1er janvier étaient en grande partie un retard : « Babysitting » est passée de 232 à 1057 vues entre 3 h et 7 h, « My Lunch » de 685 à 1049 entre 6 h et 10 h. « Dad, Don't Let Go » est à 1093 en 4 h. Ne plus juger une vidéo à 3 h.
+- L'idée que huit vidéos par jour se gênent entre elles est donc moins solide. Toutes les vidéos de plus de 4 h sont entre 1018 et 1613 vues, quels que soient le sujet et la nouveauté testée.
+- « Front Seat » a maintenant 24 h : 1055 vues, dans le bas avec « My Mom Said » (1018) et « My Dad Told » (1069), toutes publiées entre 3 h et 12 h UTC le 31 décembre. Heure ou sujet : non vérifié.
+- Commentaires : aucun nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me », « She wasn't waving » et « My head grows ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -610,6 +648,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -620,9 +659,27 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (2e passage) : surtout des pages commerciales. Un avis revient : éviter les histoires toutes construites pareil, YouTube peut les juger répétitives. Aucun chiffre vérifiable.
 - 1er janvier 2027, recherche web (3e passage) : encore surtout des pages commerciales. Point commun : chute rapide et fin qui renvoie au début. Aucun chiffre vérifiable sur les personnages cubiques.
 - 1er janvier 2027, recherche web (4e passage) : même constat, accroche puis montée puis chute, et une fin qui boucle sur le début. Rien de précis sur les personnages cubiques, aucun chiffre vérifiable.
+- 1er janvier 2027, recherche web (5e passage) : rien sur les personnages cubiques. Un guide conseille de mettre le détail le plus précis (un nombre, un nom, un lieu) dans les 3 premières secondes. Suivi pour « It's Just Water » (panneau JOB INTERVIEW). Avis, sans chiffres vérifiables.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### It's Just Water, I Swear (1er janvier 2027)
+- Lien : https://www.youtube.com/watch?v=4XTwjeP_meA, publié le 1er janvier 2027 à 15 h 03 UTC. Fichier : `its-just-water.mp4` (44,5 s).
+- **Nouveauté testée : pas de narrateur. Il joue la scène en direct, au présent : on n'entend que ce qu'il dit à la patronne.** Toutes les vidéos passées étaient racontées après coup. L'humour vient de l'écart entre ce qu'il dit (« I stay calm ») et l'eau qui monte.
+- Idée : le robinet lui explose sur le pantalon juste avant un entretien d'embauche, et plus il jure que c'est de l'eau, plus l'eau monte.
+- Élément absurde : l'eau qui monte à chaque excuse. Règle jamais expliquée, on la voit.
+- Mouvement de caméra de l'ouverture : elle file de côté avec lui, des toilettes à l'accueil, à travers la porte. (« This Hoodie » : elle fonçait vers lui.)
+- Action de la 1re seconde : le jet le pousse en arrière sur le carrelage, ses feuilles s'envolent, il traverse la porte.
+- Modèle : réponses d'entretien contredites par l'image, cri de trop (« it's not pee! ») devant tout le bureau, puis aveu. Lieu : bureaux en haut d'une tour. Relation : candidat et patronne.
+- Enjeu : panneau JOB INTERVIEW et patronne dès 1 s ; s'il rate, il retourne vivre chez sa mère (dit à 3 s).
+- Choix qui coûte : arrêter les excuses et avouer à la patronne qu'il a peur. L'eau baisse.
+- Retournement : elle se verse la carafe sur le pantalon et la tête pour être dans le même état que lui. Les collègues font pareil derrière la vitre.
+- Cliffhanger : elle lui glisse un mot plié, « YOU'RE... », une goutte tombe sur le mot suivant et l'encre coule. Coupé. Question : a-t-il le poste ? La goutte s'enchaîne avec « It's just water! » quand la vidéo boucle.
+- Phrase à partager : « Send this to someone who'd get soaked for you. »
+- Idées écartées : quitter une fête de famille alors que chaque personne qu'on embrasse reste collée (trop de personnages, bonne réserve, possible en faux tutoriel « How To Leave A Family Party ») ; cacher un mauvais bulletin à sa mère (trop proche de « I hid one tiny crack »).
+- À éviter dans les trois prochaines : bureau, entretien, patronne, eau, pantalon taché, excuses répétées.
+- À comparer après le 2 janvier 2027 à 15 h UTC, avec les Shorts de 45 à 55 s.
+
 ### This Hoodie Isn't Mine (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=PB25qJWLkTI, publié le 1er janvier 2027 à 12 h 06 UTC. Fichier : `this-hoodie-isnt-mine.mp4` (46 s).
 - **Nouveauté testée : une boucle parfaite à l'image. La dernière image de la vidéo est la première (même cadrage, même pose).** Les boucles passées se faisaient seulement par la phrase.

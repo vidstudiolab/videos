@@ -7,5 +7,5 @@ for i in 0 1 2 3; do B=$(((i+1)*Q)); [ $B -gt $N ] && B=$N; node render.js $((82
 for x in "${P[@]}"; do wait $x; done
 printf "file 'p0.mp4'\nfile 'p1.mp4'\nfile 'p2.mp4'\nfile 'p3.mp4'\n" > l.txt
 # Qualité maximale sous la limite GitHub de 100 Mo : ne pas baisser ces valeurs
-ffmpeg -v error -y -f concat -safe 0 -i l.txt -i mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 11 -maxrate 12M -bufsize 18M -pix_fmt yuv420p -af loudnorm=I=-14:TP=-1.5 -ar 48000 -c:a aac -b:a 320k -shortest -movflags +faststart "$OUT"
+ffmpeg -v error -y -f concat -safe 0 -i l.txt -i mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 11 -maxrate 15M -bufsize 22M -pix_fmt yuv420p -af loudnorm=I=-14:TP=-1.5 -ar 48000 -c:a aac -b:a 320k -shortest -movflags +faststart "$OUT"
 ls -la "$OUT"; ffprobe -v error -show_entries stream=codec_name,width,height,duration,bit_rate -of csv=p=0 "$OUT"
