@@ -1,6 +1,16 @@
 # Pip: what we learned
 Newest first. For each Short: views, retention, comments, probable reason, decision for the next one.
 
+2027-01-01, noon (reading of 08:28 UTC; five Shorts, first retention curve):
+- Ep 5 midnight: 1025 views, 11 likes at 11 h 30. Ep 3, same 22:00 slot and same age: 1139. Ep 4 cloud: 1072 views, 7 likes at 19 h 30; ep 2, same 14:00 slot and same age: 263. Ep 3: 1412 at 35 h 30. Ep 2: 849 at 43 h 30. Ep 1: 502 at 57 h. 0 comments on the five.
+- So ep 3, 4 and 5 all passed 1000 views in less than 20 h, in both slots; ep 1 and 2 did not. First pattern seen three times: an odd event that hits Pip at second 0 + a big number in the title. The hour does not explain it. The channel getting older may also help, we cannot rule it out.
+- RETENTION of ep 1 (first curve, provisional, only about 92 views, so careful): 1.47 at the start (people loop), 1.25 at 4 s, then the biggest fall, to 0.99 at 5 s and 0.80 at 8 s. After that almost flat: 0.72 at the middle, 0.57 at 23 s, 0.49 on the last image. Against videos of the same length: 0.46 (average) at 6 s, 0.90 (very good) at the end.
+- What is said where people leave: "The next day, one more." then "Everyone laughed." = the tiny action repeated. Probable reason: nothing new happens between 4 and 8 s. The storm, the silence and the ending lose almost nobody.
+- Curves of ep 2, 3, 4: still empty. Channel: 1894 views, 664 minutes watched (about 21 s a view, older long video included), +2 / -1 subscribers.
+- Decisions, used in ep 7: 1) never show the small action twice: the number reaches 1,000 before 5 s and a new odd thing (a cow on a roof) arrives at 7 s; 2) the viewer understands before Pip (the same village comes back), so they stay to see him find out.
+- To check next: ep 6 (14:00) against ep 4 (14:00) at the same age; curves of ep 2 and ep 3; does the 4 to 8 s fall exist there too?
+- Originality check for ep 7: two web searches, no Short found with a train that comes back behind the runner. Short films on tiny planets exist, with other stories. Two other ideas dropped: a whale that swallows Pip to protect him from a storm (old legend, same twist as ep 4), fireflies to replace the moon (predictable).
+
 2026-12-31, evening (reading of 14:42 UTC; four Shorts, still no rule):
 - Ep 4 little cloud: 429 views, 2 likes only 1 h 42 after release (7 likes at 5 h 45). Ep 2, same 14:00 slot, had 104 views in the reading of its first evening and needed about 25 h to reach 400. So ep 4 starts much faster than ep 2 at the same hour: the hour alone does not explain the good result of ep 3.
 - Ep 3 paper planes: 1153 views, 9 likes at 17 h 40, against 1139 six hours earlier. It has almost stopped growing: it seems to have reached the end of its first push.
