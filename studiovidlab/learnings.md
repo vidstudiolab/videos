@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 à 14 h 40 UTC : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 à 17 h 40 UTC : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -598,6 +598,45 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « Front Seat » a maintenant 24 h : 1055 vues, dans le bas avec « My Mom Said » (1018) et « My Dad Told » (1069), toutes publiées entre 3 h et 12 h UTC le 31 décembre. Heure ou sujet : non vérifié.
 - Commentaires : aucun nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me », « She wasn't waving » et « My head grows ».
 
+### Relevé du 1er janvier 2027 à 17 h 40 UTC (données de 15 h 08 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 95 h | 1521 | 1,4 |
+| The moon quit | 89 h | 1486 | 0,6 |
+| My grandpa is at 1% | 88 h | 1236 | 1,1 |
+| My brother didn't pay his gravity bill | 87 h | 1399 | 1,1 |
+| I steal people's letters | 78 h | 1287 | 0,4 |
+| Three dots | 69 h | 1227 | 1,4 |
+| I hid one tiny crack | 66 h | 1489 | 1,0 |
+| My head grows | 63 h | 1210 | 0,9 |
+| My bed won't let go of me (court) | 60 h | 1335 | 0,6 |
+| She wasn't waving at me (court) | 57 h | 1444 | 0,9 |
+| My mom left me (court) | 54 h | 1613 | 1,4 |
+| Would you tell him (interaction) | 51 h | 1264 | 0,8 |
+| My dad thinks I'm asleep | 48 h | 1244 | 1,0 |
+| Don't blink (interaction) | 45 h | 1272 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 42 h | 1398 | 1,1 |
+| My teacher is picking someone (interaction) | 39 h | 1212 | 0,3 |
+| My dad told the whole pool | 36 h | 1068 | 0,7 |
+| Stop copying me | 33 h | 1219 | 1,1 |
+| My mom said two minutes | 30 h | 1018 | 1,2 |
+| My sister always gets the front seat | 27 h | 1055 | 0,9 |
+| Don't yawn | 24 h | 1258 | 1,3 |
+| I promised I'd walk him | 21 h | 1174 | 1,0 |
+| Somebody farted in the elevator | 18 h | 1174 | 0,3 |
+| I always run after turning off the light | 15 h | 1251 | 1,4 |
+| My lunch keeps running away | 12 h | 1063 | 1,0 |
+| Babysitting is easy | 9 h | 1057 | 0,9 |
+| Dad, don't let go | 6 h | 1103 | 0,9 |
+| This hoodie isn't mine | 3 h | 1060 | 1,3 |
+| It's just water | 4 min | 3 | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- Test interaction, les 4 vidéos ont plus de 24 h : 1287 vues en moyenne (1264, 1272, 1398, 1212). Les 8 premiers longs sans interaction (« Every Lie » à « My head grows ») font 1357, « My dad thinks I'm asleep » 1244. Pas de gain visible : ne pas le refaire d'office. Peu de vidéos et sujets différents : indice, pas preuve.
+- « Don't Yawn » a 24 h : 1258 vues, mieux que les quatre autres vidéos du 31 décembre qui ont aussi plus de 24 h et font 1018 à 1219.
+- Commentaires : aucun nouveau, aucune idée de sujet.
+- Rétention : encore vide pour « My mom left me » et « She wasn't waving ».
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -649,6 +688,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -660,9 +700,27 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (3e passage) : encore surtout des pages commerciales. Point commun : chute rapide et fin qui renvoie au début. Aucun chiffre vérifiable sur les personnages cubiques.
 - 1er janvier 2027, recherche web (4e passage) : même constat, accroche puis montée puis chute, et une fin qui boucle sur le début. Rien de précis sur les personnages cubiques, aucun chiffre vérifiable.
 - 1er janvier 2027, recherche web (5e passage) : rien sur les personnages cubiques. Un guide conseille de mettre le détail le plus précis (un nombre, un nom, un lieu) dans les 3 premières secondes. Suivi pour « It's Just Water » (panneau JOB INTERVIEW). Avis, sans chiffres vérifiables.
+- 1er janvier 2027, recherche web (6e passage) : un créateur raconte que passer de « how to » à « stop doing » a amélioré sa rétention à 3 s (une seule personne, non vérifiable). À garder en tête en lisant les chiffres de « How To Leave A Family Party ». Un guide conseille de couper net juste après la chute.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### How To Leave A Family Party (1er janvier 2027)
+- Lien : https://www.youtube.com/watch?v=8_oSFr83-wI, publié le 1er janvier 2027 à 18 h 02 UTC. Fichier : `how-to-leave-a-family-party.mp4` (45 s).
+- **Nouveauté testée : un faux tutoriel. Titre « How To... », étapes numérotées à l'écran (1 à 4) et tampon FAIL à chaque échec.** Jamais fait sur la chaîne.
+- Idée : il doit quitter une fête de famille pour le concert de sa meilleure amie, mais tous ceux qui le serrent dans leurs bras restent collés à lui.
+- Élément absurde : les câlins qui collent. Règle jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle est aspirée en arrière, du salon jusqu'au perron, à travers la porte. (« It's Just Water » : elle filait de côté.)
+- Action de la 1re seconde : il fonce vers la porte avec sa tante sur le dos, ils se coincent dans le cadre, les assiettes volent.
+- Modèle : méthode en 4 étapes qui échouent l'une après l'autre, puis la cause était le héros lui-même. Lieu : maison dans le désert. Relation : un jeune et sa grand-mère.
+- Enjeu à 2 s : le billet « MIA LIVE 7:00 » et le taxi qui attend.
+- Choix qui coûte : déjà en retard, il lâche le taxi et retourne dire au revoir à mamie.
+- Retournement : mamie le lâche, lui non. C'était lui qui collait. Indice visible : tout le monde se décolle au portillon, quand il lève les bras.
+- Cliffhanger : le chauffeur sort du taxi en larmes et avance, bras ouverts. Coupé. Question : va-t-il arriver au concert ?
+- Phrase à partager : « Send this to whoever takes an hour to say bye. »
+- Idées écartées : la cachette trop réussie à cache-cache, où plus personne ne cherche (bonne réserve) ; un serveur qui demande « tout va bien ? » toujours la bouche pleine (enjeu trop faible).
+- À éviter dans les trois prochaines : fête, câlin, grand-mère, taxi, objet ou personne qui colle, désert, étapes numérotées.
+- À comparer après le 2 janvier 2027 à 18 h UTC, avec les Shorts de 45 à 55 s.
+
 ### It's Just Water, I Swear (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=4XTwjeP_meA, publié le 1er janvier 2027 à 15 h 03 UTC. Fichier : `its-just-water.mp4` (44,5 s).
 - **Nouveauté testée : pas de narrateur. Il joue la scène en direct, au présent : on n'entend que ce qu'il dit à la patronne.** Toutes les vidéos passées étaient racontées après coup. L'humour vient de l'écart entre ce qu'il dit (« I stay calm ») et l'eau qui monte.
@@ -990,4 +1048,5 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - À comparer dans 3 jours : rétention à 3 s et à la fin, face à « Every Lie » et « I hid one tiny crack ».
 
 ## Publication
+- Dernier plan refait seul (fin de vidéo) : rendre les images A à N avec `render.js`, puis couper p0 à p3 à l'image A et ajouter le morceau. `patch.sh` ne marche pas quand B est la dernière image.
 - `posts_create` ignore `title` : YouTube prend la première ligne de la description. Juste après la mise en ligne, corriger avec `posts_update_post_metadata` (post_id, platform youtube, title), puis vérifier. Ne jamais republier pour ça. Plus simple : mettre le titre exact en première ligne du texte.
