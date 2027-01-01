@@ -371,6 +371,50 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « I Promised I'd Walk Him » a déjà 12 likes en 3 h (compteur des commentaires, plus récent que les vues).
 - Commentaires : rien de nouveau, aucune idée de sujet. Rétention : encore vide pour « My mom left me ».
 
+### Relevé du 31 décembre 2026 à 23 h 40 UTC (données de 21 h UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 77 h | 1521 | 1,4 |
+| The moon quit | 71 h | 1485 | 0,6 |
+| My grandpa is at 1% | 69 h | 1230 | 1,1 |
+| My brother didn't pay his gravity bill | 69 h | 1397 | 1,1 |
+| I steal people's letters | 60 h | 1281 | 0,4 |
+| Three dots | 51 h | 1225 | 1,4 |
+| I hid one tiny crack | 48 h | 1487 | 1,0 |
+| My head grows | 45 h | 1205 | 0,9 |
+| My bed won't let go of me (court) | 42 h | 1334 | 0,6 |
+| She wasn't waving at me (court) | 39 h | 1441 | 0,9 |
+| My mom left me (court) | 36 h | 1612 | 1,4 |
+| Would you tell him (interaction) | 33 h | 1261 | 0,8 |
+| My dad thinks I'm asleep | 30 h | 1240 | 1,0 |
+| Don't blink (interaction) | 27 h | 1265 | 0,6 |
+| I hate my grandma's meatloaf (interaction) | 24 h | 1370 | 1,1 |
+| My teacher is picking someone (interaction) | 21 h | 1208 | 0,3 |
+| My dad told the whole pool | 18 h | 1054 | 0,7 |
+| Stop copying me | 15 h | 972 | 1,0 |
+| My mom said two minutes | 12 h | 1009 | 1,2 |
+| My sister always gets the front seat | 9 h | 996 | 1,0 |
+| Don't yawn | 6 h | 1186 | 1,3 |
+| I promised I'd walk him | 3 h | 821 | 1,5 |
+| Somebody farted in the elevator | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « Don't Yawn! » fait 1186 vues à 6 h, au niveau des vidéos de la veille (1117 à 1576), alors que les quatre précédentes du 31 étaient autour de 1000. Moins de 24 h : à confirmer.
+- « Somebody Farted » : 4 à 6 likes en 3 h selon le relevé (le compteur a baissé entre deux lectures).
+- Commentaires : « A year » sous « Somebody Farted » (le détail du héros qui a mis un an à offrir une fleur a été remarqué). Aucune idée de sujet.
+- **Trois nouvelles courbes de rétention** (chiffres provisoires) :
+
+| Part des spectateurs présents | I hid one tiny crack (55 s) | Three dots (52 s) | My brother (48 s, seulement 136 vues mesurées) |
+|---|---|---|---|
+| Au tout début | 153 % | 151 % | 123 % |
+| À 10 % | 116 % | 99 % | 100 % |
+| À 25 % | 84 % | 69 % | 68 % |
+| À la moitié | 65 % | 59 % | 46 % |
+| À la fin | 50 % | 52 % | 25 % |
+| Note face aux vidéos de même durée : début / 25 % / fin (0,5 = moyenne) | 0,66 / 0,52 / 0,87 | 0,66 / 0,34 / 0,80 | 0,52 / 0,17 / 0,39 |
+
+- Le creux entre 5 et 13 s existe sur les six courbes connues. « I hid one tiny crack » est celle qui s'en sort le mieux avec « The moon quit » : le problème empire à l'écran, sans explication.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -416,6 +460,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 31 décembre 2026, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 31 décembre 2026, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 31 décembre 2026, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -425,6 +470,24 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Always Run After Turning Off The Light (1er janvier 2027)
+- Lien : https://www.youtube.com/watch?v=cXjCJUpQbOw, publié le 1er janvier 2027 à 0 h 07 UTC. Fichier : `the-hand-under-my-bed.mp4` (44,7 s).
+- **Nouveauté testée : le ton « frisson drôle » (peur du noir, monstre sous le lit), jamais essayé sur la chaîne.**
+- Idée : une main sous son lit lui attrape sa chaussette, et s'il crie encore une fois, sa mère annule sa soirée pyjama.
+- Élément absurde : la grande main à bras extensible sous le lit. Règle jamais expliquée, on la voit à 0,1 s.
+- Mouvement de caméra de l'ouverture : elle part de face et au ras du sol, il la frôle en volant, elle tourne autour de lui et finit derrière la main. (« Somebody Farted » : elle plongeait en travers de la cabine.)
+- Action de la 1re seconde : il vole vers son lit, la main lui saisit le pied, la chaussette s'étire à travers la chambre et claque.
+- Modèle : poursuite et cachettes ratées, puis le monstre était gentil (nouveau ici : les mêmes gestes changent de sens). Lieu : chambre la nuit. Relation : un enfant et la main.
+- Enjeu à 3 s : maman tire vers elle le sac « SLEEPOVER TOMORROW ».
+- Choix qui coûte : fermer la bouche et donner son pied au lieu d'appeler maman.
+- Retournement : « it tucked me in ». Indices visibles : l'ours est renvoyé enveloppé dans une petite couverture, et la main l'emporte juste avant qu'il marche pieds nus sur les briques.
+- Vraie fin : elle lui rend toutes ses chaussettes perdues, pliées.
+- Cliffhanger : l'armoire s'ouvre, la main se cache derrière lui, il ouvre la bouche, elle approche pour la couvrir. Coupé. Question : va-t-il crier et perdre sa soirée ?
+- Phrase à partager : « Send this to someone who still runs after they turn off the light. »
+- Idées écartées : « le sol est de la lave » qui devient vrai (enjeu trop faible, bonne réserve) ; une bêtise racontée par une voix qui ment pendant que l'image montre la vérité (trop proche de « Every Lie », bonne réserve pour un test de narration).
+- À éviter dans les trois prochaines : nuit, lit, monstre, maman, chambre, cri.
+- À comparer après le 2 janvier 2027 à 0 h UTC, avec les Shorts de 45 à 55 s.
+
 ### Somebody Farted In The Elevator (31 décembre 2026)
 - Lien : https://www.youtube.com/watch?v=I61aVq1QRj4, publié le 31 décembre 2026 à 21 h 01 UTC. Fichier : `it-wasnt-me.mp4` (45 s).
 - **Nouveauté testée : l'humour de prout (honte du corps), jamais essayé sur la chaîne.** Le titre dit la gêne tout de suite.
