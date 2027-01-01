@@ -50,6 +50,7 @@ function drawFace(x,f){
  else if(m==='flat'){x.moveTo(112,my);x.lineTo(144,my);x.stroke()}
  else if(m==='wavy'){x.moveTo(102,my);x.bezierCurveTo(112,my-14,120,my+12,128,my);x.bezierCurveTo(136,my-12,146,my+12,154,my);x.stroke()}
  else if(m==='o'){x.ellipse(128,my,11,14,0,0,7);x.fill()}
+ else if(m==='yell'){const k=f.mh||1,w=27*k,h=33*k,y=my-6;x.ellipse(128,y,w,h,0,0,7);x.fill();x.save();x.clip();x.fillStyle='#fff';x.fillRect(90,y-h,80,h*.42);x.fillStyle='#e85a62';x.beginPath();x.ellipse(128,y+h*.9,w*.85,h*.55,0,0,7);x.fill();x.restore();x.lineWidth=6;x.beginPath();x.ellipse(128,y,w,h,0,0,7);x.stroke()}
  else if(m==='open'||m==='shout'){const h=m==='shout'?34:26,w=m==='shout'?34:30;x.moveTo(128-w,my-12);x.quadraticCurveTo(128,my-18,128+w,my-12);x.quadraticCurveTo(128+w-4,my+h,128,my+h);x.quadraticCurveTo(128-w+4,my+h,128-w,my-12);x.fill();x.save();x.clip();x.fillStyle='#fff';x.fillRect(90,my-22,80,14);x.fillStyle='#e85a62';x.beginPath();x.ellipse(128,my+h,20,13,0,0,7);x.fill();x.restore()}
  else if(m==='teeth'||m==='grin'){x.roundRect(m==='grin'?92:98,my-14,m==='grin'?72:60,26,12);x.fillStyle='#fff';x.fill();x.lineWidth=6;x.stroke();x.lineWidth=3;x.beginPath();for(let i=1;i<4;i++){const q=98+i*15;x.moveTo(q,my-13);x.lineTo(q,my+11)}x.stroke()}
 }
