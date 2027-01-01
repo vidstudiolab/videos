@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 à 17 h 40 UTC : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 1er janvier 2027 à 20 h 40 UTC : la plus vue est « My Mom Left Me In The Checkout Line » (1613 vues). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -637,6 +637,48 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Commentaires : aucun nouveau, aucune idée de sujet.
 - Rétention : encore vide pour « My mom left me » et « She wasn't waving ».
 
+### Relevé du 1er janvier 2027 à 20 h 40 UTC (données de 17 h 52 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 97 h | 1521 | 1,4 |
+| The moon quit | 91 h | 1486 | 0,6 |
+| My grandpa is at 1% | 90 h | 1236 | 1,1 |
+| My brother didn't pay his gravity bill | 90 h | 1399 | 1,1 |
+| I steal people's letters | 80 h | 1291 | 0,4 |
+| Three dots | 72 h | 1227 | 1,4 |
+| I hid one tiny crack | 69 h | 1490 | 1,0 |
+| My head grows | 66 h | 1211 | 0,9 |
+| My bed won't let go of me (court) | 63 h | 1335 | 0,6 |
+| She wasn't waving at me (court) | 60 h | 1447 | 0,9 |
+| My mom left me (court) | 57 h | 1613 | 1,4 |
+| Would you tell him (interaction) | 54 h | 1270 | 0,8 |
+| My dad thinks I'm asleep | 51 h | 1245 | 1,0 |
+| Don't blink (interaction) | 48 h | 1274 | 0,5 |
+| I hate my grandma's meatloaf (interaction) | 45 h | 1401 | 1,1 |
+| My teacher is picking someone (interaction) | 42 h | 1212 | 0,3 |
+| My dad told the whole pool | 39 h | 1076 | 0,7 |
+| Stop copying me | 36 h | 1219 | 1,1 |
+| My mom said two minutes | 33 h | 1018 | 1,2 |
+| My sister always gets the front seat | 30 h | 1047 | 0,9 |
+| Don't yawn | 27 h | 1258 | 1,3 |
+| I promised I'd walk him | 24 h | 1178 | 1,0 |
+| Somebody farted in the elevator | 21 h | 1174 | 0,3 |
+| I always run after turning off the light | 18 h | 1251 | 1,4 |
+| My lunch keeps running away | 15 h | 1063 | 1,0 |
+| Babysitting is easy | 12 h | 1060 | 0,8 |
+| Dad, don't let go | 9 h | 1129 | 0,9 |
+| This hoodie isn't mine | 6 h | 1510 | 0,8 |
+| It's just water | 3 h | 455 | 1,3 |
+| How to leave a family party | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « This Hoodie Isn't Mine » : 1510 vues à 6 h, le deuxième meilleur chiffre de la chaîne à cet âge après « My mom left me » (1576). Moins de 24 h : à confirmer.
+- « It's Just Water » : 455 vues à 3 h, départ lent. Ne pas juger à 3 h (voir « Babysitting »).
+- **Première courbe de rétention de « My mom left me » (34 s, la plus vue), chiffres provisoires** : 162 % au début, 129 % à 10 %, 105 % à 25 %, 91 % à la moitié, 83 % à 80 %, puis chute à 58 % à 87 %, et 54 % à la fin. Notes face aux vidéos de même durée : 0,69 au début, 0,58 à 25 %, 0,62 à la moitié, 0,81 à la fin. C'est la seule courbe connue sans creux entre 5 et 13 s.
+- **La chute de 25 points entre 27 et 30 s tombe à peu près sur la fin de la phrase « Send this to... »** (moment estimé d'après le script, une seule vidéo). Hypothèse : cette phrase signale que l'histoire est finie et les gens partent. À tester : la dire pendant un moment de suspense, jamais sur une image de repos. Fait pour la première fois dans « I Can't Get Up ». À vérifier aussi sur les prochaines courbes.
+- Rétention encore vide pour « She wasn't waving » et « My head grows ».
+- Commentaires : aucun nouveau, aucune idée de sujet.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -689,6 +731,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 14 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 1er janvier 2027, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -701,9 +744,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (4e passage) : même constat, accroche puis montée puis chute, et une fin qui boucle sur le début. Rien de précis sur les personnages cubiques, aucun chiffre vérifiable.
 - 1er janvier 2027, recherche web (5e passage) : rien sur les personnages cubiques. Un guide conseille de mettre le détail le plus précis (un nombre, un nom, un lieu) dans les 3 premières secondes. Suivi pour « It's Just Water » (panneau JOB INTERVIEW). Avis, sans chiffres vérifiables.
 - 1er janvier 2027, recherche web (6e passage) : un créateur raconte que passer de « how to » à « stop doing » a amélioré sa rétention à 3 s (une seule personne, non vérifiable). À garder en tête en lisant les chiffres de « How To Leave A Family Party ». Un guide conseille de couper net juste après la chute.
+- 1er janvier 2027, recherche web (7e passage) : surtout des pages commerciales. Deux avis : la meilleure fin change le sens de la règle en une image (suivi pour « I Can't Get Up », le nom sur le fauteuil), et des vidéos presque identiques apprennent au public à passer. Aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Can't Get Up, My Cat Is Asleep (1er janvier 2027)
+- Lien : https://www.youtube.com/watch?v=vAdXKRgClNQ, publié le 1er janvier 2027 à 21 h 04 UTC. Fichier : `my-cat-is-asleep-on-me.mp4` (45 s).
+- **Nouveauté testée : viser un groupe précis, les gens qui ont un chat, au lieu d'un souvenir que tout le monde a.** Premier chat en vedette sur la chaîne.
+- Petit réglage en plus : « Send this to... » est dite pendant que le chat hésite, avant la fin du suspense, et plus sur une image de repos (voir la rétention de « My mom left me »).
+- Idée : son chat, qui le déteste, s'endort enfin sur ses genoux, alors il va à son rendez-vous sans se lever du fauteuil.
+- Élément absurde : il traverse la ville en fauteuil, et toute la ville se tait pour le chat. Jamais expliqué, on le voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle part au-dessus de lui, penchée, et descend en vrille jusque devant le fauteuil. (« Family Party » : elle était aspirée en arrière.)
+- Action de la 1re seconde : le fauteuil s'envole du perron, les pots de fleurs explosent, il atterrit et rebondit, le chat dort toujours.
+- Modèle : il fait taire des bruits de plus en plus gros (chien, fanfare, marteau-piqueur), et tous le suivent sur la pointe des pieds. Lieu : boulevard aux jacarandas et place à fontaine. Relation : un jeune et son chat.
+- Enjeu à 2,5 s : trois ans de coups de patte, un pansement à chaque coup. S'il se lève, il perd le seul câlin qu'il a eu.
+- Choix qui coûte : « it's me or the cat », il choisit le chat et son rendez-vous s'en va.
+- Retournement : « MOCHI'S CHAIR » est écrit derrière sa tête. Elle n'avait pas choisi ses genoux, elle dormait dans son fauteuil. Indice visible : le bord de l'étiquette dépasse derrière lui dès le début.
+- Cliffhanger : le chat descend, regarde le fauteuil, le regarde, lui, et saute. Coupé en l'air. Question : le fauteuil ou lui ?
+- Phrase à partager : « Send this to someone who won't get up because of a cat. »
+- Idées écartées : la cachette trop réussie à cache-cache (toujours en réserve) ; un voisin qui raconte la journée du héros comme un match de foot (enjeu trop faible, bonne réserve pour un test de narration).
+- À éviter dans les trois prochaines : chat, fauteuil, fanfare, chien, rendez-vous amoureux, silence, place à fontaine.
+- À comparer après le 2 janvier 2027 à 21 h UTC, avec les Shorts de 45 à 55 s.
+
 ### How To Leave A Family Party (1er janvier 2027)
 - Lien : https://www.youtube.com/watch?v=8_oSFr83-wI, publié le 1er janvier 2027 à 18 h 02 UTC. Fichier : `how-to-leave-a-family-party.mp4` (45 s).
 - **Nouveauté testée : un faux tutoriel. Titre « How To... », étapes numérotées à l'écran (1 à 4) et tampon FAIL à chaque échec.** Jamais fait sur la chaîne.
