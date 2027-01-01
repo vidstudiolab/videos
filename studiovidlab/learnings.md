@@ -507,7 +507,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Vidéos faites avec cette routine
 ### My Lunch Keeps Running Away (1er janvier 2027)
-- Lien : publication en cours. Fichier : `my-lunch-keeps-running-away.mp4` (45 s).
+- Lien : https://www.youtube.com/watch?v=5YE5H3yTrs8, publié le 1er janvier 2027 à 2 h 58 UTC. Fichier : `my-lunch-keeps-running-away.mp4` (45 s).
 - **Nouveauté testée : un mystère. La première phrase ouvre une question (pourquoi son déjeuner s'enfuit-il, et vers qui ?), la réponse arrive aux deux tiers.** Jamais fait sur la chaîne.
 - Idée : son sandwich s'enfuit tous les jours, et il découvre qu'il court vers un garçon qui fait semblant de manger.
 - Élément absurde : le sandwich à pattes. Règle jamais expliquée, on la voit dès l'image 1.
