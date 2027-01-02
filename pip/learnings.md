@@ -1,6 +1,18 @@
 # Pip: what we learned
 Newest first. For each Short: views, retention, comments, probable reason, decision for the next one.
 
+2027-01-02, noon (reading of 10:07 UTC; seven Shorts, two new retention curves):
+- Ep 7 small planet: only 397 views, 3 likes at 13 h. Same 22:00 slot: ep 3 had 1139 and ep 5 had 1025 at 11 h 30. So ep 7 is clearly the weakest start since ep 2, with a big number in the title and a loss at second 0: that recipe is not enough alone.
+- Ep 6 giant: 996 views, 8 likes at 21 h (ep 4, same slot: 1072 at 19 h 30). Ep 5: 1247 at 37 h. Ep 4: 1374 at 45 h. Ep 3: 1451 at 61 h. Ep 2: 951 at 69 h. Ep 1: 504. So "stops at about 1000" was too early: ep 4 and ep 5 took 200 to 300 more views on their second day. 0 comments on the seven.
+- RETENTION of ep 3 (provisional, about 490 views, the most solid so far): 1.47 at the start, 1.20 at 3 s, flat until 4 s, then the big fall: 1.17 at 4.4 s to 0.90 at 7.3 s. What is said there: "The fog ate it. He threw ten more." After that nearly flat, 0.72 at the middle, 0.67 at 24 s. Second fall at the very end: 0.63 at 26 s, 0.46 on the last image; the last word ends at 25.8 s and the video goes on for 2.4 s.
+- RETENTION of ep 2 (provisional, about 130 views): 1.57 at the start, slow fall to 0.96 at 6.5 s, then the flattest of all: 0.85 at the middle, 0.72 at 23 s, 0.70 at the end (only 1.8 s after the last word). Best curve, but not the most views: staying power alone does not decide the number of views.
+- So the fall around 4 to 8 s exists in ep 1 and ep 3, each time when the small action is simply done again. Two cases: not a rule yet. Curves of ep 4 and ep 5: still empty.
+- Channel: 3450 views, 957 minutes (16.6 s a view on average), +3 / -2 subscribers, 36 likes, 0 shares. First audience data: about 3 views out of 4 come from the United Kingdom; half women, half men; mostly 25 to 44 years old, and one in five is 13 to 17.
+- Probable reason for ep 7 (guess): the first image is a train leaving, seen from outside; ep 3, 4, 5 and 6 open with something strange hitting Pip or his home. Running is also a less odd action than chairs, planes or patches.
+- Decisions, used in ep 9: 1) at 5 s, where people left ep 3, no second try of the same thing but two new jokes in two new places (a bird in the soup, a bird in the mayor's hair); 2) the video stops 1.6 s after the last word. Also an odd event that hits Pip at second 0 again, comedy, and a clue in plain sight (all the escaped birds are perched on something).
+- To check next: ep 8 (14:00) against ep 4 and ep 6 at the same age; does ep 7 catch up on its second day; curves of ep 4 and ep 5.
+- Originality check for ep 9: two web searches, no Short or film found with painted birds that escape and a tree painted so that they can land. Two other ideas dropped: a bottle the sea keeps throwing back, with a letter that was not his (strong ending, but too close to ep 3; keep for later), a lift button pressed 400 times and 400 lifts that arrive together (funny, little emotion).
+
 2027-01-01, evening (reading of 14:04 UTC; six Shorts, no new retention curve):
 - Ep 6 giant (14:00): 289 views, 5 likes only 1 h 06 after release, so about 4.4 views a minute. Ep 4 cloud, same slot: 429 views at 1 h 42, about 4.2 a minute. Same start, and both far faster than ep 2 (104 in the reading of its first evening). Too early to say where ep 6 will stop.
 - Ep 5: 1028 views at 17 h (1025 at 11 h 30). Ep 4: 1074 at 25 h (1072 at 19 h 30). Ep 3: 1442 at 41 h (1412). Ep 1: 502 at 62 h 30 (same). So the good ones climb to 1000 - 1400 in the first hours, then stop almost completely.
