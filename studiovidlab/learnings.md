@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 2 janvier 2027 à 8 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1692 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 2 janvier 2027 à 11 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1696 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -852,6 +852,51 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Rétention : encore vide pour « This Hoodie », « I Always Run » et « My Teacher ».
 - Commentaires : aucun nouveau.
 
+### Relevé du 2 janvier 2027 à 11 h 40 UTC (données de 9 h 15 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 113 h | 1523 | 1,4 |
+| The moon quit last night... and my dad took the job. | 107 h | 1489 | 0,6 |
+| My grandpa is at 1%... and I wake up at 100 every single day. | 106 h | 1237 | 1,1 |
+| My brother didn't pay his gravity bill... so now he lives on the ceiling. | 105 h | 1400 | 1,1 |
+| I steal people's letters... to make it rain on them. | 96 h | 1291 | 0,4 |
+| These Three Dots Could Cost Me My Best Friend | 87 h | 1230 | 1,4 |
+| I hid one tiny crack on my first day... | 84 h | 1490 | 1,0 |
+| My Head Grows Every Time I Show Off | 81 h | 1212 | 0,9 |
+| My Bed Won't Let Go Of Me | 78 h | 1336 | 0,6 |
+| She Wasn't Waving At Me | 75 h | 1448 | 0,9 |
+| My Mom Left Me In The Checkout Line | 72 h | 1614 | 1,4 |
+| Would You Tell Him Before The Wedding? | 69 h | 1273 | 0,8 |
+| My Dad Thinks I'm Asleep | 66 h | 1246 | 1,0 |
+| Don't Blink | 63 h | 1274 | 0,5 |
+| I Hate My Grandma's Meatloaf | 60 h | 1403 | 1,1 |
+| My Teacher Is Picking Someone | 57 h | 1212 | 0,3 |
+| My Dad Told The Whole Pool I'd Jump | 54 h | 1081 | 0,6 |
+| Stop Copying Me! | 51 h | 1222 | 1,1 |
+| My Mom Said Two Minutes | 48 h | 1020 | 1,2 |
+| My Sister Always Gets The Front Seat | 45 h | 1053 | 0,9 |
+| Don't Yawn! | 42 h | 1258 | 1,3 |
+| I Promised I'd Walk Him Every Day | 39 h | 1182 | 1,0 |
+| Somebody Farted In The Elevator | 36 h | 1181 | 0,4 |
+| I Always Run After Turning Off The Light | 33 h | 1246 | 1,4 |
+| My Lunch Keeps Running Away | 30 h | 1070 | 1,1 |
+| Babysitting Is Easy | 27 h | 1070 | 0,9 |
+| Dad, Don't Let Go! | 24 h | 1145 | 0,9 |
+| This Hoodie Isn't Mine | 21 h | 1696 | 0,7 |
+| It's Just Water, I Swear | 18 h | 976 | 0,7 |
+| How To Leave A Family Party | 15 h | 534 | 0,9 |
+| I Can't Get Up, My Cat Is Asleep | 12 h | 980 | 0,4 |
+| I Forgot My Best Friend's Name | 9 h | 1026 | 1,3 |
+| Every Hiding Spot Is Taken | 6 h | 1000 | 0,5 |
+| I Held The Door For One Person | 3 h | 784 | 0,9 |
+| I Refuse To Make Two Trips | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle. « This Hoodie » reste première (1696 à 21 h), devant « My Mom Left Me » (1614).
+- « I Held The Door » : 784 vues à 3 h, même départ que « Every Hiding Spot » (784), qui est à 1000 à 6 h. « I Forgot My Best Friend's Name » est passée de 507 à 1026 vues entre 6 h et 9 h. « Family Party » reste la plus lente (534 à 15 h).
+- Vers 24 h, « Dad, Don't Let Go! » fait 1145 et « Babysitting » 1070 : en dessous des vidéos du 30 décembre (1183 à 1614 à âge proche).
+- Courbe de « My Mom Left Me » (34 s) : 162 % au début, 129 % à 10 %, 105 % à 25 %, 91 % à la moitié, 83 % à 80 %, puis chute à 58 % entre 80 et 87 %, quand vient la phrase de fin ; 54 % à la fin. Notes : 0,69 au début, 0,58 à 25 %, 0,81 à la fin. Les gens partent quand l'histoire a l'air finie : garder le dernier danger APRÈS « Send this to ». Encore vide pour « This Hoodie ».
+- Commentaires : aucun nouveau.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -909,6 +954,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 2 janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 2 janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 2 janvier 2027, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 2 janvier 2027, 11 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -926,9 +972,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 2 janvier 2027, recherche web (9e passage) : rien sur les personnages cubiques ni sur le cache-cache. Un guide rappelle que des vidéos qui se ressemblent toutes paraissent faites à la chaîne. Aucun chiffre vérifiable.
 - 2 janvier 2027, recherche web (10e passage) : surtout des pages commerciales. Une structure revient : quelqu'un fait une chose qui paraît bête, on rit de lui, la fin prouve qu'il avait raison (suivi : sa politesse lui coûte le gâteau, puis le lui rend). Aucun chiffre vérifiable.
 - 2 janvier 2027, recherche web (11e passage) : encore surtout des pages commerciales, rien sur le mème « one trip » ni sur les personnages cubiques. Une structure revient : pic de tension juste avant la chute, puis coupe nette. Aucun chiffre vérifiable.
+- 2 janvier 2027, recherche web (12e passage) : encore surtout des pages commerciales, rien sur les personnages cubiques. Conseil qui revient : une chute qui oblige à relire le début, et une coupe nette juste après (suivi : la dernière question renvoie à la première phrase). Aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Called My Teacher Mom (2 janvier 2027)
+- Lien : https://www.youtube.com/watch?v=7rA-12LDJAU, publié le 2 janvier 2027 à 12 h 04 UTC. Fichier : `i-called-my-teacher-mom.mp4` (45 s).
+- **Nouveauté testée : une accroche par le son. Le mot de la honte résonne dans un micro, puis le micro siffle.** Toutes les ouvertures passées misaient sur l'image seule. L'écho du micro revient au moment clé (« Mom? »).
+- Idée : il appelle sa prof « maman » dans un micro, et elle le prend au mot.
+- Élément absurde : la prof se met vraiment à faire la maman (manteau, salive, brocoli). Jamais expliqué, on le voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle accompagne le vol de la prof depuis la coulisse, penchée, et pivote jusque devant eux. (« Two Trips » : elle tombait avec la pastèque.)
+- Action de la 1re seconde : la prof arrive en volant, le soulève et le fait tourner, les feuilles s'envolent, le micro tombe.
+- Modèle : gêne qui grossit (trois gestes de maman), cri de trop, solitude le soir du spectacle, puis le même mot dit exprès. Lieu : théâtre de l'école, répétition puis grand soir. Relation : un élève et sa prof.
+- Enjeu entre 4 et 7 s, sans le son : le costume de mouton étiqueté « TOBY? ». Encore un rire et il perd le rôle du chevalier.
+- Choix qui coûte : redire « Mom? » dans le micro, devant toute la salle.
+- Retournement : la prof est dans le siège vide de sa mère, avec son manteau. Indice visible : elle est partie avec le manteau plié.
+- Cliffhanger : la vraie maman arrive. « Mom? », « Yes, honey? » répondent les deux ensemble, bras ouverts. Il saute de la scène. Coupé en l'air. Question : vers laquelle va-t-il ? « I called my teacher Mom! » s'enchaîne quand la vidéo boucle.
+- Phrase à partager : « Send this to a teacher who was there for you. », dite avant l'arrivée de la vraie maman.
+- La prof et la maman parlent avec la même voix, montée de 3 à 4 demi-tons. La double réponse est fabriquée dans `audio.py`.
+- Idées écartées : son ventre gargouille pendant un examen silencieux et devient un rugissement (trop proche de « Somebody Farted », bonne réserve) ; un fou rire retenu à la bibliothèque (trop proche de « Don't Yawn », réserve).
+- À éviter dans les trois prochaines : école, prof, maman, théâtre, costume, micro, saut vers deux choix.
+- À comparer après le 3 janvier 2027 à 13 h UTC, avec les Shorts de 45 à 55 s. Regarder surtout les toutes premières secondes de la courbe.
+
 ### I Refuse To Make Two Trips (2 janvier 2027)
 - Lien : https://www.youtube.com/watch?v=jLVKL9V15g0, publié le 2 janvier 2027 à 9 h 22 UTC. Fichier : `i-refuse-to-make-two-trips.mp4` (45 s).
 - **Nouveauté testée : partir d'un mème que tout le monde connaît déjà (porter toutes les courses en un seul voyage).** Les vidéos passées partaient d'un souvenir ou d'une gêne, jamais d'une blague déjà populaire.
