@@ -53,7 +53,7 @@ def clink(f=2100,g=.4):return sum(a*np.sin(2*np.pi*f*h*tt(.5))*np.exp(-tt(.5)*(9
 def splash():y=band(nz(.6),400,5000);t=tt(.6);return y/np.abs(y).max()*np.exp(-t*6)*np.minimum(1,t*60)
 
 from math import pi
-for x in [st[x] for x in st if x in(3,4,5,5.8,6,7,8,9)]:put(fx,x-.12,whoosh(),.16)
+for x in [st[x] for x in st if x in(3,5,7)]:put(fx,x-.12,whoosh(),.16)
 def steps(a,b,p=.21,g=1):
     x=a
     while x<b:step(x);put(fx,x,boom(.09,170),.3*g);x+=p
@@ -243,45 +243,40 @@ def hall(a,b,g=.03):
 def scrib(a,b,g=.3):# feutre qui crisse
     t=tt(b-a);f=1500+380*np.sin(2*pi*3.1*t);y=band(nz(b-a),1400,6500);put(fx,a,(y/np.abs(y).max()*.7+.3*np.sin(2*pi*np.cumsum(f)/sr))*np.minimum(1,t/.03)*np.minimum(1,(b-a-t)/.05),g)
 def giggle_b(a,b):babyl(a,b,.16)
-# cache-cache au camp
-Z=W(9,'three')+3
-def leafy(x,g=.6):rustle(x,x+.45,g);put(fx,x,whoosh(.3),g);put(fx,x,boom(.25,110),1.4*g)
-def wood(x,g=1):put(fx,x,pop(240,.1,.7),g);put(fx,x,boom(.14,170),1.8*g);put(fx,x,click(),.5*g)
-birds(3,Z-6,.02)
-# 1 : plongeon, mur d'enfants, renvoyé
-put(fx,0,whoosh(.2),1.2);scream(0,.3,.12);E1=.16;thud(E1,1.0);boing(E1,.6,170,.8);crowd(E1,.5,.35);put(fx,E1+.06,whoosh(.5),1.2);lift(E1+.05,.55,.2,460);put(fx,.84,boom(.6,70),2.5);put(fx,.84,splat(),.7);leafy(.84,.45);tumble(.7,4);crowd(1.0,.5,.15)
-# 2, 3
-pat(S[2]+.05,.5);popb(W(2,'baby')-.02,.7,520);squeak(W(2,'bench')+.25,2,.16);laugh(S[3]+.05,S[4]-.1,.15,4);slidedown(S[3]+.9,.5,.2);squeak(S[3]+.3,1,.12)
-# tic-tac du compte à rebours : un coup par seconde, plus fort à la fin
-for k in range(28,0,-1):
-    x=Z-k+.005
-    if x>=S[4]-.01:
-        g=.38 if k>10 else .6 if k>5 else 1.0;put(fx,x,pop(1050 if k%2 else 820,.06,.75),g);put(fx,x,click(),g*.7)
-        if k<=5:put(fx,x,boom(.18,88),2.0);put(fx,x,bell(740,.35,9),.12)
-# 4 : canoë
-steps(S[4],S[4]+.7,.15,.7);C=W(4,'canoe')+.2;wood(C,.8);put(fx,C,creak(.35,170,300),.35);C=W(4.5,'canoe')-.1;grow(C,.22,.6,190,620);crowd(C+.05,.4,.18);gal(C+.3,S[5]-.05,.13,.5,150);run(C+.3,S[5]-.05,.065,.55)
-# 5 : buisson, Greg
-steps(S[5],S[5]+.45,.13,.7);J=W(5,'bush')-.05;put(fx,J-.45,whoosh(.45),1.0);leafy(J,1.0);boing(J+.05,.3,200,.5);R5=S[5.5]+.12;leafy(R5,.5);put(fx,R5,creak(.5,110,210),.4);put(fx,R5+.5,boom(.35,80),1.8);popb(W(5.7,'greg'),.5,260);cloth(S[5.7]+.55,.3,.5);squeak(S[5.7]+.7,2,.1)
-# 5.8 : glacière
-steps(S[5.8],S[5.8]+.5,.14,.7);O=W(5.8,'open')+.35;put(fx,O,creak(.2,300,520),.35);put(fx,O+.05,whoosh(.3),.8);wind(O+.05,S[6]-.1,.13);bells(O+.15,(12,19,24),.14);crk(S[5.9]+.05,S[6]-.15,.16,26,2500,9000);tremble(S[5.9]+.05,S[6]-.1,.07)
-# 6 : tonneau
-steps(S[6],S[6]+.6,.14,.7);ding(W(6,'empty'),3,.4);put(fx,S[6]+1.15,whoosh(.4),1.0);H=S[6.5];wood(H+.02,1.2);put(fx,H+.03,boom(.35,90),1.8);bells(W(6.5,'perfect'),(0,4,7,12),.2);wood(H+.36,.7)
-# 7 : la petite
-run(S[7],S[7]+1.9,.13,.45,640);whine(W(7,'girl'),.7,.06,880);put(fx,S[7]+.5,creak(.25,230,170),.2)
-# 8 : il lui laisse sa place
-wood(S[8]+.3,.6);wood(W(8,'barrel')+.35,1.1);put(fx,W(8,'barrel')-.1,creak(.35,160,220),.2);bells(W(8,'barrel')+.4,(0,7),.14);gulp(W(8,'barrel')+.95,.6)
-# 9 : panique
-run(S[9],Z-1,.1,.7);tick3(S[9]+.1,.15);crowd(S[9]+.3,.5,.1);heartb(W(9,'three')+.2,Z,.42);rise(Z-.95,.9,.35,150,520)
-# zéro
-put(fx,Z,bell(784,1.3,3),.4);put(fx,Z,bell(1175,1.1,4),.25);put(fx,Z,boom(.6,65),2.4);put(fx,Z+.02,whoosh(.3),.9);thud(Z+.3,.7)
-for q in(.9,1.7,2.4):put(fx,Z+q,whoosh(.22),.35)
-# 11 : dans son dos
-BH=W(11,'behind');put(fx,S[11]+.15,whoosh(1.0),.5);popb(BH,.9,340);bells(BH+.08,(0,4,7),.16);heartb(BH+.5,S[12],.5)
-# 12 : ils marchent, elle se retourne
-V2=W(12,'sister')+.35;steps(S[12],V2,.42,.8);tip(S[12]+.1,V2,.42,.5);put(fx,V2,whoosh(.35),1.1);run(V2,V2+.75,.06,.8);gasp(V2+.05,.25);steps(V2+.8,S[13],.42,.8);tip(V2+.9,S[13],.42,.5)
-# 13 : le miroir
-bonk(S[13]+.18,.8);put(fx,S[13]+.15,pop(900,.3,.35),.5);gasp(S[13]+.2,.35);M=W(13,'mirror')+.42;put(fx,M,bell(1568,1.0,4),.2);squeak(M+.15,2,.07);heartb(M+.1,D-.05,.36);rise(M+.3,D-M-.32,.35,130,760);put(fx,D-.42,pop(480,.12,2.2),.9)
-def hall(a,b,g=.03):# brouhaha de cantine
+# la porte : un seul plan, rue d'une vieille ville
+def stamp(a,b,g=1,p=.045):# ruée : beaucoup de pieds
+    x=a
+    while x<b:put(fx,x,boom(.11,r.uniform(85,170)),g*r.uniform(.5,1.1));put(fx,x,band(nz(.05),200,1800)*np.exp(-tt(.05)*70)*3,.16*g);x+=r.uniform(.6,1.3)*p
+def shopbell(x,g=.3):
+    for i,f in enumerate((2093,2637,2093)):put(fx,x+i*.07,bell(f,.6,8),g*(1-.2*i))
+def neigh(x,d=.8,g=.35):t=tt(d);u=t/d;f=(900-430*u)*(1+.13*np.sin(2*pi*13*t));ph=2*pi*np.cumsum(f)/sr;y=sum(np.sin(ph*h)/h for h in(1,2,3,4));put(fx,x,band(np.tanh(1.6*y),400,4200)*np.sin(pi*u)**.5,g)
+def thx(x,f=300,g=.16):# « merci » marmonné
+    for i,(k,d) in enumerate(((1.15,.13),(.9,.16))):t=tt(d);y=np.tanh(2*np.sin(2*pi*np.cumsum(f*k*(1+.1*np.sin(pi*t/d)))/sr));put(fx,x+i*.13,band(y,300,1500)*np.sin(pi*t/d),g)
+PL=.26;birds(2,9,.03)
+put(fx,0,creak(.24,300,620),.4);shopbell(.05,.35);put(fx,.08,whoosh(.3),.9);put(fx,PL,boom(.7,62),2.8);put(fx,PL,splat(),.7);put(fx,PL,whoosh(.4),1.3);stamp(PL-.1,1.75,1.1,.03);flap(PL+.1,13,.35,.085);crowd(PL,.7,.2);put(fx,PL+.05,rumble(1.3),.9);tumble(.5,4);thud(1.6,.8)
+steps(1.8,W(8,'finally')-1.2,.34,.3);steps(1.97,W(8,'finally')-1.2,.36,.25);hall(1.7,W(8,'finally')-.6,.05)
+CQ=W(3,'cake');bells(CQ,(0,4,7,12),.18);gulp(W(4,'rude')+.35,.5);put(fx,W(4,'just'),creak(.3,200,320),.25)
+T5=W(5,'says')
+for dt,f in((-.35,300),(0,420),(.6,230)):thx(T5+dt,f);ding(T5+dt,0,.22)
+whine(W(5.5,'door')+.1,.5,.06,760)
+run(W(6,'soccer')-.1,S[6.3],.085,.45,420);put(fx,W(6,'soccer'),bell(2349,.25,9),.2)
+for i,q in enumerate((0,4,7,12)):put(fx,W(6.3,'wedding')-.1+i*.09,bell(1046*2**(q/12),1.0,4),.16)
+H=W(6.6,'horse');gal(H-.35,H+2.1,.3,.9,120);neigh(H+.3,.75,.3);thx(H+.55,260)
+FT=W(7,'foot')-.15;put(fx,FT-.2,whoosh(.3),.7);put(fx,FT+.1,creak(.5,140,260),.35);put(fx,S[7.5]-.35,stretch(.6,180,420),.22);tremble(S[7.5],S[7.5]+1.1,.1)
+SL=S[7.5]+1.15;slidedown(SL-.05,.22,.5);thud(SL+.16,1.0);put(fx,SL+.2,creak(.35,420,260),.35);run(SL+.45,SL+.75,.08,.5)
+NB=S[8]+1.0;wind(SL+.8,S[9]+.3,.08);cloth(NB,.3,.5);bells(NB+.05,(0,4,7),.16)
+put(fx,S[9]+.1,pop(900,.3,.35),.5);gasp(S[9]+.05,.25);put(fx,S[9]+.35,whoosh(.8),.5)
+CR=W(9,'crutches')
+for i in range(6):knock(S[9]+1.0+i*.5,.35)
+HU=W(10,'hurry');ding(HU-.95,4,.35)
+x=HU
+while x<W(12,'cake')-.1:knock(x,.5);x+=.24
+pant(HU,W(11,'door'),.1,.19);put(fx,HU+.4,whoosh(.8),.4)
+heartb(S[11]-.6,S[12],.5);TK=W(12,'takes');put(fx,TK-.35,whoosh(.35),.7);put(fx,TK+.1,clink(1700,.35));slidedown(TK+.35,.5,.5);put(fx,TK+.9,bell(196,1.4,2.5),.3);put(fx,TK+.9,boom(.5,60),2);whine(TK+1.1,.7,.07,620)
+LD_=S[13];shopbell(LD_+.05,.4);steps(LD_+.1,LD_+1.5,.24,.5);bells(W(13,'cake'),(0,4,7,12,16),.24);GV=W(13.5,'busy')+.55;ding(GV,7,.45);cheer(GV+.1,GV+.9,.1)
+RN=S[14]-.35;run(RN,RN+2.5,.13,.9);put(fx,RN,whoosh(.4),.9);OP=S[14]+2.25;put(fx,OP,creak(.3,260,520),.45);shopbell(OP+.1,.3)
+X=S[15]-.1;put(fx,X,boom(.7,60),2.8);crowd(X,.8,.4);crowd(X+.35,.8,.3);put(fx,X+.5,whoosh(.9),.7);stamp(X,D-.04,.8,.03);gal(X+.6,D-.05,.2,.5,110);neigh(X+1.3,.7,.22);put(fx,X+1.2,rumble(D-X-1.25),1.0);gasp(X+1.25,.3);heartb(X+1.6,D-.1,.36);put(fx,D-.75,creak(.7,420,180),.5);rise(X+1.9,D-X-1.95,.35,130,760)
+def hall(a,b,g=.03):# brouhaha
     t=tt(b-a);y=band(nz(b-a),220,1300);put(fx,a,y/np.abs(y).max()*(.7+.3*np.sin(2*pi*.9*t))*np.minimum(1,t*3)*np.minimum(1,(b-a-t)*3),g)
 # music
 mf=lambda n:440*2**((n-69)/12)
@@ -319,13 +314,9 @@ def march(x,bpm=112,g=.12):
         for h in(0,-12,4 if n==72 else 3):
             t=tt(d*q);f=mf(n+h);put(mu,x+b*q,sum(np.sin(2*pi*f*k*t)/k for k in(1,2,3,4))*np.minimum(1,t*40)*np.minimum(1,(d*q-t)*20),g*(.9 if h==0 else .4))
 P3=[0,1,2,3,4,3,2,1]
-groove(0,S[2],168,[C,G],P3,.18);groove(S[2],S[3]-.03,126,[F,G],P2,.16);groove(S[3],S[4]-.1,104,[Dm],P2,.13,0)
-# 120 à la minute : calé sur les secondes du compte à rebours
-q0=Z-28
-groove(q0+.25 if q0+.25>S[4]-.3 else q0+.5,S[6],120,[Am,Dm,Am,E],P1,.14)
-groove(S[6],S[7]-.1,120,[C,G],P3,.16);chords(S[7],S[9]-.05,[Am,F,C,G],1.15,.16)
-groove(S[9],Z-1,160,[E],P3,.16);chords(Z+.5,S[11],[Am],1.3,.1,0)
-groove(BH,M-.1,132,[C,F,G,C],P2,.17);groove(M+.1,D-.03,150,[E],P3,.14)
+groove(0,S[3]-.05,168,[C,G],P3,.17);groove(S[3],S[5]-.05,126,[F,G,Am,G],P2,.15);groove(S[5],S[7]-.1,138,[C,F,G,C],P1,.15)
+groove(S[7],SL-.02,150,[E],P3,.14,0);chords(S[8]+.6,S[9]-.05,[C],1.3,.15);groove(S[9]+.5,S[11]-.5,120,[Dm,Am],P2,.13)
+chords(S[11]-.3,S[13]-.1,[Am,F,Dm,E],1.25,.17);groove(S[13],RN-.05,126,[C,F,G,C],P2,.16);groove(RN,X-.05,160,[F,G,C,C],P3,.16);groove(X+.1,D-.03,172,[E,Am],P3,.16)
 fx=np.tanh(fx*.42/.3)*.3/.42
 def env(x):
     b=960;e=np.array([np.abs(x[i:i+b]).max() for i in range(0,len(x),b)]);e=np.convolve(e,np.ones(9)/9,'same');return np.interp(np.arange(len(x)),np.arange(len(e))*b,e)

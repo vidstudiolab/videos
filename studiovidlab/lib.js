@@ -88,7 +88,9 @@ export function makeEyes(c,o={}){const sm=(col,x={})=>new T.MeshStandardMaterial
 
 /* ---------- characters ---------- */
 const mc=new Map(),mat=c=>{let m=mc.get(c);if(!m){m=new T.MeshStandardMaterial({color:c,roughness:.62});mc.set(c,m)}return m};
-const gc=new Map(),rb=(w,h,d,r=.07)=>{const k=[w,h,d,r].join();let g=gc.get(k);if(!g){g=new RoundedBoxGeometry(w,h,d,3,Math.min(r,w/2.01,h/2.01,d/2.01));gc.set(k,g)}return g};
+/* SG.n : finesse des arrondis (3 ; 1 pour les figurants de makeCrowd) */
+export const SG={n:3};
+const gc=new Map(),rb=(w,h,d,r=.07)=>{const k=[w,h,d,r,SG.n].join();let g=gc.get(k);if(!g){g=new RoundedBoxGeometry(w,h,d,SG.n,Math.min(r,w/2.01,h/2.01,d/2.01));gc.set(k,g)}return g};
 export const mk=(p,w,h,d,c,x=0,y=0,z=0,r)=>{const m=new T.Mesh(rb(w,h,d,r),mat(c));m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;p.add(m);return m};
 export const G=(p,x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);p.add(g);return g};
 const HAIR={
@@ -141,3 +143,18 @@ export function makeChar(o){
   c.face_cam=p.d;return c};return c}
 const blobM=new T.MeshBasicMaterial({transparent:true,depthWrite:false,opacity:.55,map:tex(128,128,x=>{const g=x.createRadialGradient(64,64,8,64,64,62);g.addColorStop(0,'rgba(15,10,30,.9)');g.addColorStop(1,'rgba(15,10,30,0)');x.fillStyle=g;x.fillRect(0,0,128,128)})});
 export function billboard(o,cam){const v=new T.Vector3();o.getWorldPosition(v);const pr=o.parent?o.parent.getWorldQuaternion(new T.Quaternion()).invert():new T.Quaternion();const a=Math.atan2(cam.position.x-v.x,cam.position.z-v.z);o.quaternion.copy(pr).multiply(new T.Quaternion().setFromAxisAngle(new T.Vector3(0,1,0),a))}
+
+/* ---------- foule : figurants légers (InstancedMesh), un modèle par personnage ---------- */
+// const f=crowdOf(perso fabriqué avec SG.n=1, nombre max) ; f.begin() ; f.add({x,y,z,ry,s,walk,wa,L,R,lean,hop,rx}) ; f.end()
+export function crowdOf(c,max=16,face={e:'open',m:'smile'}){c.pose({f:face});c.root.updateMatrixWorld(true);const g=new T.Group(),parts=[c.legs[0],c.legs[1],c.arms[0].a,c.arms[1].a],src=parts.map(()=>[]),rest=[];let fmap=null,fp=null;
+ const hidden=o=>{for(let p=o;p&&p!==c.root;p=p.parent)if(!p.visible)return true;return false};
+ c.root.traverse(o=>{if(!o.isMesh||hidden(o))return;if(o.material.map){if(o.material.transparent&&o.material.polygonOffset){fmap=o.material;fp=o}return}if(o.geometry.type==='PlaneGeometry')return;let i=-1;for(let p=o;p;p=p.parent){const k=parts.indexOf(p);if(k>=0){i=k;break}}const piv=i>=0?parts[i]:c.body;let q=o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone();q.deleteAttribute('uv');q.applyMatrix4(o.matrixWorld);q.applyMatrix4(piv.matrixWorld.clone().invert());const n=q.attributes.position.count,a=new Float32Array(n*3),k=o.material.color;for(let j=0;j<n;j++){a[j*3]=k.r;a[j*3+1]=k.g;a[j*3+2]=k.b}q.setAttribute('color',new T.BufferAttribute(a,3));(i>=0?src[i]:rest).push(q)});
+ const im=(ge,m,sh=true)=>{const x=new T.InstancedMesh(ge,m,max);x.frustumCulled=false;x.castShadow=x.receiveShadow=sh;g.add(x);return x};
+ const P=parts.map((p,i)=>{const m=p.matrixWorld,v=new T.Vector3().setFromMatrixPosition(m);return{v,im:im(mergeGeometries(src[i]),MAT.m)}}),body=im(mergeGeometries(rest),MAT.m),bv=new T.Vector3().setFromMatrixPosition(c.body.matrixWorld);
+ const fg=fp.geometry.clone().applyMatrix4(fp.matrixWorld).applyMatrix4(c.body.matrixWorld.clone().invert()),fi=im(fg,new T.MeshStandardMaterial({map:fmap.map,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}),false);c.root.visible=false;
+ let n=0;const M=new T.Matrix4(),A=new T.Matrix4(),E=new T.Euler(0,0,0,'ZXY'),Q=new T.Quaternion(),one=new T.Vector3(1,1,1),t=new T.Vector3(),s3=new T.Vector3(),E2=new T.Euler(0,0,0,'YXZ');
+ g.begin=()=>{n=0;g.visible=true};g.add1=p=>{if(n>=max)return;const s=p.s||1,w=p.walk,sw=w!=null?Math.sin(w)*.62*(p.wa??1):0,bob=(w!=null?Math.abs(Math.cos(w))*.05:0)+(p.hop||0);
+  M.compose(t.set(p.x,(p.y||0)+bob*s,p.z),Q.setFromEuler(E2.set((p.lean||0)+(p.rx||0),p.ry||0,p.rz||0)),s3.setScalar(s));
+  body.setMatrixAt(n,A.makeTranslation(bv.x,bv.y,bv.z).premultiply(M));fi.setMatrixAt(n,A);
+  const Lr=p.L||[-sw*.9,.06],Rr=p.R||[sw*.9,.06];P.forEach((q,i)=>{const r=i===0?[sw,0]:i===1?[-sw,0]:i===2?[Rr[0],-Rr[1]]:[Lr[0],Lr[1]];A.compose(q.v,Q.setFromEuler(E.set(r[0],0,r[1])),one).premultiply(M);q.im.setMatrixAt(n,A)});n++};
+ g.end=()=>{for(const m of[body,fi,...P.map(q=>q.im)]){m.count=n;m.instanceMatrix.needsUpdate=true}};return g}
