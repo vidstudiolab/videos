@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 1er janvier 2027 à 23 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1638 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 2 janvier 2027 à 2 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1691 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -723,6 +723,50 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Elle perd aussi beaucoup entre 13 et 27 % (5 à 9 s), alors que « My mom left me » n'avait pas ce creux.
 - Commentaires : aucun nouveau, aucune idée de sujet.
 
+### Relevé du 2 janvier 2027 à 2 h 40 UTC (données de 23 h 59 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 104 h | 1521 | 1,4 |
+| The moon quit | 98 h | 1488 | 0,6 |
+| My grandpa is at 1% | 96 h | 1236 | 1,1 |
+| My brother didn't pay his gravity bill | 96 h | 1399 | 1,1 |
+| I steal people's letters | 87 h | 1291 | 0,4 |
+| Three dots | 78 h | 1229 | 1,4 |
+| I hid one tiny crack | 75 h | 1490 | 1,0 |
+| My head grows | 72 h | 1212 | 0,9 |
+| My bed won't let go of me (court) | 69 h | 1336 | 0,6 |
+| She wasn't waving at me (court) | 66 h | 1448 | 0,9 |
+| My mom left me (court) | 63 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 60 h | 1270 | 0,8 |
+| My dad thinks I'm asleep | 57 h | 1245 | 1,0 |
+| Don't blink (interaction) | 54 h | 1274 | 0,5 |
+| I hate my grandma's meatloaf (interaction) | 51 h | 1403 | 1,1 |
+| My teacher is picking someone (interaction) | 48 h | 1212 | 0,3 |
+| My dad told the whole pool | 45 h | 1078 | 0,6 |
+| Stop copying me | 42 h | 1221 | 1,1 |
+| My mom said two minutes | 39 h | 1018 | 1,2 |
+| My sister always gets the front seat | 36 h | 1052 | 0,9 |
+| Don't yawn | 33 h | 1256 | 1,3 |
+| I promised I'd walk him | 30 h | 1167 | 1,0 |
+| Somebody farted in the elevator | 27 h | 1177 | 0,3 |
+| I always run after turning off the light | 24 h | 1242 | 1,4 |
+| My lunch keeps running away | 21 h | 1070 | 1,1 |
+| Babysitting is easy | 18 h | 1067 | 0,9 |
+| Dad, don't let go | 15 h | 1137 | 0,9 |
+| This hoodie isn't mine | 12 h | 1691 | 0,7 |
+| It's just water | 9 h | 970 | 0,7 |
+| How to leave a family party | 6 h | 463 | 0,9 |
+| I can't get up, my cat | 3 h | 714 | 1,0 |
+| I forgot my best friend's name | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle.
+- « This Hoodie » avance encore (1691 à 12 h). « My cat » : 714 à 3 h, départ dans la moyenne. « Family Party » : 463 à 6 h, le plus lent des derniers départs. Moins de 24 h pour les trois : ne rien conclure.
+- « I Always Run » a 24 h : 1242 vues et 1,4 like pour 100, dans le haut des vidéos récentes pour les likes.
+- **Deux nouvelles courbes de rétention, provisoires.** « Would You Tell Him » (48 s) : 155 % au début, 136 % à 10 %, 102 % à 25 %, 86 % à la moitié, 79 % à 80 %, 56 % à la fin (notes : 0,65 / 0,55 à 25 % / 0,64 à la moitié / 0,71 à la fin). « Meatloaf » (46 s) : 130 % au début, 116 % à 10 %, 87 % à 25 %, 70 % à la moitié, 57 % à 80 %, 30 % à la fin (notes : 0,63 / 0,47 / 0,50 / 0,66).
+- **Même chute brutale près de la fin sur ces deux longues, entre 87 et 92 % de la vidéo (40 à 44 s).** Cela fait quatre vidéos sur les quatre où on l'a cherchée. Elle dépend donc de la place dans la vidéo (les dernières secondes), pas d'une durée fixe. Cause non vérifiée. Essai dans « Every Hiding Spot » : la phrase à partager est dite à 39 s, suivie d'un danger nouveau (le miroir).
+- « Would You Tell Him » est la longue qui retient le mieux à mi-parcours parmi celles connues.
+- Commentaires : aucun nouveau, aucune idée de sujet.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -777,6 +821,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 17 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 2 janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -791,9 +836,27 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (6e passage) : un créateur raconte que passer de « how to » à « stop doing » a amélioré sa rétention à 3 s (une seule personne, non vérifiable). À garder en tête en lisant les chiffres de « How To Leave A Family Party ». Un guide conseille de couper net juste après la chute.
 - 1er janvier 2027, recherche web (7e passage) : surtout des pages commerciales. Deux avis : la meilleure fin change le sens de la règle en une image (suivi pour « I Can't Get Up », le nom sur le fauteuil), et des vidéos presque identiques apprennent au public à passer. Aucun chiffre vérifiable.
 - 1er janvier 2027, recherche web (8e passage) : surtout des pages commerciales, rien de chiffré. Même conseil que la fois d'avant : la meilleure fin change le sens de la règle en une image (suivi : l'étiquette vide sur le héros).
+- 2 janvier 2027, recherche web (9e passage) : rien sur les personnages cubiques ni sur le cache-cache. Un guide rappelle que des vidéos qui se ressemblent toutes paraissent faites à la chaîne. Aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### Every Hiding Spot Is Taken (2 janvier 2027)
+- Lien : https://www.youtube.com/watch?v=AasFT5zw2EE, publié le 2 janvier 2027 à 2 h 56 UTC. Fichier : `every-hiding-spot-is-taken.mp4` (45 s).
+- **Nouveauté testée : un compte à rebours en temps réel à l'écran (28 à 0, une vraie seconde par chiffre), de 6 s à 33,5 s.** « Don't Yawn! » avait une horloge, mais pas en temps réel. Le spectateur sait toujours combien de temps il reste.
+- Idée : le petit frère joue à cache-cache, toutes les cachettes sont prises, alors il se cache dans le dos de celle qui cherche.
+- Élément absurde : les cachettes sont bourrées d'enfants (neuf dans une tente, six sous un canoë qui s'en va, Greg déguisé en buisson, un enfant gelé dans la glacière).
+- Mouvement de caméra de l'ouverture : elle part de côté et tourne d'un quart de tour autour de lui pendant qu'il est renvoyé de la tente, jusque devant lui. (« I Forgot » : elle était projetée avec lui de côté.)
+- Action de la 1re seconde : il plonge dans la tente, percute un mur d'enfants, ils le renvoient dehors avec les oreillers.
+- Modèle : course contre la montre avec cachettes de plus en plus bêtes, puis retournement dans l'espace (le meilleur endroit est derrière elle). Lieu : camp de vacances au bord d'un lac. Relation : petit frère et grande soeur.
+- Enjeu à 2 s : le premier trouvé va sur le BABY BENCH, un banc rose, et c'est toujours lui (bonnet et tétine).
+- Choix qui coûte : il donne son tonneau parfait à une fille encore plus petite, à 6 secondes de la fin.
+- Retournement : elle cherche partout, il est collé dans son dos.
+- Cliffhanger : elle se recoiffe devant un miroir, il apparaît derrière elle, ses yeux commencent à glisser vers lui. Coupé. Question : est-il encore trouvé le premier ? « Every single spot is taken! » s'enchaîne quand la vidéo boucle.
+- Phrase à partager : « Send this to your big sister. Mine still can't find me. », dite avant le dernier danger.
+- Idées écartées : un voisin qui commente la journée du héros comme un match (enjeu trop faible, réserve) ; un like envoyé par erreur sur une vieille photo (réserve). Le cache-cache sort de la réserve : ne plus le reprendre.
+- À éviter dans les trois prochaines : cache-cache, camp, frère et soeur, miroir, chiffres qui descendent à l'écran, banc des bébés.
+- À comparer après le 3 janvier 2027 à 3 h UTC, avec les Shorts de 45 à 55 s.
+
 ### I Forgot My Best Friend's Name (2 janvier 2027)
 - Lien : https://www.youtube.com/watch?v=_O2zNnlf2bs, publié le 1er janvier 2027 à 23 h 59 UTC (2 janvier, heure locale). Fichier : `i-forgot-my-best-friends-name.mp4` (45 s, 66 Mo).
 - **Nouveauté testée : une histoire qui s'étale sur deux ans, avec un compteur de jours à l'écran (DAY 2, DAY 90, DAY 300, DAY 730).** Toutes les vidéos passées se déroulent en un jour ou quelques jours.
