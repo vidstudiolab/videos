@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 2 janvier 2027 à 5 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1692 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 2 janvier 2027 à 8 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1692 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -809,6 +809,49 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - Courbe de rétention de « My Mom Left Me » (34 s), relue : 162 % au début, 129 % à 10 %, 105 % à 25 %, 91 % à la moitié, 83 % à 80 %, puis chute à 57 % entre 81 et 87 % (28 à 30 s), 54 % à la fin. Elle retient mieux à mi-parcours que toutes les longues connues. Encore vide pour « This Hoodie » et « I Always Run ».
 - Commentaires : aucun nouveau, aucune idée de sujet.
 
+### Relevé du 2 janvier 2027 à 8 h 40 UTC (données de 6 h UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 110 h | 1523 | 1,4 |
+| The moon quit last night... and my dad took the job. | 104 h | 1489 | 0,6 |
+| My grandpa is at 1%... and I wake up at 100 every single day. | 102 h | 1237 | 1,1 |
+| My brother didn't pay his gravity bill... so now he lives on the ceiling. | 102 h | 1400 | 1,1 |
+| I steal people's letters... to make it rain on them. | 93 h | 1291 | 0,4 |
+| These Three Dots Could Cost Me My Best Friend | 84 h | 1230 | 1,4 |
+| I hid one tiny crack on my first day... | 81 h | 1490 | 1,0 |
+| My Head Grows Every Time I Show Off | 78 h | 1212 | 0,9 |
+| My Bed Won't Let Go Of Me | 75 h | 1336 | 0,6 |
+| She Wasn't Waving At Me | 72 h | 1448 | 0,9 |
+| My Mom Left Me In The Checkout Line | 69 h | 1614 | 1,4 |
+| Would You Tell Him Before The Wedding? | 66 h | 1271 | 0,8 |
+| My Dad Thinks I'm Asleep | 63 h | 1245 | 1,0 |
+| Don't Blink | 60 h | 1274 | 0,5 |
+| I Hate My Grandma's Meatloaf | 57 h | 1403 | 1,1 |
+| My Teacher Is Picking Someone | 54 h | 1212 | 0,3 |
+| My Dad Told The Whole Pool I'd Jump | 51 h | 1081 | 0,6 |
+| Stop Copying Me! | 48 h | 1222 | 1,1 |
+| My Mom Said Two Minutes | 45 h | 1018 | 1,2 |
+| My Sister Always Gets The Front Seat | 42 h | 1052 | 0,9 |
+| Don't Yawn! | 39 h | 1257 | 1,3 |
+| I Promised I'd Walk Him Every Day | 36 h | 1169 | 1,0 |
+| Somebody Farted In The Elevator | 33 h | 1179 | 0,4 |
+| I Always Run After Turning Off The Light | 30 h | 1243 | 1,4 |
+| My Lunch Keeps Running Away | 27 h | 1070 | 1,1 |
+| Babysitting Is Easy | 24 h | 1070 | 0,9 |
+| Dad, Don't Let Go! | 21 h | 1143 | 0,9 |
+| This Hoodie Isn't Mine | 18 h | 1692 | 0,7 |
+| It's Just Water, I Swear | 15 h | 976 | 0,7 |
+| How To Leave A Family Party | 12 h | 526 | 0,8 |
+| I Can't Get Up, My Cat Is Asleep | 9 h | 979 | 0,4 |
+| I Forgot My Best Friend's Name | 6 h | 507 | 1,8 |
+| Every Hiding Spot Is Taken | 3 h | 784 | 0,6 |
+| I held the door | 0 h | pas encore de données | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle. « This Hoodie » reste première (1692 à 18 h), sans bouger depuis 2 h 12.
+- « Every Hiding Spot » : 784 vues à 3 h, départ dans la moyenne. « I Forgot My Best Friend's Name » : 507 à 6 h, « Family Party » : 526 à 12 h, les deux départs les plus lents. « My cat » : 979 à 9 h. Toutes ont moins de 24 h : ne rien conclure.
+- Rétention : encore vide pour « This Hoodie », « I Always Run » et « My Teacher ».
+- Commentaires : aucun nouveau.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -865,6 +908,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 2 janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 2 janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 2 janvier 2027, 8 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -881,9 +925,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (8e passage) : surtout des pages commerciales, rien de chiffré. Même conseil que la fois d'avant : la meilleure fin change le sens de la règle en une image (suivi : l'étiquette vide sur le héros).
 - 2 janvier 2027, recherche web (9e passage) : rien sur les personnages cubiques ni sur le cache-cache. Un guide rappelle que des vidéos qui se ressemblent toutes paraissent faites à la chaîne. Aucun chiffre vérifiable.
 - 2 janvier 2027, recherche web (10e passage) : surtout des pages commerciales. Une structure revient : quelqu'un fait une chose qui paraît bête, on rit de lui, la fin prouve qu'il avait raison (suivi : sa politesse lui coûte le gâteau, puis le lui rend). Aucun chiffre vérifiable.
+- 2 janvier 2027, recherche web (11e passage) : encore surtout des pages commerciales, rien sur le mème « one trip » ni sur les personnages cubiques. Une structure revient : pic de tension juste avant la chute, puis coupe nette. Aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Refuse To Make Two Trips (2 janvier 2027)
+- Lien : (publication en cours). Fichier : `i-refuse-to-make-two-trips.mp4` (45 s).
+- **Nouveauté testée : partir d'un mème que tout le monde connaît déjà (porter toutes les courses en un seul voyage).** Les vidéos passées partaient d'un souvenir ou d'une gêne, jamais d'une blague déjà populaire.
+- Idée : il veut monter toutes les courses en un seul voyage pour plaire au père de sa copine, et il finit par accepter son aide.
+- Élément absurde : la montagne de courses, deux fois plus haute que lui. Jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle part au-dessus de la tour et tombe avec la pastèque, le long des courses, jusque devant lui. (« I Held The Door » : elle plongeait avec la foule.)
+- Action de la 1re seconde : il court, la tour penche, la pastèque tombe, il se jette et la rattrape du pied.
+- Modèle : trois épreuves du corps (doigts violets, téléphone qui vibre, oeufs entre les dents), la même question trois fois (« Need a hand? »), une grosse chute, puis un oui. Lieu : village blanc à coupoles bleues, grand escalier au-dessus de la mer. Relation : un jeune et le père de sa copine, jamais faite.
+- Enjeu entre 2 et 5 s, sans le son : des portraits de garçons barrés d'une croix rouge, le sien est le dernier, le père tient le feutre.
+- Choix qui coûte : dire « Yes. Please. » à l'homme devant qui il voulait paraître fort.
+- Retournement : le père ne détestait personne, il demande depuis quarante ans et on lui dit toujours non. Indice visible : il baisse la main et la tête, triste, après le deuxième refus.
+- Cliffhanger : « Welcome to the family, son », main tendue, et la pastèque tombe vers sa tête. Coupé. Question : le père va-t-il encore l'aimer ?
+- Phrase à partager : « Send this to someone who never asks for help. », dite avant le dernier danger.
+- Le père parle avec la même voix, baissée de 3 à 4 demi-tons (réglage `shift` de `lines.py`).
+- Idées écartées : dire au revoir à un ami puis marcher dans la même direction (enjeu trop faible, toujours en réserve) ; un voisin qui commente la journée comme un match (enjeu trop faible, réserve).
+- À éviter dans les trois prochaines : courses, escalier, mer, beau-père, objet qui tombe sur une tête, aide refusée, chute en luge.
+- À comparer après le 3 janvier 2027 à 10 h UTC, avec les Shorts de 45 à 55 s.
+
 ### I Held The Door For One Person (2 janvier 2027)
 - Lien : https://www.youtube.com/watch?v=rU3y8TQxEno, publié le 2 janvier 2027 à 6 h 26 UTC. Fichier : `i-held-the-door-for-one-person.mp4` (45 s).
 - **Nouveauté testée : un seul plan-séquence, aucune coupe du début à la fin.** La caméra suit le héros, file au bout de la rue et revient. Toutes les vidéos passées ont une vingtaine de plans.

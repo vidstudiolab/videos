@@ -252,30 +252,43 @@ def shopbell(x,g=.3):
 def neigh(x,d=.8,g=.35):t=tt(d);u=t/d;f=(900-430*u)*(1+.13*np.sin(2*pi*13*t));ph=2*pi*np.cumsum(f)/sr;y=sum(np.sin(ph*h)/h for h in(1,2,3,4));put(fx,x,band(np.tanh(1.6*y),400,4200)*np.sin(pi*u)**.5,g)
 def thx(x,f=300,g=.16):# « merci » marmonné
     for i,(k,d) in enumerate(((1.15,.13),(.9,.16))):t=tt(d);y=np.tanh(2*np.sin(2*pi*np.cumsum(f*k*(1+.1*np.sin(pi*t/d)))/sr));put(fx,x+i*.13,band(y,300,1500)*np.sin(pi*t/d),g)
-PL=.26;birds(2,9,.03)
-put(fx,0,creak(.24,300,620),.4);shopbell(.05,.35);put(fx,.08,whoosh(.3),.9);put(fx,PL,boom(.7,62),2.8);put(fx,PL,splat(),.7);put(fx,PL,whoosh(.4),1.3);stamp(PL-.1,1.75,1.1,.03);flap(PL+.1,13,.35,.085);crowd(PL,.7,.2);put(fx,PL+.05,rumble(1.3),.9);tumble(.5,4);thud(1.6,.8)
-steps(1.8,W(8,'finally')-1.2,.34,.3);steps(1.97,W(8,'finally')-1.2,.36,.25);hall(1.7,W(8,'finally')-.6,.05)
-CQ=W(3,'cake');bells(CQ,(0,4,7,12),.18);gulp(W(4,'rude')+.35,.5);put(fx,W(4,'just'),creak(.3,200,320),.25)
-T5=W(5,'says')
-for dt,f in((-.35,300),(0,420),(.6,230)):thx(T5+dt,f);ding(T5+dt,0,.22)
-whine(W(5.5,'door')+.1,.5,.06,760)
-run(W(6,'soccer')-.1,S[6.3],.085,.45,420);put(fx,W(6,'soccer'),bell(2349,.25,9),.2)
-for i,q in enumerate((0,4,7,12)):put(fx,W(6.3,'wedding')-.1+i*.09,bell(1046*2**(q/12),1.0,4),.16)
-H=W(6.6,'horse');gal(H-.35,H+2.1,.3,.9,120);neigh(H+.3,.75,.3);thx(H+.55,260)
-FT=W(7,'foot')-.15;put(fx,FT-.2,whoosh(.3),.7);put(fx,FT+.1,creak(.5,140,260),.35);put(fx,S[7.5]-.35,stretch(.6,180,420),.22);tremble(S[7.5],S[7.5]+1.1,.1)
-SL=S[7.5]+1.15;slidedown(SL-.05,.22,.5);thud(SL+.16,1.0);put(fx,SL+.2,creak(.35,420,260),.35);run(SL+.45,SL+.75,.08,.5)
-NB=S[8]+1.0;wind(SL+.8,S[9]+.3,.08);cloth(NB,.3,.5);bells(NB+.05,(0,4,7),.16)
-put(fx,S[9]+.1,pop(900,.3,.35),.5);gasp(S[9]+.05,.25);put(fx,S[9]+.35,whoosh(.8),.5)
-CR=W(9,'crutches')
-for i in range(6):knock(S[9]+1.0+i*.5,.35)
-HU=W(10,'hurry');ding(HU-.95,4,.35)
-x=HU
-while x<W(12,'cake')-.1:knock(x,.5);x+=.24
-pant(HU,W(11,'door'),.1,.19);put(fx,HU+.4,whoosh(.8),.4)
-heartb(S[11]-.6,S[12],.5);TK=W(12,'takes');put(fx,TK-.35,whoosh(.35),.7);put(fx,TK+.1,clink(1700,.35));slidedown(TK+.35,.5,.5);put(fx,TK+.9,bell(196,1.4,2.5),.3);put(fx,TK+.9,boom(.5,60),2);whine(TK+1.1,.7,.07,620)
-LD_=S[13];shopbell(LD_+.05,.4);steps(LD_+.1,LD_+1.5,.24,.5);bells(W(13,'cake'),(0,4,7,12,16),.24);GV=W(13.5,'busy')+.55;ding(GV,7,.45);cheer(GV+.1,GV+.9,.1)
-RN=S[14]-.35;run(RN,RN+2.5,.13,.9);put(fx,RN,whoosh(.4),.9);OP=S[14]+2.25;put(fx,OP,creak(.3,260,520),.45);shopbell(OP+.1,.3)
-X=S[15]-.1;put(fx,X,boom(.7,60),2.8);crowd(X,.8,.4);crowd(X+.35,.8,.3);put(fx,X+.5,whoosh(.9),.7);stamp(X,D-.04,.8,.03);gal(X+.6,D-.05,.2,.5,110);neigh(X+1.3,.7,.22);put(fx,X+1.2,rumble(D-X-1.25),1.0);gasp(X+1.25,.3);heartb(X+1.6,D-.1,.36);put(fx,D-.75,creak(.7,420,180),.5);rise(X+1.9,D-X-1.95,.35,130,760)
+
+def gull(x,g=.1):
+    for i in range(3):t=tt(.22);put(fx,x+i*.27,np.tanh(2*np.sin(2*pi*np.cumsum(1500*(1+.35*np.sin(pi*t/.22)-.3*t/.22))/sr))*np.sin(pi*t/.22),g*(1-.2*i))
+def paperb(x,g=.4):put(fx,x,band(nz(.2),1500,8000)*np.exp(-tt(.2)*16)*3,g)
+lap(0,D,.05);gull(1.7);gull(W(5.5,'steps'),.07);gull(S[14]+.3,.07)
+# 1 : la pastèque tombe, rattrapée du pied, renvoyée en haut
+run(0,.5,.1,.8,380);slidedown(.02,.68,.75);put(fx,0,creak(.45,160,340),.45);rustle(0,.7,.3);put(fx,.34,whoosh(.35),1.2);thud(.72,1.2);boing(.73,.5,170,.5);spring(1.02,.9);put(fx,1.43,boom(.3,110),1.6);wob(1.44,.45,4)
+put(fx,S[2],whoosh(.8),1.3);rise(S[2],.72,.3,160,520);put(fx,S[2]+.76,boom(.7,60),2.4);put(fx,S[2]+.76,bell(196,1.3,3),.25);giggle(S[2]+.9,S[2]+1.3,.03,3)
+LK=W(3,'liked')
+for i,q in enumerate((.12,.36,.6)):put(fx,S[3]+q,boom(.3,90-i*8),1.7);scrib(S[3]+q,S[3]+q+.13,.25)
+for i in range(4):tick(LK+.78+i*.185,.5)
+pat(S[4]+.15,1.0);put(fx,S[4]+.05,whoosh(.25),.5)
+ding(W(4.5,'sir'),5,.25);put(fx,S[4.5]+.6,creak(.6,140,240),.3);tremble(S[4.5]+.8,S[5]-.1,.07)
+run(S[5]-.05,S[5.5]-.1,.1,.8,400);put(fx,S[5],creak(.6,120,260),.4);put(fx,S[5]+.3,whoosh(.4),.8);put(fx,S[5]+.95,whoosh(.4),.9);put(fx,S[5]+1.0,creak(.6,260,130),.4);wob(S[5]+.5,.4);wob(S[5]+1.2,.4)
+wind(S[5.5]-.1,S[6],.14);steps(S[5.5],S[6],.26,.4)
+steps(S[6],S[6.5],.3,.4);put(fx,W(6,'purple')-.1,stretch(.7,200,520),.3);tremble(W(6,'purple'),S[6.5]-.1,.12);pant(S[6],S[6]+.6,.1)
+x=W(6.5,'phone')-.05
+while x<S[6.8]-.1:put(fx,x,buzz()[:int(.2*sr)],.28);rustle(x,x+.18,.2);x+=.3125
+EG=W(6.8,'eggs')-.1;put(fx,EG,drag(.9,300,2200),.35);put(fx,EG+.1,creak(.7,300,560),.25);CT=W(6.9,'catch')+.08;slidedown(CT-.42,.42,.5);put(fx,CT,clack(CT,.6) or click(),.5);put(fx,CT,boom(.25,120),1.4);ding(CT+.08,7,.35)
+pat(S[7]+.15,.9);rustle(S[7.5],S[7.5]+.7,.25);whine(W(7.5,'good')+.42,.5,.07,420)
+steps(S[8],S[8.5],.24,.45);bells(W(8,'left'),(0,4,7),.14);RP=W(8.5,'rips');put(fx,S[8.5]+.1,creak(.5,300,620),.35);crk(RP-.02,RP+.2,.55,10,1200,8000);paperb(RP,.9)
+for i in range(3):put(fx,RP+.17+i*.08,pop(300-30*i,.12,1.6),.8);put(fx,RP+.45+i*.07,pop(260,.1,1.6),.5)
+SP=RP+.5;put(fx,SP,pop(900,.25,.3),.8);put(fx,SP,whoosh(.4),1.4);scream(SP,.9,.35);rustle(SP,SP+.6,.5);put(fx,SP+.1,creak(.5,400,150),.4);tumble(SP,4)
+SU=RP+1.15;CR=RP+2.72;roll(SU,CR,.8);put(fx,SU,rumble(CR-SU),1.3);balls(SU,24,.5,1.4);rise(SU,CR-SU-.05,.3,200,900)
+x=SU
+while x<CR-.05:knock(x,.8);x+=.088
+slam(CR,.95);balls(CR+.1,10,.4,.7);clink_=clink(1900,.4);put(fx,CR+.15,clink_,.6);put(fx,CR+.5,splat(),.6)
+HT=W(9,'hates');put(fx,HT-.05,bell(185,1.4,2.5),.3)
+for q in(.05,.48,.91):put(fx,HT+q,boom(.35,62),2.2)
+pat(S[10]+.25,.9);heartb(S[10]-.2,W(11,'please'),.52)
+YE=W(11,'please');ding(YE+.3,4,.25);e11=tt_end(11);tremble(e11+.55,S[12]-.05,.07);clack(e11+1.12,.5);whine(e11+.6,.6,.1,380)
+put(fx,S[12],whoosh(.3),.8);bells(S[12]+.02,(0,4,7,12,16),.22);NB=W(12,'nobody')-.12;spring(NB,.7);squeak(NB+.25,4,.12);ding(W(12,'yes'),7,.4);cheer(W(12,'yes'),W(12,'yes')+.9,.14)
+run(S[13],S[14]-.05,.17,.7,360);ding(S[13]+.1,9,.25);wob(S[13]+.9,.25)
+pat(S[14]+.45,.9);bells(W(14,'family'),(0,4,7,12),.2)
+MV=W(15,'dont')-.1;X=S[15];put(fx,S[14]+.9,creak(.8,130,230),.35);put(fx,X,bell(185,1.4,2.3),.35);put(fx,X,boom(.5,60),2);put(fx,X+.1,creak(MV-X+.5,160,380),.5);roll(MV,MV+.45*(D-MV),.55);heartb(X+.3,D-.3,.4);slidedown(MV+.45*(D-MV),.55*(D-MV)-.02,.8);gasp(D-.95,.35);rise(MV+.2,D-MV-.25,.3,130,760)
+# voix étouffée par la boîte d'œufs
+l75=[l for l in L if l['shot']==7.5][0];i0,i1=int((l75['start']-.05)*sr),int((l75['end']+.05)*sr);sg_=band(v[i0:i1],90,1150);v[i0:i1]=sg_*np.abs(v[i0:i1]).max()/np.abs(sg_).max()
 def hall(a,b,g=.03):# brouhaha
     t=tt(b-a);y=band(nz(b-a),220,1300);put(fx,a,y/np.abs(y).max()*(.7+.3*np.sin(2*pi*.9*t))*np.minimum(1,t*3)*np.minimum(1,(b-a-t)*3),g)
 # music
@@ -314,9 +327,10 @@ def march(x,bpm=112,g=.12):
         for h in(0,-12,4 if n==72 else 3):
             t=tt(d*q);f=mf(n+h);put(mu,x+b*q,sum(np.sin(2*pi*f*k*t)/k for k in(1,2,3,4))*np.minimum(1,t*40)*np.minimum(1,(d*q-t)*20),g*(.9 if h==0 else .4))
 P3=[0,1,2,3,4,3,2,1]
-groove(0,S[3]-.05,168,[C,G],P3,.17);groove(S[3],S[5]-.05,126,[F,G,Am,G],P2,.15);groove(S[5],S[7]-.1,138,[C,F,G,C],P1,.15)
-groove(S[7],SL-.02,150,[E],P3,.14,0);chords(S[8]+.6,S[9]-.05,[C],1.3,.15);groove(S[9]+.5,S[11]-.5,120,[Dm,Am],P2,.13)
-chords(S[11]-.3,S[13]-.1,[Am,F,Dm,E],1.25,.17);groove(S[13],RN-.05,126,[C,F,G,C],P2,.16);groove(RN,X-.05,160,[F,G,C,C],P3,.16);groove(X+.1,D-.03,172,[E,Am],P3,.16)
+Em=[64,67,71]
+groove(0,S[2]-.02,164,[C,G],P3,.17);groove(S[2]+.76,S[4]-.05,108,[Am,E],P2,.14);groove(S[4],S[5.5]-.05,132,[C,F,G,C],P1,.15);groove(S[5.5],S[6.8]-.05,138,[F,C,G,Am],P1,.15)
+groove(S[6.8],S[8]-.05,144,[Dm,G,C,E],P1,.15);groove(S[8],RP-.02,120,[F,G],P2,.15,0);groove(SU,CR-.05,184,[E,Am],P3,.17)
+chords(CR+.5,S[12]-.1,[Am,F,Dm,E],1.35,.17);groove(S[12],S[14]-.05,132,[C,F,G,C],P1,.17);chords(S[14],X-.05,[F,C],.8,.16);groove(X+.1,D-.03,168,[E,Am],P3,.15)
 fx=np.tanh(fx*.42/.3)*.3/.42
 def env(x):
     b=960;e=np.array([np.abs(x[i:i+b]).max() for i in range(0,len(x),b)]);e=np.convolve(e,np.ones(9)/9,'same');return np.interp(np.arange(len(x)),np.arange(len(e))*b,e)
