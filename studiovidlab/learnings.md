@@ -930,7 +930,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 
 ## Vidéos faites avec cette routine
 ### I Refuse To Make Two Trips (2 janvier 2027)
-- Lien : (publication en cours). Fichier : `i-refuse-to-make-two-trips.mp4` (45 s).
+- Lien : https://www.youtube.com/watch?v=jLVKL9V15g0, publié le 2 janvier 2027 à 9 h 22 UTC. Fichier : `i-refuse-to-make-two-trips.mp4` (45 s).
 - **Nouveauté testée : partir d'un mème que tout le monde connaît déjà (porter toutes les courses en un seul voyage).** Les vidéos passées partaient d'un souvenir ou d'une gêne, jamais d'une blague déjà populaire.
 - Idée : il veut monter toutes les courses en un seul voyage pour plaire au père de sa copine, et il finit par accepter son aide.
 - Élément absurde : la montagne de courses, deux fois plus haute que lui. Jamais expliquée, on la voit dès l'image 1.
