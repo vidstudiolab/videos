@@ -153,8 +153,8 @@ export function crowdOf(c,max=16,face={e:'open',m:'smile'}){c.pose({f:face});c.r
  const P=parts.map((p,i)=>{const m=p.matrixWorld,v=new T.Vector3().setFromMatrixPosition(m);return{v,im:im(mergeGeometries(src[i]),MAT.m)}}),body=im(mergeGeometries(rest),MAT.m),bv=new T.Vector3().setFromMatrixPosition(c.body.matrixWorld);
  const fg=fp.geometry.clone().applyMatrix4(fp.matrixWorld).applyMatrix4(c.body.matrixWorld.clone().invert()),fi=im(fg,new T.MeshStandardMaterial({map:fmap.map,transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}),false);c.root.visible=false;
  let n=0;const M=new T.Matrix4(),A=new T.Matrix4(),E=new T.Euler(0,0,0,'ZXY'),Q=new T.Quaternion(),one=new T.Vector3(1,1,1),t=new T.Vector3(),s3=new T.Vector3(),E2=new T.Euler(0,0,0,'YXZ');
- g.begin=()=>{n=0;g.visible=true};g.add1=p=>{if(n>=max)return;const s=p.s||1,w=p.walk,sw=w!=null?Math.sin(w)*.62*(p.wa??1):0,bob=(w!=null?Math.abs(Math.cos(w))*.05:0)+(p.hop||0);
+ g.begin=()=>{n=0;g.visible=true};g.add1=p=>{if(n>=max)return;const s=p.s||1,w=p.walk,sw=w!=null?Math.sin(w)*.62*(p.wa??1):0,bob=(w!=null?Math.abs(Math.cos(w))*.05:0)+(p.hop||0)-(p.sit?.17:0);
   M.compose(t.set(p.x,(p.y||0)+bob*s,p.z),Q.setFromEuler(E2.set((p.lean||0)+(p.rx||0),p.ry||0,p.rz||0)),s3.setScalar(s));
   body.setMatrixAt(n,A.makeTranslation(bv.x,bv.y,bv.z).premultiply(M));fi.setMatrixAt(n,A);
-  const Lr=p.L||[-sw*.9,.06],Rr=p.R||[sw*.9,.06];P.forEach((q,i)=>{const r=i===0?[sw,0]:i===1?[-sw,0]:i===2?[Rr[0],-Rr[1]]:[Lr[0],Lr[1]];A.compose(q.v,Q.setFromEuler(E.set(r[0],0,r[1])),one).premultiply(M);q.im.setMatrixAt(n,A)});n++};
+  const Lr=p.L||[-sw*.9,.06],Rr=p.R||[sw*.9,.06];P.forEach((q,i)=>{const r=i<2&&p.sit?[-1.5,0]:i===0?[sw,0]:i===1?[-sw,0]:i===2?[Rr[0],-Rr[1]]:[Lr[0],Lr[1]];A.compose(q.v,Q.setFromEuler(E.set(r[0],0,r[1])),one).premultiply(M);q.im.setMatrixAt(n,A)});n++};
  g.end=()=>{for(const m of[body,fi,...P.map(q=>q.im)]){m.count=n;m.instanceMatrix.needsUpdate=true}};return g}
