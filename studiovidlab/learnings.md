@@ -3,7 +3,7 @@
 À lire avant chaque vidéo. Les corrections de la propriétaire passent avant tout le reste.
 
 ## Modèle à suivre (vidéo de plus de 10 000 vues)
-Aucun pour l'instant, au 2 janvier 2027 à 2 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1691 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
+Aucun pour l'instant, au 2 janvier 2027 à 5 h 40 UTC : la plus vue est « This Hoodie Isn't Mine » (1692 vues, moins de 24 h), devant « My Mom Left Me In The Checkout Line » (1614). Règle dans `../CLAUDE.md` : tester une nouveauté à chaque vidéo, et se baser sur la première qui dépasse 10 000 vues.
 
 ## Corrections de la propriétaire
 Elles sont dans `../CLAUDE.md` : histoire simple, moment vécu, un seul élément absurde, action dès l'image 1, cliffhanger, qualité d'image.
@@ -767,6 +767,48 @@ La propriétaire veut que les premières secondes interagissent avec le spectate
 - « Would You Tell Him » est la longue qui retient le mieux à mi-parcours parmi celles connues.
 - Commentaires : aucun nouveau, aucune idée de sujet.
 
+### Relevé du 2 janvier 2027 à 5 h 40 UTC (données de 3 h 48 UTC)
+| Short | Âge des données | Vues | Likes pour 100 vues |
+|---|---|---|---|
+| Every Lie Makes You Taller | 107 h | 1523 | 1,4 |
+| The moon quit | 101 h | 1489 | 0,6 |
+| My grandpa is at 1% | 100 h | 1237 | 1,1 |
+| My brother didn't pay his gravity bill | 100 h | 1400 | 1,1 |
+| I steal people's letters | 90 h | 1291 | 0,4 |
+| Three dots | 82 h | 1229 | 1,4 |
+| I hid one tiny crack | 79 h | 1490 | 1,0 |
+| My head grows | 76 h | 1212 | 0,9 |
+| My bed won't let go of me (court) | 73 h | 1336 | 0,6 |
+| She wasn't waving at me (court) | 70 h | 1448 | 0,9 |
+| My mom left me (court) | 67 h | 1614 | 1,4 |
+| Would you tell him (interaction) | 64 h | 1270 | 0,8 |
+| My dad thinks I'm asleep | 61 h | 1245 | 1,0 |
+| Don't blink (interaction) | 58 h | 1274 | 0,5 |
+| I hate my grandma's meatloaf (interaction) | 55 h | 1403 | 1,1 |
+| My teacher is picking someone (interaction) | 52 h | 1212 | 0,3 |
+| My dad told the whole pool | 49 h | 1081 | 0,6 |
+| Stop copying me | 46 h | 1221 | 1,1 |
+| My mom said two minutes | 43 h | 1018 | 1,2 |
+| My sister always gets the front seat | 40 h | 1052 | 0,9 |
+| Don't yawn | 37 h | 1257 | 1,3 |
+| I promised I'd walk him | 34 h | 1169 | 1,0 |
+| Somebody farted in the elevator | 31 h | 1177 | 0,3 |
+| I always run after turning off the light | 28 h | 1242 | 1,4 |
+| My lunch keeps running away | 25 h | 1070 | 1,1 |
+| Babysitting is easy | 22 h | 1068 | 0,9 |
+| Dad, don't let go | 19 h | 1143 | 0,9 |
+| This hoodie isn't mine | 16 h | 1692 | 0,7 |
+| It's just water | 13 h | 975 | 0,7 |
+| How to leave a family party | 10 h | 477 | 0,8 |
+| I can't get up, my cat | 7 h | 854 | 0,5 |
+| I forgot my best friend's name | 4 h | 247 | 1,2 |
+| Every hiding spot is taken | 1 h | 4 | - |
+
+- Aucune vidéo n'approche 10 000 vues : pas de modèle. Le palier de 1000 à 1700 vues tient pour toutes les vidéos de plus de 12 h, sauf « It's Just Water » (975 à 13 h).
+- « I Forgot My Best Friend's Name » : 247 vues à 4 h, départ lent. « Family Party » : 477 à 10 h, le plus faible à cet âge. « My cat » : 854 à 7 h. Toutes ont moins de 24 h : ne rien conclure.
+- Courbe de rétention de « My Mom Left Me » (34 s), relue : 162 % au début, 129 % à 10 %, 105 % à 25 %, 91 % à la moitié, 83 % à 80 %, puis chute à 57 % entre 81 et 87 % (28 à 30 s), 54 % à la fin. Elle retient mieux à mi-parcours que toutes les longues connues. Encore vide pour « This Hoodie » et « I Always Run ».
+- Commentaires : aucun nouveau, aucune idée de sujet.
+
 ### Première courbe de rétention (30 décembre 2026)
 Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_retention` (par `call_tool`) avec `to_date` = la date du jour. Sans cette date, l'outil s'arrête 3 jours plus tôt. Les chiffres sont provisoires. Disponible pour les vidéos d'environ 2 jours ; encore vide pour « I steal letters » et « My mom ».
 
@@ -822,6 +864,7 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, 20 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 1er janvier 2027, 23 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - 2 janvier 2027, 2 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
+- 2 janvier 2027, 5 h 40 UTC : solde vérifié 15, aucun appel payant ce passage.
 - Avant cet appel le solde était de 120 sur 150 : 30 crédits dépensés sans être notés ici.
 
 ## Niche (Shorts d'histoires à personnages cubiques)
@@ -837,9 +880,28 @@ Elle n'était pas vide partout : il faut appeler `analytics_get_you_tube_video_r
 - 1er janvier 2027, recherche web (7e passage) : surtout des pages commerciales. Deux avis : la meilleure fin change le sens de la règle en une image (suivi pour « I Can't Get Up », le nom sur le fauteuil), et des vidéos presque identiques apprennent au public à passer. Aucun chiffre vérifiable.
 - 1er janvier 2027, recherche web (8e passage) : surtout des pages commerciales, rien de chiffré. Même conseil que la fois d'avant : la meilleure fin change le sens de la règle en une image (suivi : l'étiquette vide sur le héros).
 - 2 janvier 2027, recherche web (9e passage) : rien sur les personnages cubiques ni sur le cache-cache. Un guide rappelle que des vidéos qui se ressemblent toutes paraissent faites à la chaîne. Aucun chiffre vérifiable.
+- 2 janvier 2027, recherche web (10e passage) : surtout des pages commerciales. Une structure revient : quelqu'un fait une chose qui paraît bête, on rit de lui, la fin prouve qu'il avait raison (suivi : sa politesse lui coûte le gâteau, puis le lui rend). Aucun chiffre vérifiable.
 - Les guides consultés recommandent d'accrocher dès la 1re seconde et de finir avant la réponse. Ce sont des avis, sans chiffres vérifiables.
 
 ## Vidéos faites avec cette routine
+### I Held The Door For One Person (2 janvier 2027)
+- Lien : https://www.youtube.com/watch?v=rU3y8TQxEno, publié le 2 janvier 2027 à 6 h 26 UTC. Fichier : `i-held-the-door-for-one-person.mp4` (45 s).
+- **Nouveauté testée : un seul plan-séquence, aucune coupe du début à la fin.** La caméra suit le héros, file au bout de la rue et revient. Toutes les vidéos passées ont une vingtaine de plans.
+- Idée : il tient la porte à une dame, et la file derrière elle ne s'arrête plus, alors que le dernier gâteau pour sa mère est à l'intérieur.
+- Élément absurde : la file sans fin (équipe de foot, mariage entier, cheval). Jamais expliquée, on la voit dès l'image 1.
+- Mouvement de caméra de l'ouverture : elle plonge avec la ruée, d'en haut à gauche jusque devant lui. (« Every Hiding Spot » : elle tournait autour de lui.)
+- Action de la 1re seconde : il ouvre la porte, la foule déboule, il s'envole à l'horizontale, accroché à la poignée.
+- Modèle : politesse qui coûte cher, puis récompense. Lieu : rue à colombages, boulangerie et porte de sa mère. Relation : un jeune et une inconnue (la dame au chapeau rose).
+- Enjeu à 1 s, sans le son : ballon MOM, chapeau de fête, gâteau en vitrine sous le panneau LAST CAKE.
+- Choix qui coûte : la rue est vide, mais un homme en béquilles se dépêche au loin. Il garde la porte et perd le gâteau.
+- Retournement : la toute première dame ressort avec le gâteau, pour lui (« You looked busy, dear »). Indice visible : des gants et des manches violets prennent le gâteau.
+- Cliffhanger : devant chez sa mère, toute la boulangerie court vers lui en criant « Hold the door! ». Sa main glisse, la porte commence à se fermer. Coupé. Question : va-t-il la tenir, et apporter le gâteau à sa mère ? « I held the door for one person! » s'enchaîne quand la vidéo boucle.
+- Sans coupe, chaque changement de pose du héros se voit : les poses sont lissées sur 0,2 s (`smo` dans `shots.js`), à garder pour tout plan long.
+- Phrase à partager : « Send this to someone who always holds the door. », dite avant le dernier danger.
+- Idées écartées : avoir avalé un pépin et croire qu'un arbre va pousser dans son ventre (trop proche de l'épinard de « Would You Tell Him », réserve) ; dire au revoir à un ami puis marcher dans la même direction (enjeu trop faible, toujours en réserve).
+- À éviter dans les trois prochaines : porte, file d'attente, boulangerie, gâteau, anniversaire, foule qui court, plan-séquence, politesse.
+- À comparer après le 3 janvier 2027 à 7 h UTC, avec les Shorts de 45 à 55 s. Regarder surtout la rétention : sans coupe, retient-on mieux ou moins bien entre 5 et 13 s ?
+
 ### Every Hiding Spot Is Taken (2 janvier 2027)
 - Lien : https://www.youtube.com/watch?v=AasFT5zw2EE, publié le 2 janvier 2027 à 2 h 56 UTC. Fichier : `every-hiding-spot-is-taken.mp4` (45 s).
 - **Nouveauté testée : un compte à rebours en temps réel à l'écran (28 à 0, une vraie seconde par chiffre), de 6 s à 33,5 s.** « Don't Yawn! » avait une horloge, mais pas en temps réel. Le spectateur sait toujours combien de temps il reste.
