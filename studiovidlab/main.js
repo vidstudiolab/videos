@@ -110,6 +110,10 @@ const PI=Math.PI,Q=PI/2,DOWN={L:[0,.08,-.15],R:[0,.08,-.15]};
 const LP=(a,b,u)=>[0,1,2,3,4].map(i=>lp(a[i]||0,b[i]||0,u));
 const P=(c,p)=>{c.pose({...DOWN,...p,f:(p.t||0)<1||p.nbk?p.f||{}:blink(p.t||0,p.f||{})});c.ptr.visible=c.pr.visible=false;c.kn.forEach(k=>{k.visible=!!p.kn;k.rotation.x=1.5+(p.kx||0)});c.legs.forEach((l,i)=>{l.visible=!p.nl;l.children[1].visible=l.children[2].visible=!p.kn;if(p.lg)l.rotation.x=p.lg[i];l.rotation.z=(p.sp||0)*(i?1:-1)});return c};
 const UP=[-2.95,-.3,-.05],JOY={e:'happy',m:'open',by:.5},YELL={e:'wide',m:'yell',br:.6,by:.7};
+/* lissage des poses (plan-séquence : pas de coupe pour cacher un changement de pose). fn(t) donne les réglages, h = demi-fenêtre en secondes */
+const smo=(fn,t,h)=>{const c=fn(t);if(h<.005)return c;const o={...c},N=4,S=[];for(let i=-N;i<=N;i++)S.push(fn(t+h*i/N)||c);const av=f=>S.reduce((a,p)=>a+f(p),0)/S.length;
+ for(const k of['x','y','z','ry','rx','rz','hx','hy','hz','lean','hop','sp','tw'])o[k]=av(p=>p[k]||0);
+ for(const k of['L','R'])if(S.every(p=>p[k]))o[k]=[0,1,2,3,4].map(i=>av(p=>p[k][i]||0));if(S.some(p=>p.lg)&&c.walk==null)o.lg=[0,1].map(i=>av(p=>p.lg?p.lg[i]:0));return o};
 /* k(t,a,b) : 0 à 1 entre a et b, adouci */
 const k01=(t,a,b)=>ez((t-a)/(b-a)),on=(t,a,b)=>t>=a&&t<b;
 /* chemin de la file : s=0 au seuil, négatif dehors (arrive de la gauche), positif dedans */
@@ -143,18 +147,19 @@ const dB=t=>lp(0,A0,bk(cl((t-OPN)/.35)))-.95*k01(t,Df-.75,Df+.15);
 const HX=t=>{const v=D1.tip(dA(t));return[v.x+.7,v.z+.12]};
 const lp5=h=>LP([-1.15,.18,-.55],[-.72,.42,-.62],h);const SAD={e:'open',m:'sad',br:1,by:.2},HOLDR=[-.55,.95,-.55];
 let Hp=V(0,0,0);
-function hero(t){const a=dA(t),tip=D1.tip(a),[hx,hz]=HX(t),g=(p)=>{const c=P(He,{t,...p});Hp.set(p.x,p.y||0,p.z);return c};
+function hero(t){const h=t<LD?0:Math.min(.1,(t-LD),Math.abs(t-SLP)<.35?.03:.1,t>ARR-.2&&t<ARR+.1?.06:.1),p=smo(heroP,t,h);P(He,{...p,t});Hp.set(p.x,p.y||0,p.z)}
+function heroP(t){const a=dA(t),tip=D1.tip(a),[hx,hz]=HX(t),g=p=>p;
  if(t<PL){const u=ez(t/PL);return g({x:tip.x+.75,z:tip.z+.35,ry:-.75,rz:-.3*u,rx:-.1,L:LP([-1.6,-.5,-.2],[-1.9,.9,-.1],u),R:[-1.35,.35,-.25],lg:[-.5*u,.5*u],f:{...YELL,m:'o'}})}
  if(t<FL){const u=(t-PL),e=ez(u/.16),w=Math.sin(u*25),zr=lp(-.3,1.5,e)+.13*w;const R2=2.42,cx=Math.sin(-zr),cy=Math.cos(zr);// mains accrochées à la poignée
   const y=1.62+.14*Math.sin(u*17);return g({x:tip.x-cx*R2,y:Math.max(.05,y-cy*R2),z:tip.z+.22,rz:zr,ry:.12*w,L:[-3.0,.12,-.05],R:[-3.0,.12,-.05],lg:[.5*Math.sin(u*31),-.5*Math.sin(u*31)],sp:.16,hz:.12*w,f:{...YELL,mh:1.15}})}
  if(t<LD){const u=ez((t-FL)/(LD-FL));return g({x:lp(tip.x+2.35,hx,u),y:lp(1.45,0,u*u),z:lp(tip.z+.22,hz,u),rz:lp(1.5,0,u),L:LP([-2.95,-.32,-.05],[-.6,.9,-.3],u),R:LP([-2.95,-.32,-.05],HOLDR,u),f:{...YELL,mh:.9}})}
  const base={x:hx,z:hz,ry:-.3,R:HOLDR,L:[-.15,.15,-.3]};
- if(t<T0(3)-.1){const u=t-LD;return g({...base,hop:-.16*Math.abs(dec(u,12,5)),hy:-.55,lean:.06,L:[-2.1,-.35,-1.2],f:{e:'wide',m:'wavy',br:.8,by:.5,gx:-.8}})}
+ if(t<T0(3)-.1){const u=t-LD;return g({...base,hop:-.16*Math.abs(dec(u,12,5)),ry:-.1,hy:lp(.15,-.15+.25*Math.sin(u*5),ez(u/.4)),lean:.06,L:LP([-.6,.9,-.3],[-2.45,-.8,-.3],ez(u/.3)),f:{e:'wide',m:u<1?'yell':'wavy',mh:.6,br:.9,by:.6,gx:-.8}})}
  if(t<T0(4)-.15){const u=k01(t,T0(3)-.1,T0(3)+.3),l=t>wt(3,'last')?1:0;return g({...base,ry:lp(-.3,.25,u),hy:lp(-.5,.45+.25*Math.sin(t*2),u),L:LP([-.15,.15,-.3],[-1.1,.95,-.05],u),f:{e:l?'wide':'open',m:l?'yell':'sad',mh:.6,br:1,by:.4,gx:.7*u}})}
  if(t<T0(5)-.1){const r=wt(4,'rude'),lt=Math.sin(cl((t-wt(4,'just'))/(r-wt(4,'just')-.05))*PI),b=t>r-.1;return g({...base,R:LP(HOLDR,[-1.1,1.1,-.9],lt),hy:-.12+(b?.28*Math.sin((t-r)*15)*Math.exp(-(t-r)*2):0),L:[-.15,.15,-.3],f:b?{e:'wide',m:'grin',by:.5,br:.5,gx:-.8}:{e:lt>.4?'half':'open',m:'flat',gx:-.8*(1-lt)+.5*lt,br:.3}})}
  if(t<T0(5.5)-.1)return g({...base,ry:-.05,hy:.2,hx:.16*Math.max(0,Math.sin(t*7.5)),L:[-2.45,-.75-.2*Math.sin(t*11),-.25],f:{e:'happy',m:'grin'}});
  if(t<T0(6)-.1){const o=.5+.5*Math.sin((t-T0(5.5))*6.5);return g({...base,ry:-.15,lean:.12,hy:.18+.3*Math.sin((t-T0(5.5))*3),L:LP([-1.25,-.5,-.5],[-1.15,-1.0,-.05],o),f:{e:'wide',m:o>.5?'sad':'o',br:1,by:.4,gx:-.7}})}
- if(t<T0(6.6)-.1){const j=on(t,TS-.8,TS+1)?Math.abs(Math.sin(t*9)):0;return g({...base,ry:-.45,hy:-.35+.35*Math.sin(t*4),tw:.1*Math.sin(t*9)*(j?1:0),L:[-.9-.3*j,.2,-1.3],hop:.05*j,f:{e:t>TW-.3?'wide':'open',m:t>TW-.3?'o':'wavy',br:.5,by:.4,gx:-.8}})}
+ if(t<T0(6.6)-.1){const j=on(t,TS-.8,TS+1)?Math.abs(Math.sin(t*9)):0;return g({...base,ry:-.25,hy:-.2+.3*Math.sin(t*4),tw:.1*Math.sin(t*9)*(j?1:0),L:[-.35-.15*j,.3,-.9],hop:.05*j,f:{e:t>TW-.3?'wide':'open',m:t>TW-.3?'o':'wavy',br:.5,by:.4,gx:-.8}})}
  if(t<FT-.35)return g({...base,x:hx+.12*k01(t,TH-.5,TH),ry:-.35,hy:lp(-.55,.25,k01(t,TH+.55,TH+.85)),hx:-.15*(1-k01(t,TH+.5,TH+.8)),f:t>TH+.65?{e:'half',m:'flat',gx:.2}:{e:'wide',m:'flat',gx:-.9,gy:-.5,by:.5}});
  if(t<UPB){const u=k01(t,FT-.35,FT+.1),v=k01(t,T0(7.5)-.45,T0(7.5)+.3),f=k01(t,SLP,SLP+.16),b=k01(t,UPB-.32,UPB),w=Math.sin(t*21)*v*(1-f),rz=lp(lp(0,-.5,u),-.86,v);
   return g({x:lp(lp(hx,1.22,u),hx,b),y:lp(.1*u+.12*v,-.02,f)*(1-b)+.3*f*(1-b),z:lp(lp(hz,.72,u),hz,b),rz:lp(lp(rz,-1.5,f),0,b)+.02*w,ry:lp(-.3*(1-u),-.3,b),sp:.42*u*(1-f),lg:[.0,.15*w],L:LP(LP([-.3,.2,-.3],[-2.85+.12*w,-.15+.1*w,-.05],u),[-.4,.9,-.3],b),R:LP(LP(HOLDR,[-2.9-.12*w,-.2+.1*w,-.05],u),HOLDR,b),hz:.28*v*(1-f),hy:.3*v*(1-f),f:f>0?{e:'closed',m:'teeth',br:.7}:v>.5?{e:'wide',m:'teeth',gx:.8,br:.8,by:.4,bl:.7}:{e:'open',m:'wavy',gx:.8,br:.4}})}
@@ -174,9 +179,10 @@ function cakeDo(t){let p=V(...S.CK);const tk0=tk-.1,l1=tk+1.35;gl2.forEach(g=>g.
 /* la dame : entre la première, ressort avec le gâteau */
 function lady(t){if(t<2.4){const s=Dq(t)-.05,[x,z,r]=walkP(s);P(La,{t,x,z,ry:r,s:.95,walk:t*20,hy:t<.3?-.9:0,f:{e:'happy',m:'smile'}});bag.visible=true;return}
  if(t>c13-.4){const m=k01(t,c13-.35,c13+1.35),z=lp(-2.3,3.0,m),x=lp(0,1.45,ez((m-.45)/.55)),gv=k01(t,GIVE-.05,GIVE+.3),w=k01(t,GIVE+.5,GIVE+.8);P(La,{t,x,z,s:.95,ry:lp(0,.9,ez((m-.55)/.45))*(1-.35*w),walk:m<1?m*17:null,wa:.8,hz:.08*Math.sin(t*3),hy:-.2*gv,L:LP([-.95,-.05,-.4],LP([-.3,.1,-.5],[-2.6+.0,-.3-.3*Math.sin(t*10),-.2],w),gv),R:LP([-.95,-.05,-.4],[-.3,.1,-.5],gv),f:on(t,c135,GIVE+.1)?{e:'happy',m:talk(t,'open','smile')}:{e:'happy',m:'smile'}})}}
-function crut(t){const X0=-13.6;if(t<c8+.6||t>c13+.4)return;const h=Math.max(0,t-hur+.05),S0=-1-1.6*Q,sx=X0+.55*Math.max(0,Math.min(t,hur)-c8-.6)+2.95*h-.2,s=(sx+1.6)+S0,[x,z,r]=walkP(s),f=h>0?1:0,p=f?h*13:t*3.2,k=Math.sin(p),sf=on(t,hur-1.15,hur+.05)?1:0;if(s>7.5)return;
- P(Cr,{t,x,z,ry:f||sf<1?r-.0:r-.25,hop:.16*f*Math.abs(Math.sin(p*.5+.3)),lean:.16*f+.05,lg:[.45*k,-.85],hy:.3,L:[-.5+.4*k,.28,-.15],R:sf?[-2.7,-.35-.25*Math.sin(t*12),-.1]:[-.5+.4*k,.28,-.15],hz:.08*k*f,f:f?{e:'wide',m:'teeth',br:.7,by:.3}:{e:sf?'wide':'open',m:sf?'open':'smile',by:.3}});
- [0,1].forEach(i=>{const v=hold(Cr,i),c=crs[i];c.visible=true;c.position.set(v.x,v.y+.48,v.z);c.rotation.order='YXZ';c.rotation.set(sf&&!i?2.6:-.25*k-.05,r,0);if(sf&&!i)c.position.y=v.y-.1});if(f)sweatOn(Cr,t);if(f)puff(V(x-.5,.03,z),(h*1.9)%1*.7,{r:.5,s:.12,n:8})}
+function crutP(t){const X0=-13.6,h=Math.max(0,t-hur+.05),S0=-1-1.6*Q,sx=X0+.55*Math.max(0,Math.min(t,hur)-c8-.6)+2.95*h-.2,s=(sx+1.6)+S0,[x,z,r]=walkP(s),f=h>0?1:0,p=f?h*13:t*3.2,k=Math.sin(p),sf=on(t,hur-1.15,hur+.05)?1:0;
+ return{ps:s,sf,f0:f,h,k,r,x,z,ry:f||sf<1?r:r-.25,hop:.16*f*Math.abs(Math.sin(p*.5+.3)),lean:.16*f+.05,lg:[.45*k,-.85],hy:.3,L:[-.5+.4*k,.28,-.15],R:sf?[-2.7,-.35-.25*Math.sin(t*12),-.1]:[-.5+.4*k,.28,-.15],hz:.08*k*f,f:f?{e:'wide',m:'teeth',br:.7,by:.3}:{e:sf?'wide':'open',m:sf?'open':'smile',by:.3}}}
+function crut(t){if(t<c8+.6||t>c13+.4)return;const p=smo(crutP,t,.09);if(p.ps>7.5)return;P(Cr,{...p,t});const q=cl((-p.R[0]-.95)/1.6);
+ [0,1].forEach(i=>{const v=hold(Cr,i),c=crs[i],u=i?0:q;c.visible=true;c.position.set(v.x,v.y+lp(.48,-.1,u),v.z);c.rotation.order='YXZ';c.rotation.set(lp(-.25*p.k-.05,2.6,u),p.r,0)});if(p.f0){sweatOn(Cr,t);puff(V(p.x-.5,.03,p.z),(p.h*1.9)%1*.7,{r:.5,s:.12,n:8})}}
 function horseDo(t){const D=Dq(t);let s=D-dH;if(t<T0(8)+1&&s>-26&&s<7.5){const[x,z,r]=walkP(s),[x2,z2]=walkP(s-1.0),a=Math.atan2(x-x2,z-z2);put(horse,(x+x2)/2,0,(z+z2)/2,a);horse.run(D*2.6);horse.position.y=.05*Math.abs(Math.sin(D*2.6));const d=k01(s,-1.9,-.9);if(s>-1)horse.n.rotation.x=.3+.5*d;P(Rd,{t,x:(x+x2)/2,z:(z+z2)/2,y:.95*.9+.5,ry:a,s:.9,sit:1,sp:.3,lg:[-.9,-.9],lean:.1+1.05*d,L:[-.9,.1,-.5],R:s<-1.2&&s>-5?[-2.4,.2,-.7]:[-.9,.1,-.5],hx:-.3*d,f:{e:'happy',m:'smile'}})}
  if(t>XR+.5){const g=(t-XR-.5),x=lp(-7,5.6,g/(Df-XR-.5)),z=4.5;put(horse,x,0,z,Q);horse.run(t*15);horse.position.y=.22*Math.abs(Math.sin(t*7.5));P(Rd,{t,x:x-.1,z,y:1.38+horse.position.y,ry:Q,s:.9,sit:1,sp:.3,lg:[-.9,-.9],lean:.2,L:[-.9,.1,-.5],R:[-2.7,-.3-.3*Math.sin(t*12),-.1],f:YELL})}}
 const FLY=[[-1.6,4.2,1.2],[-.9,4.6,.4],[-2.2,5,.8],[-.4,5.6,-.2]];
